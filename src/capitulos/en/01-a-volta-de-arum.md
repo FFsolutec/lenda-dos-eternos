@@ -14,7 +14,7 @@ On the waters coming down from the north, bound for his own land, homesickness s
 
 The first was a smell. Oak smoke. There was not an oak within three days of him, only the grey sea and the creaking of the boat, but he closed his eyes and he was home, with the low roof and the pot on the fire.
 
-The second was a child's voice. That one he tried to push away, because the voice had stopped in time. In his memory, Naru spoke to him as a boy of seven. And it had been a long while since Naru was seven.
+The second was a child's voice. That one he tried to push away, because the voice had stopped in time. In his memory, Naru spoke to him as a boy of seven, the age he had been on the day Arum left. That was six years ago.
 
 "Are you laughing, sir, or are you in pain?" asked the boatman.
 
@@ -82,9 +82,13 @@ The boatman looked north, where there was nothing to be seen.
 
 They rowed on for a good while without either of them saying a thing. The old man took to keeping his hands away from the water.
 
-Arum opened his fingers, and the lights scattered.
+Arum lowered his hand until it touched the water and opened his fingers. The lights did not leave. They stayed there, around his palm, waiting.
 
-"Go home," he told the water. "I'm going too."
+"You can go home now," he said softly. "I'm on my way to mine."
+
+The water answered. The lights blinked all together, just once, and then let go, one by one, and drifted off toward the north.
+
+The boatman saw it all, and for the first time on the voyage he had nothing to complain about.
 
 On the third day a dark line appeared on the horizon, and above it, white, the mountains he had known since before he could speak. Arum stood up at the bow. He had faced beasts the size of hills. He had slept in ditches, crossed cities where the machines breathed, talked with beings who knew the name of every star.
 
@@ -260,6 +264,14 @@ That night, and on many others, they sat around the fire. At first it was only t
 
 Then he would tell them about the forest. At night the branches burned with a blue fire that did not consume them, and by its light the elves raised towers that embraced the trees, without cutting a single branch. He had never seen anything like it. Until then, he had thought the world was the size of the valley.
 
+"And did you understand what they were saying?" asked Ysa.
+
+"They understood me. They have been our neighbors for a very long time, and an elf lives so long that he ends up learning the language of everyone around him. With me they spoke ours. Among themselves they spoke their own, and laughed. I learned Elvish just to find out what they were laughing at."
+
+"And what was it?"
+
+"My accent."
+
 "They know almost everything about mana. They have written a thousand books. They know where it comes from, how it flows, why it tires. They take a hundred years to light a flame, and they light the most perfect one you have ever seen. I was far too impatient for that."
 
 "But could you do it?" asked Pim, from his mother's lap.
@@ -280,11 +292,11 @@ The fire crackled. Arum took his time.
 
 "And how can they?" asked Ysa.
 
-"I still don't know." He turned his hands toward the fire. "When I came down the hill, there was a sign on the gate. I couldn't read their language. I went in. A guard was kind enough to explain to me what it said, and to do it he used an iron bar."
+"I still don't know." He turned his hands toward the fire. "When I came down the hill, there was a sign on the gate. I couldn't read their language, or speak it. I went in. A guard shouted something, and I didn't understand a word. So he explained it to me with an iron bar."
 
 No one moved.
 
-"It said that animals enter through the back."
+"I only found out what the sign said months later, when I learned to read. It said that animals enter through the back."
 
 Naru clenched his fists.
 

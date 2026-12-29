@@ -14,7 +14,7 @@ Por las aguas que venían del norte, rumbo a su tierra, la nostalgia golpeaba de
 
 El primero fue un olor. Humo de leña de roble. No había ningún roble a tres días de distancia, solo el mar gris y el crujido del barco, pero cerró los ojos y estaba en casa, con el techo bajo y la olla al fuego.
 
-El segundo fue una voz de niño. Esa intentó apartarla, porque la voz se había detenido en el tiempo. En su memoria, Naru le hablaba como un niño de siete años. Y hacía mucho que Naru ya no tenía siete años.
+El segundo fue una voz de niño. Esa intentó apartarla, porque la voz se había detenido en el tiempo. En su memoria, Naru le hablaba como un niño de siete años, la edad que tenía el día de la partida. Hacía seis años de eso.
 
 —¿Se está riendo o le duele algo? —preguntó el barquero.
 
@@ -82,9 +82,13 @@ El barquero miró hacia el norte, donde no se veía nada.
 
 Remaron un buen rato sin que nadie dijera nada. El viejo empezó a mantener las manos lejos del agua.
 
-Arum abrió los dedos, y las luces se dispersaron.
+Arum bajó la mano hasta tocar el agua y abrió los dedos. Las luces no se fueron. Se quedaron allí, alrededor de su palma, esperando.
 
-—Vete a casa —le dijo al agua—. Yo también voy.
+—Ya podéis volver a casa —dijo en voz baja—. Yo también estoy volviendo a la mía.
+
+El agua respondió. Las luces parpadearon todas juntas, una sola vez, y después se fueron soltando, una a una, hacia el norte.
+
+El barquero lo vio todo, y por primera vez en el viaje no se quejó de nada.
 
 Al tercer día apareció una línea oscura en el horizonte y, sobre ella, blancas, las montañas que conocía desde antes de saber hablar. Arum se puso de pie en la proa. Se había enfrentado a fieras del tamaño de colinas. Había dormido en zanjas, atravesado ciudades donde las máquinas respiraban, conversado con seres que sabían el nombre de cada estrella.
 
@@ -260,6 +264,14 @@ Aquella noche, y muchas otras, se sentaron alrededor del fuego. Al principio era
 
 Y entonces hablaba del bosque. Las ramas ardían de noche con un fuego azul que no quemaba, y a su luz los elfos levantaban torres abrazadas a los árboles, sin cortar una rama. Él nunca había visto nada igual. Hasta entonces, creía que el mundo era del tamaño del valle.
 
+—¿Y tú entendías lo que decían? —preguntó Ysa.
+
+—Ellos me entendían a mí. Son nuestros vecinos desde hace mucho tiempo, y un elfo vive tanto que acaba aprendiendo la lengua de todos los que tiene alrededor. Conmigo hablaban en la nuestra. Entre ellos hablaban en la suya, y se reían. Aprendí élfico solo para saber de qué se reían.
+
+—¿Y de qué era?
+
+—De mi acento.
+
 —Saben casi todo sobre el maná. Han escrito mil libros. Saben de dónde viene, cómo corre, por qué se cansa. Tardan cien años en encender una llama, y encienden la más perfecta que hayas visto. Yo era demasiado impaciente para eso.
 
 —¿Y tú podías? —preguntó Pim, desde el regazo de su madre.
@@ -280,11 +292,11 @@ El fuego crepitó. Arum tardó.
 
 —¿Y cómo puede? —preguntó Ysa.
 
-—Todavía no lo sé. —Volvió las manos hacia el fuego—. Cuando bajé del cerro, había un cartel en el portón. Yo no leía su lengua. Entré. Un guardia tuvo la bondad de explicarme lo que decía, y para eso usó una barra de hierro.
+—Todavía no lo sé. —Volvió las manos hacia el fuego—. Cuando bajé del cerro, había un cartel en el portón. Yo no leía su lengua, ni la hablaba. Entré. Un guardia gritó algo, y no entendí ni una palabra. Entonces me lo explicó con una barra de hierro.
 
 Nadie se movió.
 
-—Decía que los animales entraban por detrás.
+—Solo supe lo que decía el cartel meses después, cuando aprendí a leer. Decía que los animales entraban por detrás.
 
 Naru cerró los puños.
 

@@ -126,7 +126,7 @@ export default {
       ['Maghi si nasce, non si diventa.', 'Il mana cade su tutti, come la pioggia, ma solo alcuni nascono con un vaso dentro. Meditare aiuta a riempirlo; non crea il vaso.'],
       ['Gli spiriti sono mana vivo.', 'Gli «spiriti del vento» che giocano con un bambino possono essere il bambino stesso, che chiama il mana senza saperlo.'],
       ['Il mana ascolta quello che senti.', 'Molto più di quello che dici. Per questo chi non governa la propria rabbia non dovrebbe accendere nemmeno una candela.'],
-      ['Ci si teletrasporta solo dove si è già stati.', 'Non si spinge il corpo fino al luogo: si ricorda il luogo così bene che lui crede che tu sia già lì.'],
+      ['Ci si teletrasporta solo dove si è già stati.', 'Non si spinge il corpo fino al luogo: si ricorda il luogo così bene che lui crede che tu sia già lì. Ogni salto lascia vuoto chi salta.'],
       ['Troppo mana sveglia ciò che dorme.', 'Dove si accumula, le belve diventano più forti. Sulle montagne di FoxTree, qualcosa di blu ha cominciato a brillare tra le pietre.'],
       ['Anche la terra ha mana.', 'Non si vede, ma le piante lo sanno: dove il trifoglio nasce più scuro, sale. Lì il grano cresce fino alla spalla.'],
     ],

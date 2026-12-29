@@ -126,7 +126,7 @@ export default {
       ['On naît mage, on ne le devient pas.', 'La mana tombe sur tout le monde, comme la pluie, mais seuls certains naissent avec un pot à l’intérieur. Méditer aide à le remplir ; cela ne crée pas le pot.'],
       ['Les esprits sont de la mana vivante.', 'Les « esprits du vent » qui jouent avec un enfant sont peut-être l’enfant lui-même, qui appelle la mana sans le savoir.'],
       ['La mana écoute ce que tu ressens.', 'Bien plus que ce que tu dis. C’est pourquoi qui ne gouverne pas sa propre colère ne devrait pas allumer ne serait-ce qu’une bougie.'],
-      ['On ne se téléporte que là où l’on est déjà allé.', 'On ne pousse pas son corps jusqu’au lieu : on se souvient si bien du lieu qu’il croit qu’on y est déjà.'],
+      ['On ne se téléporte que là où l’on est déjà allé.', 'On ne pousse pas son corps jusqu’au lieu : on se souvient si bien du lieu qu’il croit qu’on y est déjà. Chaque saut laisse vide celui qui saute.'],
       ['Trop de mana réveille ce qui dort.', 'Là où elle s’accumule, les bêtes deviennent plus fortes. Dans les montagnes de FoxTree, quelque chose de bleu a commencé à briller entre les pierres.'],
       ['La terre aussi a de la mana.', 'On ne la voit pas, mais les plantes le savent : là où le trèfle pousse plus sombre, elle monte. Là, le blé arrive à hauteur d’épaule.'],
     ],

@@ -118,7 +118,7 @@ export default {
       ['El mago nace, no se hace.', 'El maná cae sobre todos, como la lluvia, pero solo algunos nacen con una vasija dentro. Meditar ayuda a llenarla; no crea la vasija.'],
       ['Los espíritus son maná vivo.', 'Los «espíritus del viento» que juegan con un niño pueden ser él mismo, llamando al maná sin saberlo.'],
       ['El maná escucha lo que sientes.', 'Mucho más que lo que dices. Por eso, quien no gobierna su propia rabia no debería encender ni una vela.'],
-      ['Solo te teletransportas a donde ya has estado.', 'No se empuja el cuerpo hasta el lugar: se recuerda el lugar tan bien que él cree que ya estás allí.'],
+      ['Solo te teletransportas a donde ya has estado.', 'No se empuja el cuerpo hasta el lugar: se recuerda el lugar tan bien que él cree que ya estás allí. Cada salto deja vacío a quien salta.'],
       ['Demasiado maná despierta lo que duerme.', 'Donde se acumula, las fieras se hacen más fuertes. En las montañas de FoxTree, algo azul ha empezado a brillar entre las piedras.'],
       ['La tierra también tiene maná.', 'No se ve, pero las plantas lo saben: donde el trébol nace más oscuro, sube. Allí el trigo crece a la altura del hombro.'],
     ],

@@ -120,7 +120,7 @@ export default {
       ['Mago nasce, não se faz.', 'A mana cai em todo mundo, como a chuva, mas só alguns nascem com um pote dentro. Meditar ajuda a enchê-lo; não cria o pote.'],
       ['Espíritos são mana viva.', 'Os "espíritos do vento" que brincam com uma criança podem ser ela mesma, chamando a mana sem saber.'],
       ['A mana escuta o que você sente.', 'Muito mais do que o que você diz. Por isso quem não governa a própria raiva não devia acender nem uma vela.'],
-      ['Só se teleporta para onde já se esteve.', 'Não se empurra o corpo até o lugar: lembra-se do lugar tão bem que ele acredita que você já está lá.'],
+      ['Só se teleporta para onde já se esteve.', 'Não se empurra o corpo até o lugar: lembra-se do lugar tão bem que ele acredita que você já está lá. Cada salto esvazia quem salta.'],
       ['Mana demais acorda o que dorme.', 'Onde ela se acumula, as feras ficam mais fortes. Nas montanhas de FoxTree, alguma coisa azul começou a brilhar entre as pedras.'],
       ['A terra também tem mana.', 'Não se vê, mas as plantas sabem: onde o trevo nasce mais escuro, ela sobe. Ali o trigo cresce na altura do ombro.'],
     ],

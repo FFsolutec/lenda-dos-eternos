@@ -10,41 +10,87 @@ resumo: "Seis años después, Arum vuelve a casa. Ya no es la misma, y él tampo
 
 ### 1.1 El regreso
 
-Por las aguas que venían del norte, rumbo a su tierra, la nostalgia golpeaba desde lejos. Cuanto más se acercaba Arum, más recuerdos llegaban.
+Los que lo habían traído se detuvieron en la última isla.
 
-El primero fue un olor. Humo de leña de roble. No había ningún roble a tres semanas de distancia, solo el mar gris y el crujido del barco, pero cerró los ojos y estaba en casa, con el techo bajo y la olla al fuego.
+De allí hacia el sur, un paso más podía matarlos. Se quedaron a la orilla del agua mientras pudieron. Cuando Arum se volvió para darles las gracias, la niebla ya se había cerrado sobre las piedras.
 
-El segundo fue una voz de niño. Esa intentó apartarla, porque la voz se había detenido en el tiempo. En su memoria, Naru le hablaba como un niño de siete años, la edad que tenía el día de la partida. Hacía seis años de eso.
+Estaba solo en el fin del mundo. O en el principio, según quién contara.
 
-—¿Se está riendo o le duele algo? —preguntó el barquero.
+De allí a su tierra había demasiada distancia para cualquier barco. Él lo sabía mejor que nadie, porque a la ida había venido de piedra en piedra, por las malas, y había tardado casi un año.
 
-—Un poco de cada.
+La vuelta sería otra cosa. Se sentó. Respiró despacio, hasta llenar lo que había que llenar. Cerró los ojos y recordó una piedra negra y larga, con la forma de un pez dormido.
 
-El barquero era un bestial viejo, de la gente de las nutrias, que se quejaba mucho y cobraba caro. Había ido a buscarlo a la última isla del norte, la última antes de la nada, y aquella mañana había empezado a quejarse antes incluso de arrimar el barco.
+El viento cambió de lado.
 
-—¡No fue esto lo que acordamos! —había gritado, de pie en la proa, con la niebla por la cintura—. Usted tenía que haber llegado antes. Sabe cómo es este lugar, y encima me hace esperar.
+Abrió los ojos encima del pez.
+
+---
+
+Cada salto lo dejaba vacío, y entonces había que esperar. Esperar era lo peor. Cuanto más se acercaba, más recuerdos llegaban.
+
+El primero fue un olor. Humo de leña de roble. No había ningún roble a tres semanas de distancia, solo el mar gris batiendo contra la piedra, pero cerró los ojos y estaba en casa, con el techo bajo y la olla al fuego.
+
+Era solo un recuerdo. No era un salto. Ese ya lo había intentado, una vez, y no le gustaba pensar en lo que había pasado.
+
+En la isla siguiente vivían aves, miles, todas hablando al mismo tiempo y ninguna escuchando. Arum pensó en Ysa, que a los cuatro años ya cenaba así, y se rio en voz alta. Las aves se callaron, ofendidas.
+
+Después vino una con un solo árbol, torcido, agarrado a la roca como quien no piensa irse. Durmió apoyado en él. No era ni una rama del otro, del que estaba en medio de su ciudad. Pero tenía un nido. Por la mañana, antes de marcharse, pidió permiso, y no supo bien a quién.
+
+Después, una de hierba alta. Pasó el viento, la isla entera fue del verde a la plata, y Arum tuvo que sentarse.
+
+Fue allí donde vino una voz de niño. Esa intentó apartarla, porque la voz se había detenido en el tiempo. En su memoria, Naru le hablaba como un niño de siete años, la edad que tenía el día de la partida. Hacía seis años de eso.
+
+Echó la cuenta de los años que debía de tener ahora aquella voz. No le gustó el resultado.
+
+Las islas fueron quedando más cerca unas de otras, y el maná, más ralo. Al principio, una noche bastaba para llenarse. Después fueron dos. Después, tres.
+
+A la tercera semana llegó a la primera que tenía humo de verdad. Faltaba un solo salto: la playa del otro lado, de donde había partido. La recordaba muy bien. Una cabaña de redes, un barco volcado, un tocón donde se había sentado a atarse la bota. Cerró los ojos y pensó en aquello con todas sus fuerzas.
+
+Abrió los ojos en el mismo lugar.
+
+Lo intentó otra vez. Una gaviota lo observaba, con pena.
+
+Algo había cambiado en aquella playa. Quizá solo el tocón. Bastaba.
+
+—Ahora aparece usted —dijo alguien detrás de él.
+
+---
+
+El barquero era un bestial viejo, de la gente de las nutrias, que se quejaba mucho y cobraba caro. Ningún otro iba tan al norte. Seis años antes había dejado a Arum en aquella misma isla, la última donde alguien encendía todavía un fuego.
+
+—¡No fue esto lo que acordamos! —El viejo soltó la red en el suelo—. Usted dijo que volvía antes del invierno.
+
+—He vuelto antes del invierno.
+
+—¡Seis inviernos después!
 
 —Perdón.
 
-—El único con valor suficiente para venir hasta aquí, Arum. ¡El único! Y es justo a él a quien dejan esperando.
+—Le guardé el sitio en el barco. ¡El primer año entero! El único con valor suficiente para venir hasta aquí, Arum. ¡El único! Y es justo a él a quien dejan esperando.
 
-Arum había mirado atrás. La niebla ya se cerraba sobre las piedras por donde había venido.
+Arum miró atrás. La niebla ya se cerraba sobre las piedras por donde había venido.
 
 *Valor, venir hasta aquí*, pensó. *Valor es pasar de aquí.*
 
 No dijo nada. Subió al barco, y los dos partieron hacia el sur.
 
-Ahora, con la isla perdida en la distancia, el viejo remaba y miraba. Miraba la capa rota. Miraba la cicatriz nueva que subía por el brazo de Arum, una línea sin pelo de la muñeca al codo.
+El humo de la cabaña los siguió un buen trecho. Era de roble. Arum cerró los ojos.
 
-—¿Qué anduvo haciendo usted en aquella isla? —preguntó, por fin—. Cuando lo dejé allí, me acuerdo bien, tenía menos cicatrices.
+—¿Se está riendo o le duele algo? —preguntó el barquero.
 
-—No fue en la isla.
+—Un poco de cada.
+
+El viejo remaba y miraba. Miraba la capa rota. Miraba la cicatriz nueva que subía por el brazo de Arum, una línea sin pelo de la muñeca al codo.
+
+—¿Qué anduvo haciendo usted por allá? —preguntó, por fin—. Cuando lo dejé aquí, me acuerdo bien, tenía menos cicatrices.
+
+—Anduve más arriba.
 
 El remo se detuvo a mitad de camino.
 
-—Después de ella no hay nada.
+—Más arriba solo hay piedra. Y después de la piedra no hay nada.
 
-—Sí que hay. Hay muchas maravillas que ver más allá de aquella isla. Solo que no todas son mansas. —Arum se bajó la manga sobre el brazo—. Tu valor te trajo hasta allí, y eso es más de lo que cualquier otro puede decir. Mi consejo es que te conformes con ese punto. De allí en adelante, poca gente está preparada para lo que existe.
+—Sí que hay. Hay muchas maravillas que ver más allá de la última piedra. Solo que no todas son mansas. —Arum se bajó la manga sobre el brazo—. Tu valor te trajo hasta tu isla, y eso es más de lo que cualquier otro puede decir. Mi consejo es que te conformes con ese punto. De allí en adelante, poca gente está preparada para lo que existe.
 
 —¿Y qué es lo que existe?
 
@@ -72,9 +118,15 @@ Allí se podía sentir en la lengua, con sabor a metal y a lluvia. Al lado de aq
 
 El barquero miró hacia el norte, donde no se veía nada.
 
-—¿Y cómo salió usted de allí hasta la isla?
+—¿Y cómo salió usted de allí?
 
-—Me trajeron. Allí también existen seres como nosotros. —Arum tardó en decir el resto—. Como nosotros, pero no iguales. Nosotros vamos juntando maná a medida que crecemos. Ellos nacen de él. El maná los moldeó, y sin él no son nada. Salir de allí les puede costar la vida. Lo máximo que pudieron hacer por mí fue llevarme hasta la isla, donde todavía queda un poco de este de aquí.
+—Me trajeron. Allí también existen seres como nosotros. —Arum tardó en decir el resto—. Como nosotros, pero no iguales. Nosotros vamos juntando maná a medida que crecemos. Ellos nacen de él. El maná los moldeó, y sin él no son nada. Salir de allí les puede costar la vida. Lo máximo que pudieron hacer por mí fue llevarme hasta la última piedra, donde todavía queda un poco de este de aquí.
+
+—¿Y de la última piedra hasta mi isla? No vi ningún barco.
+
+—Tengo buena memoria —dijo Arum.
+
+El viejo esperó el resto de la respuesta. No había resto.
 
 —Pobrecillos.
 
@@ -90,7 +142,7 @@ El agua respondió. Las luces parpadearon todas juntas, una sola vez, y después
 
 El barquero lo vio todo, y por primera vez en el viaje no se quejó de nada.
 
-Otras islas fueron apareciendo por el camino, primero una, días después dos más, luego muchas. A la tercera semana apareció una línea oscura en el horizonte y, sobre ella, blancas, las montañas que conocía desde antes de saber hablar. Arum se puso de pie en la proa. Se había enfrentado a fieras del tamaño de colinas. Había dormido en zanjas, atravesado ciudades donde las máquinas respiraban, conversado con seres que sabían el nombre de cada estrella.
+Al tercer día apareció una línea oscura en el horizonte y, sobre ella, blancas, las montañas que conocía desde antes de saber hablar. Arum se puso de pie en la proa. Se había enfrentado a fieras del tamaño de colinas. Había dormido en zanjas, atravesado ciudades donde las máquinas respiraban, conversado con seres que sabían el nombre de cada estrella.
 
 Nunca había sentido tanto miedo.
 

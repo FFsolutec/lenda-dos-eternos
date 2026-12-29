@@ -126,7 +126,7 @@ export default {
       ['Zum Magier wird man geboren, nicht gemacht.', 'Mana fällt auf alle, wie Regen, aber nur manche werden mit einem Krug im Inneren geboren. Meditieren hilft, ihn zu füllen; es erschafft den Krug nicht.'],
       ['Geister sind lebendiges Mana.', 'Die „Windgeister“, die mit einem Kind spielen, sind vielleicht das Kind selbst, das Mana ruft, ohne es zu wissen.'],
       ['Mana hört auf das, was du fühlst.', 'Viel mehr als auf das, was du sagst. Darum sollte, wer seinen eigenen Zorn nicht beherrscht, nicht einmal eine Kerze anzünden.'],
-      ['Teleportieren kann man sich nur dorthin, wo man schon war.', 'Man schiebt nicht den Körper an den Ort: Man erinnert sich so genau an den Ort, dass er glaubt, man sei schon da.'],
+      ['Teleportieren kann man sich nur dorthin, wo man schon war.', 'Man schiebt nicht den Körper an den Ort: Man erinnert sich so genau an den Ort, dass er glaubt, man sei schon da. Jeder Sprung lässt einen leer zurück.'],
       ['Zu viel Mana weckt, was schläft.', 'Wo es sich sammelt, werden die Bestien stärker. In den Bergen von FoxTree hat etwas Blaues zwischen den Steinen zu leuchten begonnen.'],
       ['Auch die Erde hat Mana.', 'Man sieht es nicht, aber die Pflanzen wissen es: Wo der Klee dunkler wächst, steigt es auf. Dort wird der Weizen schulterhoch.'],
     ],

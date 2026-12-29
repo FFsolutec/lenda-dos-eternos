@@ -118,7 +118,7 @@ export default {
       ['A mage is born, not made.', 'Mana falls on everyone, like rain, but only some are born with a pot inside. Meditating helps to fill it; it does not create the pot.'],
       ['Spirits are living mana.', 'The “wind spirits” that play with a child may be the child, calling mana without knowing it.'],
       ['Mana listens to what you feel.', 'Far more than to what you say. That is why whoever cannot rule his own anger should not light so much as a candle.'],
-      ['You can only teleport to where you have already been.', 'You do not push your body to the place: you remember the place so well that it believes you are already there.'],
+      ['You can only teleport to where you have already been.', 'You do not push your body to the place: you remember the place so well that it believes you are already there. Every leap leaves you empty.'],
       ['Too much mana wakes what sleeps.', 'Where it gathers, beasts grow stronger. In the mountains of FoxTree, something blue has begun to shine between the stones.'],
       ['The earth has mana too.', 'You cannot see it, but the plants know: where the clover grows darker, it rises. There the wheat grows shoulder-high.'],
     ],

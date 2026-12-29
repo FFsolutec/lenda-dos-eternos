@@ -10,41 +10,87 @@ resumo: "Six years later, Arum comes home. It is no longer the same, and neither
 
 ### 1.1 The return
 
-On the waters coming down from the north, bound for his own land, homesickness struck from far off. The closer Arum came, the more memories arrived.
+Those who had brought him stopped at the last island.
 
-The first was a smell. Oak smoke. There was not an oak within three weeks of him, only the grey sea and the creaking of the boat, but he closed his eyes and he was home, with the low roof and the pot on the fire.
+From there on toward the south, one more step could kill them. They stayed at the water's edge for as long as they could. When Arum turned to thank them, the mist had already closed over the stones.
 
-The second was a child's voice. That one he tried to push away, because the voice had stopped in time. In his memory, Naru spoke to him as a boy of seven, the age he had been on the day Arum left. That was six years ago.
+He was alone at the end of the world. Or at the beginning, depending on who was counting.
 
-"Are you laughing, sir, or are you in pain?" asked the boatman.
+From there to his own land was too far for any boat. He knew it better than anyone, because on the way out he had gone from rock to rock, the hard way, and it had taken him almost a year.
 
-"A little of each."
+The way back would be another matter. He sat down. He breathed slowly, until he had filled what there was to fill. He closed his eyes and remembered a long black rock, shaped like a sleeping fish.
 
-The boatman was an old beastman of the otter people, who complained a great deal and charged a lot. He had come to fetch him from the last island to the north, the last one before nothing, and that morning he had started complaining before the boat even touched the shore.
+The wind changed sides.
 
-"This isn't what we agreed!" he had shouted, standing at the bow with the mist up to his waist. "You should have been here earlier, sir. You know what this place is like, and still you keep me waiting."
+He opened his eyes on top of the fish.
+
+---
+
+Each leap left him empty, and then he had to wait. Waiting was the worst part. The closer he came, the more memories arrived.
+
+The first was a smell. Oak smoke. There was not an oak within three weeks of him, only the grey sea beating on the rock, but he closed his eyes and he was home, with the low roof and the pot on the fire.
+
+It was only a memory. It was not a leap. That one he had already tried, once, and he did not like to think about what had come of it.
+
+On the next island lived birds, thousands of them, all talking at the same time and none of them listening. Arum thought of Ysa, who at four years old already had dinner that way, and laughed out loud. The birds fell silent, offended.
+
+Then came one with a single tree, crooked, holding on to the rock like someone with no plans to leave. He slept against it. It was not even a branch of the other one, the one that stood in the middle of his city. But it had a nest. In the morning, before he left, he said excuse me, and was not quite sure to whom.
+
+Then, one of tall grass. The wind passed, the whole island went from green to silver, and Arum had to sit down.
+
+That was where the child's voice came. That one he tried to push away, because the voice had stopped in time. In his memory, Naru spoke to him as a boy of seven, the age he had been on the day Arum left. That was six years ago.
+
+He worked out how old that voice must be by now. He did not like the answer.
+
+The islands came closer and closer together, and the mana grew thinner. At first, one night was enough to fill up. Then it took two. Then, three.
+
+In the third week, he reached the first one with real smoke. There was only one leap left: the beach on the other side, the one he had set out from. He remembered it very well. A net shed, an overturned boat, a stump where he had sat down to tie his boot. He closed his eyes and thought of it with all his strength.
+
+He opened his eyes in the same place.
+
+He tried again. A seagull watched him with pity.
+
+Something on that beach had changed. Perhaps only the stump. It was enough.
+
+"Now you turn up, sir," said someone behind him.
+
+---
+
+The boatman was an old beastman of the otter people, who complained a great deal and charged a lot. No other went so far north. Six years earlier, he had left Arum on that very island, the last one where anybody still lit a fire.
+
+"This isn't what we agreed!" The old man dropped his net on the ground. "You said you'd be back before winter, sir."
+
+"I am back before winter."
+
+"Six winters later!"
 
 "Forgive me."
 
-"The only one with enough courage to come all the way out here, Arum. The only one! And he's the very one who gets left waiting."
+"I kept your place in the boat. The whole first year! The only one with enough courage to come all the way out here, Arum. The only one! And he's the very one who gets left waiting."
 
-Arum had looked back. The mist was already closing over the stones he had come by.
+Arum looked back. The mist was already closing over the rocks he had come by.
 
 *Courage, to come this far*, he thought. *Courage is going past here.*
 
 He said nothing. He got into the boat, and the two of them set off south.
 
-Now, with the island lost in the distance, the old man rowed and looked. He looked at the torn cloak. He looked at the new scar that climbed Arum's arm, a furless line from wrist to elbow.
+The smoke from the hut followed them for a good while. It was oak. Arum closed his eyes.
 
-"What have you been up to on that island, sir?" he asked, at last. "When I left you there, I remember it well, you had fewer scars."
+"Are you laughing, sir, or are you in pain?" asked the boatman.
 
-"It wasn't on the island."
+"A little of each."
+
+The old man rowed and looked. He looked at the torn cloak. He looked at the new scar that climbed Arum's arm, a furless line from wrist to elbow.
+
+"What have you been up to out there, sir?" he asked, at last. "When I left you here, I remember it well, you had fewer scars."
+
+"I went further up."
 
 The oar stopped halfway through its stroke.
 
-"There's nothing after it."
+"Further up there's only rock. And after the rock there's nothing."
 
-"There is. There are many wonders to see beyond that island. Only not all of them are tame." Arum pulled his sleeve down over his arm. "Your courage brought you that far, and that's more than anyone else can say. My advice is to be content with that point. From there on, few people are ready for what exists."
+"There is. There are many wonders to see beyond the last rock. Only not all of them are tame." Arum pulled his sleeve down over his arm. "Your courage brought you as far as your island, and that's more than anyone else can say. My advice is to be content with that point. From there on, few people are ready for what exists."
 
 "And what is it that exists?"
 
@@ -72,9 +118,15 @@ There, you could feel it on your tongue, with a taste of metal and rain. Next to
 
 The boatman looked north, where there was nothing to be seen.
 
-"And how did you get from there to the island, sir?"
+"And how did you get out of there, sir?"
 
-"I was brought. There are beings like us there too." Arum took his time over the rest. "Like us, but not the same. We gather mana as we grow. They are born of it. Mana shaped them, and without it they are nothing. Leaving that place can cost them their lives. The most they could do for me was to take me as far as the island, where there is still a little of this left."
+"I was brought. There are beings like us there too." Arum took his time over the rest. "Like us, but not the same. We gather mana as we grow. They are born of it. Mana shaped them, and without it they are nothing. Leaving that place can cost them their lives. The most they could do for me was to take me as far as the last rock, where there is still a little of this left."
+
+"And from the last rock to my island? I saw no boat."
+
+"I have a good memory," said Arum.
+
+The old man waited for the rest of the answer. There was no rest.
 
 "Poor things."
 
@@ -90,7 +142,7 @@ The water answered. The lights blinked all together, just once, and then let go,
 
 The boatman saw it all, and for the first time on the voyage he had nothing to complain about.
 
-Other islands began to appear along the way, first one, days later two more, then many. In the third week a dark line appeared on the horizon, and above it, white, the mountains he had known since before he could speak. Arum stood up at the bow. He had faced beasts the size of hills. He had slept in ditches, crossed cities where the machines breathed, talked with beings who knew the name of every star.
+On the third day a dark line appeared on the horizon, and above it, white, the mountains he had known since before he could speak. Arum stood up at the bow. He had faced beasts the size of hills. He had slept in ditches, crossed cities where the machines breathed, talked with beings who knew the name of every star.
 
 He had never been so afraid.
 

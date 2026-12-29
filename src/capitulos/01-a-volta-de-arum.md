@@ -10,41 +10,87 @@ resumo: "Seis anos depois, Arum volta para casa. Ela não é mais a mesma, e ele
 
 ### 1.1 A volta
 
-Pelas águas vindas do norte, rumo à sua terra, a saudade batia de longe. Quanto mais Arum se aproximava, mais lembranças vinham.
+Os que o trouxeram pararam na última ilha.
 
-A primeira foi um cheiro. Fumaça de lenha de carvalho. Não havia carvalho nenhum a três semanas de distância, só o mar cinzento e o rangido do barco, mas ele fechou os olhos e estava em casa, com o telhado baixo e a panela no fogo.
+Dali para o sul, um passo a mais podia matá-los. Ficaram na beira da água enquanto puderam. Quando Arum se virou para agradecer, a névoa já tinha se fechado sobre as pedras.
 
-A segunda foi uma voz de criança. Essa ele tentou afastar, porque a voz tinha parado no tempo. Naru falava com ele na memória como um menino de sete anos, a idade que tinha no dia da partida. Fazia seis anos.
+Estava sozinho no fim do mundo. Ou no começo, dependendo de quem contasse.
 
-— O senhor está rindo ou está com dor? — perguntou o barqueiro.
+Dali até a sua terra era longe demais para qualquer barco. Ele sabia disso melhor do que ninguém, porque na ida viera de pedra em pedra, do jeito difícil, e levara quase um ano.
 
-— Um pouco de cada.
+A volta seria outra coisa. Sentou-se. Respirou devagar, até encher o que havia para encher. Fechou os olhos e se lembrou de uma pedra preta e comprida, com o formato de um peixe dormindo.
 
-O barqueiro era um bestial velho, da gente das lontras, que reclamava muito e cobrava caro. Fora buscá-lo na última ilha ao norte, a última antes do nada, e naquela manhã começara a reclamar antes mesmo de encostar o barco.
+O vento mudou de lado.
 
-— Não foi esse o combinado! — gritara, de pé na proa, com a névoa pela cintura. — O senhor devia ter chegado mais cedo. Sabe como é este lugar, e ainda me faz esperar.
+Abriu os olhos em cima do peixe.
+
+---
+
+Cada salto o deixava vazio, e então era preciso esperar. Esperar era a pior parte. Quanto mais ele se aproximava, mais lembranças vinham.
+
+A primeira foi um cheiro. Fumaça de lenha de carvalho. Não havia carvalho nenhum a três semanas de distância, só o mar cinzento batendo na pedra, mas ele fechou os olhos e estava em casa, com o telhado baixo e a panela no fogo.
+
+Era só lembrança. Não era um salto. Esse ele já tinha tentado, uma vez, e não gostava de pensar no que acontecera.
+
+Na ilha seguinte moravam aves, milhares, todas falando ao mesmo tempo e nenhuma escutando. Arum pensou em Ysa, que aos quatro anos já jantava daquele jeito, e riu alto. As aves se calaram, ofendidas.
+
+Depois veio uma com uma árvore só, torta, agarrada à rocha como quem não pretende sair. Ele dormiu encostado nela. Não era nem um galho da outra, da que ficava no meio da sua cidade. Mas tinha um ninho. De manhã, antes de ir embora, pediu licença, e não soube bem a quem.
+
+Depois, uma de capim alto. O vento passou, a ilha inteira foi do verde para o prata, e Arum precisou se sentar.
+
+Foi ali que veio uma voz de criança. Essa ele tentou afastar, porque a voz tinha parado no tempo. Naru falava com ele na memória como um menino de sete anos, a idade que tinha no dia da partida. Fazia seis anos.
+
+Fez a conta de quantos anos aquela voz devia ter agora. Não gostou do resultado.
+
+As ilhas foram ficando mais próximas umas das outras, e a mana, mais rala. No começo, uma noite bastava para encher. Depois foram duas. Depois, três.
+
+Na terceira semana, chegou à primeira que tinha fumaça de verdade. Faltava um salto só: a praia do outro lado, de onde partira. Lembrava-se dela muito bem. Uma cabana de redes, um barco virado, um toco onde se sentara para amarrar a bota. Fechou os olhos e pensou naquilo com toda a força.
+
+Abriu os olhos no mesmo lugar.
+
+Tentou outra vez. Uma gaivota o observava, com pena.
+
+Alguma coisa naquela praia tinha mudado. Talvez só o toco. Bastava.
+
+— Agora o senhor aparece — disse alguém atrás dele.
+
+---
+
+O barqueiro era um bestial velho, da gente das lontras, que reclamava muito e cobrava caro. Nenhum outro ia tão longe para o norte. Seis anos antes, tinha deixado Arum naquela mesma ilha, a última onde alguém ainda acendia um fogo.
+
+— Não foi esse o combinado! — O velho largou a rede no chão. — O senhor disse que voltava antes do inverno.
+
+— Eu voltei antes do inverno.
+
+— Seis invernos depois!
 
 — Perdão.
 
-— O único com coragem suficiente para vir até aqui, Arum. O único! E é justo ele que fica esperando.
+— Guardei o seu lugar no barco. O primeiro ano inteiro! O único com coragem suficiente para vir até aqui, Arum. O único! E é justo ele que fica esperando.
 
-Arum tinha olhado para trás. A névoa já se fechava sobre as pedras por onde ele viera.
+Arum olhou para trás. A névoa já se fechava sobre as pedras por onde ele viera.
 
 *Coragem, vir até aqui*, pensou. *Coragem é passar daqui.*
 
 Não disse nada. Entrou no barco, e os dois partiram para o sul.
 
-Agora, com a ilha perdida na distância, o velho remava e olhava. Olhava para a capa rasgada. Olhava para a cicatriz nova que subia pelo braço de Arum, um risco sem pelo do pulso ao cotovelo.
+A fumaça da cabana foi atrás deles por um bom pedaço. Era de carvalho. Arum fechou os olhos.
 
-— O que o senhor andou fazendo naquela ilha? — perguntou, por fim. — Quando deixei o senhor lá, lembro bem, tinha menos cicatriz.
+— O senhor está rindo ou está com dor? — perguntou o barqueiro.
 
-— Não foi na ilha.
+— Um pouco de cada.
+
+O velho remava e olhava. Olhava para a capa rasgada. Olhava para a cicatriz nova que subia pelo braço de Arum, um risco sem pelo do pulso ao cotovelo.
+
+— O que o senhor andou fazendo por lá? — perguntou, por fim. — Quando deixei o senhor aqui, lembro bem, tinha menos cicatriz.
+
+— Andei mais para cima.
 
 O remo parou no meio do caminho.
 
-— Depois dela não tem nada.
+— Mais para cima só tem pedra. E depois da pedra não tem nada.
 
-— Tem. Há muitas maravilhas para ver além daquela ilha. Só que nem todas são mansas. — Arum puxou a manga sobre o braço. — A sua coragem trouxe você até ali, e isso é mais do que qualquer outro pode dizer. Meu conselho é que se contente com esse ponto. Dali em diante, pouca gente está pronta para o que existe.
+— Tem. Há muitas maravilhas para ver além da última pedra. Só que nem todas são mansas. — Arum puxou a manga sobre o braço. — A sua coragem trouxe você até a sua ilha, e isso é mais do que qualquer outro pode dizer. Meu conselho é que se contente com esse ponto. Dali em diante, pouca gente está pronta para o que existe.
 
 — E o que é que existe?
 
@@ -72,9 +118,15 @@ Lá, dava para senti-la na língua, com gosto de metal e chuva. Perto daquilo, a
 
 O barqueiro olhou para o norte, onde não se via nada.
 
-— E como foi que o senhor saiu de lá até a ilha?
+— E como foi que o senhor saiu de lá?
 
-— Trouxeram-me. Lá também existem seres como nós. — Arum demorou no resto. — Como nós, mas não iguais. Nós vamos juntando mana conforme crescemos. Eles nascem dela. A mana os moldou, e sem ela não são nada. Sair de lá pode custar a vida. O máximo que puderam fazer por mim foi me levar até a ilha, onde ainda resta um pouco desta aqui.
+— Trouxeram-me. Lá também existem seres como nós. — Arum demorou no resto. — Como nós, mas não iguais. Nós vamos juntando mana conforme crescemos. Eles nascem dela. A mana os moldou, e sem ela não são nada. Sair de lá pode custar a vida. O máximo que puderam fazer por mim foi me levar até a última pedra, onde ainda resta um pouco desta aqui.
+
+— E da última pedra até a minha ilha? Não vi barco nenhum.
+
+— Tenho boa memória — disse Arum.
+
+O velho esperou o resto da resposta. Não havia resto.
 
 — Coitados.
 
@@ -90,7 +142,7 @@ A água respondeu. As luzes piscaram todas juntas, uma vez só, e depois foram s
 
 O barqueiro viu tudo, e pela primeira vez na viagem não reclamou de nada.
 
-Outras ilhas foram aparecendo no caminho, primeiro uma, dias depois mais duas, depois muitas. Na terceira semana, uma linha escura apareceu no horizonte, e sobre ela, brancas, as montanhas que conhecia desde antes de saber falar. Arum ficou de pé na proa. Tinha enfrentado feras do tamanho de colinas. Tinha dormido em valas, atravessado cidades onde as máquinas respiravam, conversado com seres que sabiam o nome de cada estrela.
+No terceiro dia, uma linha escura apareceu no horizonte, e sobre ela, brancas, as montanhas que conhecia desde antes de saber falar. Arum ficou de pé na proa. Tinha enfrentado feras do tamanho de colinas. Tinha dormido em valas, atravessado cidades onde as máquinas respiravam, conversado com seres que sabiam o nome de cada estrela.
 
 Nunca sentira tanto medo.
 

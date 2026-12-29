@@ -1,0 +1,104 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { textos, url, rotas } from '../../../i18n/index.js';
+import { capitulosDe } from '../../../lib/capitulos.js';
+
+export function getStaticPaths() {
+  return rotas().flatMap(({ params, props }) =>
+    capitulosDe(props.lang).map((c, i) => ({ params: { ...params, slug: c.slug }, props: { ...props, i } })));
+}
+const { lang, i } = Astro.props;
+const t = textos(lang);
+const capitulos = capitulosDe(lang);
+const c = capitulos[i];
+const anterior = capitulos[i - 1];
+const proximo = capitulos[i + 1];
+const { Conteudo } = c;
+const descricao = c.epigrafe ? `${c.rotulo}: ${c.titulo}. "${c.epigrafe}"` : `${c.rotulo}: ${c.titulo}`;
+const caminho = `/capitulos/${c.slug}`;
+const [aspa1, aspa2] = t.ui.aspas ?? ['“', '”'];
+const alvo = lang; // o tradutor do Chrome usa 'zh' para o chinês simplificado
+---
+<Base lang={lang} caminho={caminho} titulo={c.titulo} descricao={descricao} imagem={c.imagem} leitura>
+  <article class="coluna" data-slug={c.slug} data-titulo={c.titulo}>
+    <header class="cab">
+      <div class="rot">{c.rotulo}</div>
+      <h1>{c.titulo}</h1>
+      {c.epigrafe && (
+        <blockquote class="epigrafe">
+          {aspa1}{c.epigrafe}{aspa2}
+          <cite>— {t.ui.nome}</cite>
+        </blockquote>
+      )}
+    </header>
+    {c.imagem && (
+      <div class="ilustra"><img src={c.imagem} alt={c.alt} width="1600" height="900" /></div>
+    )}
+    {!c.traduzido && (
+      <aside class="aviso-traducao">
+        <p class="aviso-texto" role="status">{t.cap.trad.aviso}</p>
+        <p>
+          <button class="botao traduzir" type="button" hidden>{t.cap.trad.traduzir}</button>
+          <a class="botao" href={url('en', caminho)} hreflang="en">{t.cap.trad.ingles}</a>
+        </p>
+      </aside>
+    )}
+    <div class="texto" lang={c.traduzido ? undefined : 'pt-BR'} dir={c.traduzido ? undefined : 'ltr'}>
+      <Conteudo />
+    </div>
+    <nav class="navega" aria-label={t.cap.nav}>
+      {anterior && <a href={url(lang, `/capitulos/${anterior.slug}`)}><small>{t.cap.ant}</small>{anterior.titulo}</a>}
+      {proximo
+        ? <a class="prox" href={url(lang, `/capitulos/${proximo.slug}`)}><small>{t.cap.prox}</small>{proximo.titulo}</a>
+        : <a class="prox" href={url(lang, '/historia')}><small>{t.cap.fim}</small>{t.cap.voltar}</a>}
+    </nav>
+    {!proximo && <p class="fim-provisorio">{t.hist.fim}</p>}
+  </article>
+  {!c.traduzido && (
+    <script is:inline define:vars={{ alvo, m: t.cap.trad }}>
+      // Tradução na hora, feita pelo próprio navegador (Chrome no computador): nada sai do aparelho.
+      (async () => {
+        if (!('Translator' in self)) return;
+        const par = { sourceLanguage: 'pt', targetLanguage: alvo };
+        const estado = await Translator.availability(par).catch(() => 'unavailable');
+        if (estado === 'unavailable') return;
+        const botao = document.querySelector('.traduzir');
+        const texto = document.querySelector('.texto');
+        const aviso = document.querySelector('.aviso-texto');
+        const traduzir = async () => {
+          botao.disabled = true;
+          aviso.textContent = m.andando;
+          try {
+            const tradutor = await Translator.create(par);
+            for (const el of texto.querySelectorAll('p, h2, h3, li')) {
+              el.textContent = await tradutor.translate(el.innerText);
+              el.lang = alvo;
+              el.dir = document.documentElement.dir || 'ltr';
+            }
+            aviso.textContent = m.pronto;
+            botao.hidden = true;
+          } catch (e) {
+            aviso.textContent = m.falhou;
+            botao.disabled = false;
+          }
+        };
+        botao.hidden = false;
+        botao.addEventListener('click', traduzir);
+        if (estado === 'available') traduzir();
+      })();
+    </script>
+  )}
+  <script is:inline>
+    try {
+      const a = document.querySelector('article');
+      localStorage.setItem('ultimo', JSON.stringify({ slug: a.dataset.slug, titulo: a.dataset.titulo }));
+      const marcarLido = () => {
+        if (innerHeight + scrollY < document.documentElement.scrollHeight - 400) return;
+        const lidos = JSON.parse(localStorage.getItem('lidos') || '[]');
+        if (!lidos.includes(a.dataset.slug)) { lidos.push(a.dataset.slug); localStorage.setItem('lidos', JSON.stringify(lidos)); }
+        removeEventListener('scroll', marcarLido);
+      };
+      addEventListener('scroll', marcarLido, { passive: true });
+    } catch (e) {}
+  </script>
+</Base>

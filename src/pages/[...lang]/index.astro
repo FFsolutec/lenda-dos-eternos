@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import { textos, url, rotas } from '../../i18n/index.js';
+import { capitulosDe } from '../../lib/capitulos.js';
+export const getStaticPaths = () => rotas();
+const { lang } = Astro.props;
+const t = textos(lang);
+const capitulos = capitulosDe(lang);
+const entradas = [['/historia', 'luz1'], ['/mundo', 'arum-neve'], ['/personagens', 'elenco'], ['/arte', 'luz3']]
+  .map(([href, img], i) => ({ nome: t.ui.nav[i], href, img, texto: t.home.ent[i] }));
+const continuar = { base: url(lang, '/capitulos/'), pre: t.home.contPre, titulos: Object.fromEntries(capitulos.map((c) => [c.slug, c.titulo])) };
+---
+<Base lang={lang} caminho="/">
+  <div class="capa">
+    <img src="/img/luz6.webp" alt={t.home.alt} width="1600" height="900" fetchpriority="high" />
+  </div>
+  <div class="titulo-obra">
+    <h1>{t.ui.nome}</h1>
+    <p class="sub">{t.home.sub}</p>
+  </div>
+  <div class="coluna">
+    <div class="sinopse">{t.home.sin.map((p) => <p>{p}</p>)}</div>
+    <div class="botoes">
+      <a class="botao cheio" href={url(lang, `/capitulos/${capitulos[0].slug}`)}>{t.home.ler}</a>
+      <a class="botao continuar" href="#" hidden>{t.home.cont}</a>
+    </div>
+    <blockquote class="citacao">{t.home.cita}<cite>{t.home.citaDe}</cite></blockquote>
+    <div class="cartoes">
+      {entradas.map((e) => (
+        <a class="cartao" href={url(lang, e.href)}>
+          <img src={`/img/${e.img}.webp`} alt="" width="1600" height="900" loading="lazy" />
+          <div><h3>{e.nome}</h3><p>{e.texto}</p></div>
+        </a>
+      ))}
+    </div>
+  </div>
+  <script is:inline define:vars={{ continuar }}>
+    try {
+      const ult = JSON.parse(localStorage.getItem('ultimo') || 'null');
+      if (ult && continuar.titulos[ult.slug]) {
+        const b = document.querySelector('.continuar');
+        b.href = continuar.base + ult.slug;
+        b.textContent = continuar.pre + continuar.titulos[ult.slug];
+        b.hidden = false;
+      }
+    } catch (e) {}
+  </script>
+</Base>

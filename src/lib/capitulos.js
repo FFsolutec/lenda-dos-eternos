@@ -1,17 +1,30 @@
 // Lê os capítulos de src/capitulos/*.md, na ordem do campo "ordem".
 // Para publicar um capítulo novo: crie 07-nome.md com o mesmo cabeçalho.
-const arquivos = import.meta.glob('../capitulos/*.md', { eager: true });
+// A tradução fica em src/capitulos/<língua>/07-nome.md, com o cabeçalho traduzido.
+// Sem tradução, a página mostra o original em português com um aviso.
+import { textos } from '../i18n/index.js';
 
-export const capitulos = Object.entries(arquivos)
+const arquivos = import.meta.glob('../capitulos/**/*.md', { eager: true });
+const originais = Object.entries(arquivos).filter(([c]) => /capitulos\/[^/]+\.md$/.test(c));
+
+export const capitulosDe = (lang) => originais
   .map(([caminho, mod]) => {
-    const slug = caminho.split('/').pop().replace(/^\d+-/, '').replace(/\.md$/, '');
+    const arquivo = caminho.split('/').pop();
+    const slug = arquivo.replace(/^\d+-/, '').replace(/\.md$/, '');
     const texto = mod.rawContent ? mod.rawContent() : '';
     const palavras = texto.split(/\s+/).filter(Boolean).length;
+    const trad = lang === 'pt' ? null : arquivos[`../capitulos/${lang}/${arquivo}`];
+    // cabeçalho traduzido para as línguas em que o texto do capítulo ainda não foi
+    const cab = lang === 'pt' ? null : textos(lang).caps?.[slug];
+    const extra = cab ? { rotulo: cab[0], titulo: cab[1], resumo: cab[2], epigrafe: cab[3], alt: cab[4] } : {};
     return {
       slug,
       ...mod.frontmatter,
+      ...extra,
+      ...(trad ? trad.frontmatter : {}),
       minutos: Math.max(1, Math.round(palavras / 220)),
-      Conteudo: mod.Content,
+      traduzido: lang === 'pt' || !!trad,
+      Conteudo: (trad || mod).Content,
     };
   })
   .sort((a, b) => a.ordem - b.ordem);

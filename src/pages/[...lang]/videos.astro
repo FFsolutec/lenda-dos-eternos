@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import { textos, url, rotas } from '../../i18n/index.js';
+export const getStaticPaths = () => rotas();
+const { lang } = Astro.props;
+const t = textos(lang);
+const v = t.vid;
+---
+<Base lang={lang} caminho="/videos" titulo={t.ui.nav[4]} descricao={v.desc} imagem="/img/luz6.webp">
+  <div class="coluna">
+    <header class="cab"><div class="rot">{v.rot}</div><h1>{t.ui.nav[4]}</h1></header>
+    <div class="ilustra"><img src="/img/luz5.webp" alt={v.alt} width="1600" height="900" /></div>
+    <div class="texto">{v.p.map((x) => <p set:html={x} />)}</div>
+    <p class="fim-provisorio">{v.fim}</p>
+  </div>
+</Base>

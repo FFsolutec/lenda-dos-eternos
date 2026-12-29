@@ -1,10 +1,28 @@
 ---
 import Base from '../layouts/Base.astro';
+import { LINGUAS, textos } from '../i18n/index.js';
+const nf = Object.fromEntries(LINGUAS.map((l) => [l.c, textos(l.c).nf]));
 ---
-<Base titulo="Página não encontrada">
-  <div class="coluna cab">
-    <h1>Esta trilha não leva a lugar nenhum</h1>
-    <p>Nem Arum gosta de perguntar o caminho, mas às vezes é preciso.</p>
-    <p><a class="botao" href="/">Voltar ao começo</a></p>
+<Base caminho="/404" titulo={nf.pt[0]}>
+  <div class="coluna cab nf">
+    <h1>{nf.pt[1]}</h1>
+    <p>{nf.pt[2]}</p>
+    <p><a class="botao" href="/">{nf.pt[3]}</a></p>
   </div>
+  <script is:inline define:vars={{ nf }}>
+    // a Vercel serve a mesma página de erro para todas as línguas: troca o texto conforme o endereço
+    const l = location.pathname.split('/')[1];
+    if (l !== 'pt' && nf[l]) {
+      const [titulo, h, p, b] = nf[l];
+      const raiz = document.querySelector('.nf');
+      document.documentElement.lang = l;
+      if (l === 'ar') document.documentElement.dir = 'rtl';
+      document.title = titulo;
+      raiz.querySelector('h1').textContent = h;
+      raiz.querySelector('p').textContent = p;
+      const a = raiz.querySelector('a');
+      a.textContent = b;
+      a.href = '/' + l;
+    }
+  </script>
 </Base>

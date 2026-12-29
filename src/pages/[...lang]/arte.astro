@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { textos, url, rotas } from '../../i18n/index.js';
+export const getStaticPaths = () => rotas();
+const { lang } = Astro.props;
+const t = textos(lang);
+const a = t.arte;
+const cores = ['#f2e4de', '#16171a', '#1f3a44', '#b8721c'];
+---
+<Base lang={lang} caminho="/arte" titulo={t.ui.nav[3]} descricao={a.desc} imagem="/img/luz3.webp">
+  <div class="coluna">
+    <header class="cab"><div class="rot">{a.rot}</div><h1>{a.titulo}</h1></header>
+    <div class="texto">{a.p.map((x) => <p>{x}</p>)}</div>
+    <div class="paleta">{cores.map((c, i) => (<span><i style={`background:${c}`}></i>{a.cores[i]}</span>))}</div>
+    <h2>{a.h2}</h2>
+    <p style="color:var(--tinta-suave)">{a.sub}</p>
+    <div class="galeria">
+      {a.cenas.map((x, i) => (
+        <figure><img src={`/img/luz${i + 1}.webp`} alt={x} width="1600" height="900" loading="lazy" /><figcaption>{x}</figcaption></figure>
+      ))}
+    </div>
+    <h2 style="margin-top:3rem">{a.fichas}</h2>
+    <div class="galeria">
+      <figure><img src="/img/elenco.webp" alt={a.figs[0][0]} width="1600" height="892" loading="lazy" /><figcaption>{a.figs[0][1]}</figcaption></figure>
+      <figure><img src="/img/arum-close.webp" alt={a.figs[1][0]} width="1600" height="900" loading="lazy" /><figcaption>{a.figs[1][1]}</figcaption></figure>
+    </div>
+    <p class="fim-provisorio">{a.nota}</p>
+  </div>
+</Base>

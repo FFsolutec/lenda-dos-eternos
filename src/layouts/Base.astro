@@ -3,29 +3,46 @@ import '@fontsource/eb-garamond/400.css';
 import '@fontsource/eb-garamond/400-italic.css';
 import '@fontsource/im-fell-english/400.css';
 import '../styles/global.css';
+import { LINGUAS, textos, url } from '../i18n/index.js';
 
-const { titulo, descricao = 'A Lenda dos Eternos: a história de Arum, o mago que passou a vida dizendo não.', imagem = '/img/luz6.webp', leitura = false } = Astro.props;
-const nomeSite = 'A Lenda dos Eternos';
+const { lang = 'pt', caminho = '/', titulo, imagem = '/img/luz6.webp', leitura = false } = Astro.props;
+const t = textos(lang).ui;
+const descricao = Astro.props.descricao ?? t.desc;
+const lingua = LINGUAS.find((l) => l.c === lang);
+const nomeSite = t.nome;
 const tituloPagina = titulo ? `${titulo} · ${nomeSite}` : nomeSite;
-const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
-const abas = [
-  { nome: 'História', href: '/historia' },
-  { nome: 'Mundo', href: '/mundo' },
-  { nome: 'Personagens', href: '/personagens' },
-  { nome: 'Arte', href: '/arte' },
-  { nome: 'Vídeos', href: '/videos' },
-];
+const abas = ['/historia', '/mundo', '/personagens', '/arte', '/videos'].map((href, i) => ({ nome: t.nav[i], href }));
+const abs = (l) => new URL(url(l, caminho), Astro.site).href;
 const imagemAbs = new URL(imagem, Astro.site).href;
+const erro = caminho === '/404';
 ---
 <!doctype html>
-<html lang="pt-BR">
+<html lang={lingua.html} dir={lingua.dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {lang === 'pt' && !erro && (
+      <script is:inline define:vars={{ codigos: LINGUAS.map((l) => l.c) }}>
+        // Quem chega sem ter escolhido língua vai para a do navegador; se não houver, inglês.
+        // Buscadores ficam no original, para que cada língua seja indexada no seu endereço.
+        try {
+          if (!/bot|crawl|spider|slurp|externalhit|preview|lighthouse/i.test(navigator.userAgent)) {
+            let l = localStorage.getItem('lingua');
+            if (!codigos.includes(l)) {
+              const pedidas = navigator.languages?.length ? navigator.languages : [navigator.language || 'pt'];
+              l = pedidas.map((n) => n.toLowerCase().split('-')[0]).find((n) => codigos.includes(n)) || 'en';
+            }
+            if (l !== 'pt') location.replace('/' + l + location.pathname.replace(/\/$/, '') + location.search + location.hash);
+          }
+        } catch (e) {}
+      </script>
+    )}
     <title>{tituloPagina}</title>
     <meta name="description" content={descricao} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="canonical" href={new URL(atual, Astro.site).href} />
+    {!erro && <link rel="canonical" href={abs(lang)} />}
+    {!erro && LINGUAS.map((l) => <link rel="alternate" hreflang={l.html} href={abs(l.c)} />)}
+    {!erro && <link rel="alternate" hreflang="x-default" href={abs('en')} />}
     <meta property="og:title" content={tituloPagina} />
     <meta property="og:description" content={descricao} />
     <meta property="og:image" content={imagemAbs} />
@@ -38,14 +55,17 @@ const imagemAbs = new URL(imagem, Astro.site).href;
     </script>
   </head>
   <body>
-    <a class="pular" href="#conteudo">Pular para o texto</a>
+    <a class="pular" href="#conteudo">{t.pular}</a>
     <header class="topo">
-      <a class="marca" href="/">A Lenda dos Eternos</a>
-      <nav aria-label="Principal">
+      <a class="marca" href={url(lang, '/')}>{t.nome}</a>
+      <nav aria-label={t.principal}>
         {abas.map((a) => (
-          <a href={a.href} aria-current={(a.href === '/' ? atual === '/' : atual.startsWith(a.href)) ? 'page' : undefined}>{a.nome}</a>
+          <a href={url(lang, a.href)} aria-current={caminho.startsWith(a.href) ? 'page' : undefined}>{a.nome}</a>
         ))}
-        <button class="tema" type="button" aria-label="Alternar modo noite">☾</button>
+        <select class="lingua" aria-label={t.idioma} autocomplete="off">
+          {LINGUAS.map((l) => <option value={l.c} data-url={url(l.c, erro ? '/' : caminho)} lang={l.html} selected={l.c === lang}>{l.nome}</option>)}
+        </select>
+        <button class="tema" type="button" aria-label={t.noite}>☾</button>
       </nav>
       {leitura && <div class="progresso" aria-hidden="true"></div>}
     </header>
@@ -53,8 +73,10 @@ const imagemAbs = new URL(imagem, Astro.site).href;
       <slot />
     </main>
     <footer class="rodape">
-      <p>A Lenda dos Eternos · história original. Todos os direitos reservados.</p>
-      <p>Ilustrações feitas com apoio de inteligência artificial, a partir da direção de arte do autor.</p>
+      <p class="linguas">
+        {LINGUAS.map((l) => <a href={url(l.c, erro ? '/' : caminho)} hreflang={l.html} lang={l.html} data-lingua={l.c} aria-current={l.c === lang ? 'true' : undefined}>{l.nome}</a>)}
+      </p>
+      {t.rodape.map((r) => <p>{r}</p>)}
     </footer>
     <script is:inline>
       const raiz = document.documentElement;
@@ -66,6 +88,12 @@ const imagemAbs = new URL(imagem, Astro.site).href;
         try { localStorage.setItem('tema', raiz.dataset.tema); } catch (e) {}
         marcar();
       });
+      const guardarLingua = (l) => { try { localStorage.setItem('lingua', l); } catch (e) {} };
+      document.querySelector('.lingua').addEventListener('change', (e) => {
+        guardarLingua(e.target.value);
+        location.href = e.target.selectedOptions[0].dataset.url + location.hash;
+      });
+      document.querySelectorAll('[data-lingua]').forEach((a) => a.addEventListener('click', () => guardarLingua(a.dataset.lingua)));
       const barra = document.querySelector('.progresso');
       if (barra) {
         const atualiza = () => {

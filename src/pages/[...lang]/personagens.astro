@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import { textos, url, rotas } from '../../i18n/index.js';
+export const getStaticPaths = () => rotas();
+const { lang } = Astro.props;
+const t = textos(lang);
+const p = t.per;
+const imgs = ['ficha-arum', 'ficha-lioran', 'ficha-naru', 'ficha-neva', 'ficha-pim', 'ficha-urso'];
+---
+<Base lang={lang} caminho="/personagens" titulo={t.ui.nav[2]} descricao={p.desc}>
+  <div class="coluna">
+    <header class="cab"><div class="rot">{p.rot}</div><h1>{t.ui.nav[2]}</h1></header>
+    <div class="grade">
+      {p.lista.map(([nome, papel, texto], i) => (
+        <section class="personagem">
+          <img src={`/img/${imgs[i]}.webp`} alt={p.ficha.replace('{n}', nome)} width="1600" height="900" loading="lazy" />
+          <h2>{nome}</h2>
+          <p class="papel">{papel}</p>
+          <p>{texto}</p>
+        </section>
+      ))}
+    </div>
+    <h2 style="margin-top:3.5rem">{p.tambem}</h2>
+    <div class="sem-arte">
+      {p.outros.map(([nome, texto]) => (<div><h3>{nome}</h3><p>{texto}</p></div>))}
+    </div>
+  </div>
+</Base>

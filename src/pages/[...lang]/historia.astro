@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import { textos, url, rotas } from '../../i18n/index.js';
+import { capitulosDe } from '../../lib/capitulos.js';
+export const getStaticPaths = () => rotas();
+const { lang } = Astro.props;
+const t = textos(lang);
+const h = t.hist;
+const capitulos = capitulosDe(lang);
+const total = capitulos.reduce((s, c) => s + c.minutos, 0);
+---
+<Base lang={lang} caminho="/historia" titulo={t.ui.nav[0]} descricao={h.desc}>
+  <div class="coluna">
+    <header class="cab">
+      <div class="rot">{h.rot}</div>
+      <h1>{h.titulo}</h1>
+      <p class="epigrafe">{h.epi}</p>
+    </header>
+    <div class="sinopse">{h.sin.map((p) => <p>{p}</p>)}</div>
+    <p style="text-align:center;color:var(--tinta-suave);font-size:1rem">{h.conta.replace('{n}', capitulos.length).replace('{m}', total)}</p>
+    <ol class="indice" id="indice">
+      {capitulos.map((c) => (
+        <li data-slug={c.slug}>
+          <a href={url(lang, `/capitulos/${c.slug}`)}>
+            <span class="rot">{c.rotulo}</span>
+            <span class="nome">{c.titulo}</span>
+            <span class="min">{c.minutos} {h.min}</span>
+            {c.resumo && <span class="resumo">{c.resumo}</span>}
+          </a>
+        </li>
+      ))}
+    </ol>
+    <p class="fim-provisorio">{h.fim}</p>
+  </div>
+  <script is:inline>
+    try {
+      const lidos = JSON.parse(localStorage.getItem('lidos') || '[]');
+      document.querySelectorAll('.indice li').forEach((li) => { if (lidos.includes(li.dataset.slug)) li.classList.add('lido'); });
+    } catch (e) {}
+  </script>
+</Base>

@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import { textos, url, rotas } from '../../i18n/index.js';
+export const getStaticPaths = () => rotas();
+const { lang } = Astro.props;
+// Regra desta página: só o que os capítulos publicados já mostram. Nada do que ainda vai acontecer.
+const t = textos(lang);
+const m = t.mundo;
+const ids = ['eternos', 'povos', 'lugares', 'magia', 'glossario'];
+---
+<Base lang={lang} caminho="/mundo" titulo={t.ui.nav[1]} descricao={m.desc} imagem="/img/arum-neve.webp">
+  <div class="capa"><img src="/img/arum-neve.webp" alt={m.alt} width="1600" height="900" /></div>
+  <div class="coluna">
+    <header class="cab" style="padding-top:1rem"><div class="rot">{m.rot}</div><h1>{t.ui.nav[1]}</h1></header>
+
+    <nav class="subabas" aria-label={m.secoes}>
+      {ids.map((id, i) => <a href={`#${id}`}>{m.abas[i]}</a>)}
+    </nav>
+
+    <section class="secao" id="eternos">
+      <h2>{m.abas[0]}</h2>
+      <p>{m.et[0]}</p>
+      <blockquote class="citacao">{m.et[1]}</blockquote>
+      <p set:html={m.et[2]} />
+    </section>
+
+    <section class="secao" id="povos">
+      <h2>{m.abas[1]}</h2>
+      <p class="intro">{m.povosIntro}</p>
+      {m.povos.map(([nome, tag, terra, mana, fortes, texto]) => (
+        <div class="ficha">
+          <span class="tag">{tag}</span>
+          <h3>{nome}</h3>
+          <dl><dt>{m.dt[0]}</dt><dd>{terra}</dd><dt>{m.dt[1]}</dt><dd>{mana}</dd><dt>{m.dt[2]}</dt><dd>{fortes}</dd></dl>
+          <p>{texto}</p>
+        </div>
+      ))}
+      <div class="ficha">
+        <span class="tag">{m.alem[0]}</span>
+        <h3>{m.alem[1]}</h3>
+        <p><em>{m.alem[2]}</em> {m.alem[3]}</p>
+      </div>
+      <p><a href={url(lang, '/capitulos/o-mundo')}>{m.alem[4]}</a></p>
+    </section>
+
+    <section class="secao" id="lugares">
+      <h2>{m.abas[2]}</h2>
+      <p class="intro">{m.lugaresIntro}</p>
+      {m.lugares.map(([nome, tag, texto]) => (
+        <div class="ficha"><span class="tag">{tag}</span><h3>{nome}</h3><p>{texto}</p></div>
+      ))}
+    </section>
+
+    <section class="secao" id="magia">
+      <h2>{m.abas[3]}</h2>
+      <p class="intro">{m.magiaIntro}</p>
+      <ol class="regras">
+        {m.regras.map(([a, b]) => (<li><strong>{a}</strong> {b}</li>))}
+      </ol>
+      <div class="ficha">
+        <span class="tag">{m.naoEnsina[0]}</span>
+        <h3>{m.naoEnsina[1]}</h3>
+        <p>{m.naoEnsina[2]}</p>
+      </div>
+    </section>
+
+    <section class="secao" id="glossario">
+      <h2>{m.abas[4]}</h2>
+      <dl class="glossario">
+        {m.glossario.map(([a, b]) => (<><dt>{a}</dt><dd>{b}</dd></>))}
+      </dl>
+    </section>
+  </div>
+</Base>

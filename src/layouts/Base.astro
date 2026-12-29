@@ -1,0 +1,80 @@
+---
+import '@fontsource/eb-garamond/400.css';
+import '@fontsource/eb-garamond/400-italic.css';
+import '@fontsource/im-fell-english/400.css';
+import '../styles/global.css';
+
+const { titulo, descricao = 'A Lenda dos Eternos: a história de Arum, o mago que passou a vida dizendo não.', imagem = '/img/luz6.webp', leitura = false } = Astro.props;
+const nomeSite = 'A Lenda dos Eternos';
+const tituloPagina = titulo ? `${titulo} · ${nomeSite}` : nomeSite;
+const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
+const abas = [
+  { nome: 'História', href: '/historia' },
+  { nome: 'Mundo', href: '/mundo' },
+  { nome: 'Personagens', href: '/personagens' },
+  { nome: 'Arte', href: '/arte' },
+  { nome: 'Vídeos', href: '/videos' },
+];
+const imagemAbs = new URL(imagem, Astro.site).href;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloPagina}</title>
+    <meta name="description" content={descricao} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href={new URL(atual, Astro.site).href} />
+    <meta property="og:title" content={tituloPagina} />
+    <meta property="og:description" content={descricao} />
+    <meta property="og:image" content={imagemAbs} />
+    <meta property="og:type" content={leitura ? 'article' : 'website'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f2e4de" />
+    <script is:inline>
+      // aplica o tema antes de desenhar, para não piscar
+      try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o texto</a>
+    <header class="topo">
+      <a class="marca" href="/">A Lenda dos Eternos</a>
+      <nav aria-label="Principal">
+        {abas.map((a) => (
+          <a href={a.href} aria-current={(a.href === '/' ? atual === '/' : atual.startsWith(a.href)) ? 'page' : undefined}>{a.nome}</a>
+        ))}
+        <button class="tema" type="button" aria-label="Alternar modo noite">☾</button>
+      </nav>
+      {leitura && <div class="progresso" aria-hidden="true"></div>}
+    </header>
+    <main id="conteudo">
+      <slot />
+    </main>
+    <footer class="rodape">
+      <p>A Lenda dos Eternos · história original. Todos os direitos reservados.</p>
+      <p>Ilustrações feitas com apoio de inteligência artificial, a partir da direção de arte do autor.</p>
+    </footer>
+    <script is:inline>
+      const raiz = document.documentElement;
+      const botao = document.querySelector('.tema');
+      const marcar = () => { botao.textContent = raiz.dataset.tema === 'noite' ? '☀' : '☾'; };
+      marcar();
+      botao.addEventListener('click', () => {
+        raiz.dataset.tema = raiz.dataset.tema === 'noite' ? '' : 'noite';
+        try { localStorage.setItem('tema', raiz.dataset.tema); } catch (e) {}
+        marcar();
+      });
+      const barra = document.querySelector('.progresso');
+      if (barra) {
+        const atualiza = () => {
+          const max = document.documentElement.scrollHeight - innerHeight;
+          barra.style.width = (max > 0 ? Math.min(100, (scrollY / max) * 100) : 0) + '%';
+        };
+        addEventListener('scroll', atualiza, { passive: true });
+        atualiza();
+      }
+    </script>
+  </body>
+</html>

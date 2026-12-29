@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import { capitulos } from '../lib/capitulos.js';
+const primeiro = capitulos[0];
+const entradas = [
+  { nome: 'História', href: '/historia', img: 'luz1', texto: 'Todos os capítulos, em ordem.' },
+  { nome: 'Mundo', href: '/mundo', img: 'arum-neve', texto: 'Os povos, os lugares e as regras da magia.' },
+  { nome: 'Personagens', href: '/personagens', img: 'elenco', texto: 'Quem é quem nesta história.' },
+  { nome: 'Arte', href: '/arte', img: 'luz3', texto: 'Guache e xilogravura: como o mundo é desenhado.' },
+];
+---
+<Base>
+  <div class="capa">
+    <img src="/img/luz6.webp" alt="Arum abre os braços na neve e um sol branco nasce atrás dele, diante do Urso-Rocha" width="1600" height="900" fetchpriority="high" />
+  </div>
+  <div class="titulo-obra">
+    <h1>A Lenda dos Eternos</h1>
+    <p class="sub">Volume 1 · O Primeiro Eterno</p>
+  </div>
+  <div class="coluna">
+    <div class="sinopse">
+      <p>Chamam Arum de Imperador da Magia. Ele passou a vida inteira dizendo não: a reis, a generais, a homens de joelhos. A magia não põe maldade em ninguém, ele sabe. Só aumenta o que já está lá.</p>
+      <p>Depois de seis anos além do mar, ele volta para casa com uma cicatriz no braço, um segredo dobrado em oito no fundo da bolsa e a certeza de que alguma coisa está acordando no mundo.</p>
+      <p>E então, numa rua do reino dos elfos, encontra um menino que levanta o vento sem saber.</p>
+    </div>
+    <div class="botoes">
+      <a class="botao cheio" href={`/capitulos/${primeiro.slug}`}>Começar a ler</a>
+      <a class="botao continuar" href="#" hidden>Continuar de onde parei</a>
+    </div>
+    <blockquote class="citacao">“Quem não governa a própria raiva não devia acender nem uma vela.”<cite>Arum, em A volta de Arum</cite></blockquote>
+    <div class="cartoes">
+      {entradas.map((e) => (
+        <a class="cartao" href={e.href}>
+          <img src={`/img/${e.img}.webp`} alt="" width="1600" height="900" loading="lazy" />
+          <div><h3>{e.nome}</h3><p>{e.texto}</p></div>
+        </a>
+      ))}
+    </div>
+  </div>
+  <script is:inline>
+    try {
+      const ult = JSON.parse(localStorage.getItem('ultimo') || 'null');
+      if (ult) {
+        const b = document.querySelector('.continuar');
+        b.href = '/capitulos/' + ult.slug;
+        b.textContent = 'Continuar: ' + ult.titulo;
+        b.hidden = false;
+      }
+    } catch (e) {}
+  </script>
+</Base>

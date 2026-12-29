@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+// Só o que já aparece nos capítulos publicados (sem revelar o futuro da história).
+const comArte = [
+  { nome: 'Arum', papel: 'O Imperador da Magia. Em casa, o Luz Branca.', img: 'ficha-arum',
+    texto: 'Mago bestial do clã das raposas de FoxTree. Viajou o mundo inteiro e recusa ensinar magia a quem quer que seja: viu o que as pessoas fazem com o que ganham. Não gosta de perguntar o caminho.' },
+  { nome: 'Lioran', papel: 'O menino que chama o vento.', img: 'ficha-lioran',
+    texto: 'Filho do rei dos elfos, criado numa casa de telhado torto no fim da cidade. Levanta o vento sem saber que é magia. Para ele, dar vida e mover uma coisa parecem a mesma coisa.' },
+  { nome: 'Naru', papel: 'O filho mais velho de Arum.', img: 'ficha-naru',
+    texto: 'Cresceu enquanto o pai estava longe e aprendeu a consertar o que quebrava. Tem uma lança de treino sem ponta, e coragem de sobra para ficar onde está.' },
+  { nome: 'O Urso-Rocha', papel: 'Um dos filhos da montanha.', img: 'ficha-urso',
+    texto: 'Dorme por décadas no fundo das cavernas enquanto a pedra cresce sobre ele. Este é velho, tem um olho coberto de pedra e acordou com fome.' },
+];
+const semArte = [
+  { nome: 'Neva', texto: 'A esposa de Arum. Ouve o portão antes de ouvir a cidade. Avisa quando vai ficar com raiva, e fica.' },
+  { nome: 'Ysa', texto: 'A filha do meio, com graxa até os cotovelos e uma engrenagem no pescoço. Estava certa sobre o eixo.' },
+  { nome: 'Pim', texto: 'O caçula, que nasceu enquanto o pai estava fora. Protege a casa com um graveto.' },
+  { nome: 'Elandor', texto: 'O rei dos elfos e velho amigo de Arum. Descobriu que nem um rei pode tudo.' },
+  { nome: 'Mirel', texto: 'Elfa do Sul, mãe de Lioran. Disse ao rei, na frente de todo mundo, que a ponte dele ia cair. A ponte caiu.' },
+];
+---
+<Base titulo="Personagens" descricao="Os personagens de A Lenda dos Eternos.">
+  <div class="coluna">
+    <header class="cab"><div class="rot">Quem é quem</div><h1>Personagens</h1></header>
+    <div class="grade">
+      {comArte.map((p) => (
+        <section class="personagem">
+          <img src={`/img/${p.img}.webp`} alt={`Ficha de ${p.nome}`} width="1600" height="900" loading="lazy" />
+          <h2>{p.nome}</h2>
+          <p class="papel">{p.papel}</p>
+          <p>{p.texto}</p>
+        </section>
+      ))}
+    </div>
+    <h2 style="margin-top:3.5rem">E também</h2>
+    <div class="sem-arte">
+      {semArte.map((p) => (<div><h3>{p.nome}</h3><p>{p.texto}</p></div>))}
+    </div>
+  </div>
+</Base>

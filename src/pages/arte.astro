@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+const cenas = [
+  ['luz1', 'O Urso-Rocha atravessa o portão de FoxTree.'],
+  ['luz2', 'A sombra da pata chega até Naru. Ele treme, e não sai do lugar.'],
+  ['luz3', 'A barreira se abre como uma flor de vidro.'],
+  ['luz4', 'A raiva oferece raios, fogo, e uma palavra aprendida no norte.'],
+  ['luz5', 'Arum anda pela neve, de mãos abertas, até a sombra da fera o cobrir.'],
+  ['luz6', 'A luz branca, silenciosa, como a manhã.'],
+  ['luz7', 'O urso solta um suspiro que levanta a neve da praça inteira.'],
+  ['luz8', 'Arum esconde o braço e acha que ninguém viu.'],
+];
+const cores = [['#f2e4de', 'Neve rosada'], ['#16171a', 'Tinta preta'], ['#1f3a44', 'Azul-petróleo'], ['#b8721c', 'Âmbar']];
+---
+<Base titulo="Arte" descricao="Como o mundo de A Lenda dos Eternos é desenhado: guache e xilogravura." imagem="/img/luz3.webp">
+  <div class="coluna">
+    <header class="cab"><div class="rot">Direção de arte</div><h1>Guache e xilogravura</h1></header>
+    <div class="texto">
+      <p>O mundo da Lenda é desenhado como se cada imagem tivesse sido entalhada em madeira e impressa à mão, depois pintada com guache fosco. Os contornos são cortes de goiva. As cores são chapadas, sem brilho e sem degradê.</p>
+      <p>A paleta é curta de propósito: neve rosada, tinta preta e azul-petróleo. O âmbar é raro, e por isso chama o olho. Ele só aparece nos olhos, nas janelas acesas e no cachecol de Naru.</p>
+    </div>
+    <div class="paleta">{cores.map(([c, n]) => (<span><i style={`background:${c}`}></i>{n}</span>))}</div>
+    <h2>Luz Branca, cena a cena</h2>
+    <p style="color:var(--tinta-suave)">As oito imagens que deram origem à primeira cena animada da série.</p>
+    <div class="galeria">
+      {cenas.map(([f, t]) => (
+        <figure><img src={`/img/${f}.webp`} alt={t} width="1600" height="900" loading="lazy" /><figcaption>{t}</figcaption></figure>
+      ))}
+    </div>
+    <h2 style="margin-top:3rem">Fichas</h2>
+    <div class="galeria">
+      <figure><img src="/img/elenco.webp" alt="Arum, Naru, Lioran e o Urso-Rocha em fichas de personagem" width="1600" height="892" loading="lazy" /><figcaption>Arum, Naru, Lioran e o Urso-Rocha. Cada personagem novo nasce de uma silhueta simples.</figcaption></figure>
+      <figure><img src="/img/arum-close.webp" alt="Arum de perto, com o capuz e a trança" width="1600" height="900" loading="lazy" /><figcaption>Arum: o capuz sempre erguido, uma única trança no queixo.</figcaption></figure>
+    </div>
+    <p class="fim-provisorio">As ilustrações são feitas com apoio de inteligência artificial, a partir da direção de arte e das fichas do autor.</p>
+  </div>
+</Base>

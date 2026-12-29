@@ -10,8 +10,8 @@ npm run dev
 Abre em http://localhost:4321
 
 ## Publicar um capítulo novo
-1. Crie `src/capitulos/07-nome-do-capitulo.md` copiando o cabeçalho de um capítulo existente.
-2. Ajuste `titulo`, `rotulo` (ex.: "Capítulo 7") e `ordem: 7`. `epigrafe`, `imagem` e `alt` são opcionais.
+1. Crie `src/capitulos/03-nome-do-capitulo.md` copiando o cabeçalho de um capítulo existente.
+2. Ajuste `titulo`, `rotulo` (ex.: "Capítulo 3") e `ordem: 3`. `epigrafe`, `imagem` e `alt` são opcionais.
 3. Imagens vão em `public/img/` (de preferência `.webp`, 1600 px de largura).
 4. Faça commit e push: a Vercel publica sozinha.
 

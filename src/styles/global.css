@@ -115,6 +115,10 @@ figure { margin: 2.5rem -1.25rem; }
 .texto hr::after { content: '✦  ✦  ✦'; color: var(--tinta-suave); letter-spacing: .4em; }
 .texto blockquote { margin: 1.5rem 0; padding-left: 1.2rem; border-left: 2px solid var(--ambar); font-style: italic; }
 .texto em { font-style: italic; }
+/* epígrafe no começo de uma parte: igual à do cabeçalho do capítulo */
+.texto h3 + blockquote { max-width: 30rem; margin: -.4rem auto 2.2rem; padding: 0; border: 0; text-align: center; color: var(--tinta-suave); font-style: normal; font-size: .95rem; }
+.texto h3 + blockquote p { margin: 0; }
+.texto h3 + blockquote em { display: block; font-size: 1.2rem; margin-bottom: .3rem; }
 .texto > p:first-of-type::first-letter { font-family: var(--titulo); float: left; font-size: 4.4rem; line-height: .8; padding: .4rem .55rem 0 0; }
 .navega { display: flex; justify-content: space-between; gap: 1rem; margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--linha); font-size: 1rem; }
 .navega a { text-decoration: none; max-width: 48%; }

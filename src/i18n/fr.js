@@ -36,17 +36,13 @@ export default {
   caps: {
     'o-mundo': ['Prologue', 'Le monde', 'Le livre d’Atlam : comment la mana a façonné chaque peuple.', null, 'Les personnages de l’histoire dessinés en gravure sur bois'],
     'a-volta-de-arum': ['Chapitre 1', 'Le Retour d’Arum', 'Six ans plus tard, Arum rentre chez lui. Sa maison n’est plus la même, et lui non plus.', 'Lorsque l’Empereur de la Magie revint du nord, il rapporta les secrets d’un monde entier. Rien ne lui manquait.', 'L’Ours de Roche abat la porte de FoxTree'],
-    'o-menino-e-o-vento': ['Chapitre 2', 'Le garçon et le vent', 'Dans une rue du royaume des elfes, un oiseau mort ouvre les ailes.', 'Le jour où l’Empereur de la Magie rencontra l’Héritier, le vent s’inclina devant eux.', 'Lioran, l’enfant elfe'],
-    'a-casa-no-fim-da-cidade': ['Chapitre 3', 'La maison au bout de la ville', 'Le roi des elfes est dans une cuisine, à éplucher des pommes de terre.', 'Le Roi des Elfes reçut l’Empereur dans sa salle d’argent, et mille lances se levèrent pour le saluer.'],
-    'a-espada-de-ponta-oca': ['Chapitre 4', 'L’épée à pointe creuse', 'Par le vent, Lioran écoute une conversation qu’il ne devrait pas entendre.', 'Cette nuit-là, les deux amis ne parlèrent que de paix.'],
-    'o-segredinho': ['Chapitre 5', 'Le petit secret', 'Un mage qui ferme les yeux en un lieu et les rouvre dans un autre.', 'L’Héritier n’hésita pas. Il quitta le berceau, la maison et le royaume, car il connaissait déjà son destin.'],
-    'o-lugar-que-se-sabe-de-cor': ['Chapitre 6', 'Le lieu que l’on connaît par cœur', 'Sept mois pour apprendre le chemin du retour.', 'En un seul jour, l’Héritier maîtrisa l’art que les sages mettent une vie à comprendre.'],
+    'o-reino-dos-elfos': ['Chapitre 2', 'Le royaume des elfes', 'Arum cherche un vieil ami au royaume des elfes et trouve un garçon qui appelle le vent sans le savoir.', null, 'Lioran, l’enfant elfe'],
   },
   per: {
     desc: 'Les personnages de La Légende des Éternels.', rot: 'Qui est qui', ficha: 'Fiche de {n}',
     lista: [
       ['Arum', 'L’Empereur de la Magie. Chez lui, la Lumière Blanche.', 'Mage des peuples-bêtes, du clan des renards de FoxTree. Il a parcouru le monde entier et refuse d’enseigner la magie à qui que ce soit : il a vu ce que les gens font de ce qu’ils gagnent. Il n’aime pas demander son chemin.'],
-      ['Lioran', 'Le garçon qui appelle le vent.', 'Fils du roi des elfes, élevé dans une maison au toit de travers, au bout de la ville. Il soulève le vent sans savoir que c’est de la magie. Pour lui, donner la vie à une chose et la faire bouger semblent être la même chose.'],
+      ['Lioran', 'Le garçon qui appelle le vent.', 'Deuxième enfant du roi des elfes, élevé dans une maison au toit de travers, au bout de la ville. Il soulève le vent sans savoir que c’est de la magie. Pour lui, donner la vie à une chose et la faire bouger semblent être la même chose.'],
       ['Naru', 'Le fils aîné d’Arum.', 'Il a grandi pendant que son père était loin et a appris à réparer ce qui cassait. Il a une lance d’entraînement sans pointe, et bien assez de courage pour rester où il est.'],
       ['Neva', 'L’épouse d’Arum.', 'Elle entend le portail avant d’entendre la ville. Elle prévient quand elle va se mettre en colère, et elle s’y met.'],
       ['Pim', 'Le petit dernier.', 'Né pendant que son père était au loin. Il a les oreilles trop grandes pour sa tête et protège la maison avec une brindille.'],
@@ -55,8 +51,9 @@ export default {
     tambem: 'Et aussi',
     outros: [
       ['Ysa', 'La cadette, de la graisse jusqu’aux coudes et un engrenage autour du cou. Elle avait raison pour l’axe.'],
-      ['Elandor', 'Le roi des elfes et un vieil ami d’Arum. Il a découvert que même un roi ne peut pas tout.'],
+      ['Mozian', 'Le roi des elfes et un vieil ami d’Arum. Il a découvert que même un roi ne peut pas tout.'],
       ['Mirel', 'Elfe du Sud, mère de Lioran. Elle a dit au roi, devant tout le monde, que son pont allait s’écrouler. Le pont s’est écroulé.'],
+      ['Alandra', 'La fille aînée du roi des elfes. Elle lit déjà mieux que les conseillers de son père, et les contredit avec plus de politesse.'],
     ],
   },
   arte: {
@@ -108,7 +105,7 @@ export default {
       ['Peuples-bêtes', 'Ceux au sang chaud', 'Terres de forte mana, comme Orvalin', 'Forte. Ils sentent le sol comme les autres sentent le vent.', 'Métal, mines, ouvrages qui traversent les siècles', 'Chaque peuple garde la forme de l’animal qui survivrait le mieux là où il vit : le renard dans la vallée froide, le blaireau dans la terre dure, la loutre dans la rivière. Les métiers passent du maître à l’apprenti comme un héritage du sang. Arum en fait partie : il est du clan des renards de FoxTree.'],
       ['Nains', 'Une branche des peuples-bêtes', 'Parmi les peuples-bêtes', 'Comme celle des peuples-bêtes', 'Pierre et métal', 'La branche la plus petite et la plus têtue des peuples-bêtes. On dit qu’ils parlent à la pierre avant de la tailler. À FoxTree, maître Orrin est un nain, et il jure que le problème du moulin vient du bois.'],
       ['Humains', 'Ceux à la vie courte', 'Les grandes plaines de l’Est', 'Presque aucune. Il est rare qu’un humain naisse mage.', 'Armes, outils, ingénierie, construction', 'Sans mana, ils ont appris à se contenter de peu : l’outil à la place de la force. Ils vivent soixante-dix, quatre-vingts ans, et c’est peut-être pour cela qu’ils font tout en courant. Leurs villes sont de brique et de fer, avec des cheminées qui fument toute la journée.'],
-      ['Elfes du Nord', 'Ceux à la longue vie', 'Les terres à la plus forte mana connue', 'Très forte. Personne ne la maîtrise avec autant de précision.', 'Magie complexe, étude, patience', 'Calmes, patients et réservés. Ils préfèrent comprendre plutôt qu’agir. Ils mettent cent ans à allumer une flamme, et ils allument la plus parfaite qu’on ait jamais vue. Le roi Elandor est du Nord. Lioran, son fils, a la mana de son père.'],
+      ['Elfes du Nord', 'Ceux à la longue vie', 'Les terres à la plus forte mana connue', 'Très forte. Personne ne la maîtrise avec autant de précision.', 'Magie complexe, étude, patience', 'Calmes, patients et réservés. Ils préfèrent comprendre plutôt qu’agir. Ils mettent cent ans à allumer une flamme, et ils allument la plus parfaite qu’on ait jamais vue. Le roi Mozian est du Nord. Lioran, son fils, a la mana des elfes du Nord.'],
       ['Elfes du Sud', 'Les cousins des terres pauvres', 'Terres de faible mana', 'Faible. Ils sont plus petits et la sentent à peine.', 'Armes et combat', 'Ils ont fait de leur corps une arme. Fiers, prompts à s’emporter et fidèles aux leurs jusqu’au bout. Peu de paroles, beaucoup d’actes. Mirel, la mère de Lioran, est du Sud, et à la cour du Nord on rit d’elle tout bas, parce qu’on y est très poli.'],
     ],
     alem: ['Inconnu', 'Ceux d’au-delà de la mer', '« De ceux qui vivent au-delà de la mer, je ne puis rien affirmer. Les rares qui en sont revenus ne s’accordent pas entre eux. »', '— Atlam', 'Lire le Livre de l’Ethnologie en entier →'],
@@ -117,11 +114,11 @@ export default {
       ['Orvalin', 'Terre natale d’Arum', 'Une plaine de hautes herbes qui passe du vert à l’argent quand le vent souffle, comme une bête immense que l’on caresse. Neuf jours de marche séparent la mer des montagnes.'],
       ['FoxTree', 'La ville au fond de la vallée', 'Les montagnes entourent la vallée comme des mains en coupe. Les tours sont en bois clair, torsadées comme des troncs, sur des bases de pierre obstinées ; les ponts qui les relient sont en corde tressée, car ce peuple n’a jamais aimé descendre les escaliers. Au centre se dresse l’Arbre, un chêne si vieux que son tronc a des rides humaines. C’est sous lui que l’on se marie, que l’on juge et que l’on enterre.'],
       ['Trois Puits', 'Le village qui est parti', 'Une famille de blaireaux y faisait le pire pain du continent. Il reste aujourd’hui les fondations, un figuier dans l’un des puits et une marche qui ne mène nulle part. Personne ne s’est battu : les gens sont partis calmement, en emportant jusqu’aux charnières.'],
-      ['Eryandril', 'Le royaume des elfes', 'Des ponts suspendus, des jardins qui gouttent sur la rue, de hautes tours au centre. Plus on s’éloigne du château, plus les maisons sont petites, jusqu’à ce que les pavés deviennent terre battue. Derrière la dernière porte de la dernière rue vit le fils du roi.'],
+      ['Eryandril', 'Le royaume des elfes', 'Des ponts suspendus, des jardins qui gouttent sur la rue, de hautes tours au centre. Plus on s’éloigne du château, plus les maisons sont petites, jusqu’à ce que les pavés deviennent terre battue. Derrière la dernière porte de la dernière rue vit la famille du roi.'],
       ['Forêt de la Flamme Bleue', 'Là où Arum a appris', 'La nuit, les branches brûlent d’un feu bleu qui ne consume rien. À sa lumière, les elfes élèvent des tours enlacées aux arbres, sans couper un seul rameau. Ce fut la première porte qui s’ouvrit à Arum, quand il avait l’âge de Naru.'],
       ['Terres des humains', 'L’Est', 'Des villes de brique et de fer, avec des réverbères à chaque coin de rue. Dans la première qu’Arum ait vue, un écriteau était accroché à la porte : les animaux entrent par-derrière.'],
       ['La mer du nord', 'Le chemin du retour', 'La nuit, la mer s’allume. De petites lumières bleues montent du fond. Les passeurs jurent que ce sont des poissons. Ce n’en sont pas.'],
-      ['Le Continent de la Magie', 'Au-delà de la mer', 'Une terre qui, selon les cartes, n’existe pas. Sur la côte, des bêtes grandes comme des collines. Plus loin, des villes où les machines respirent et des gens qui connaissent le nom de chaque étoile. Là-bas, une lavandière sans une goutte de mana abat une bête avec un outil de métal.'],
+      ['Le Continent de la Magie', 'Au-delà de la mer', 'Une terre qui, selon les cartes, n’existe pas. Sur la côte, des bêtes grandes comme des collines. Plus loin, des villes où les machines respirent et des gens qui connaissent le nom de chaque étoile. Ceux qui y vivent naissent de la mana et, loin d’elle, ne sont rien. Une lavandière abat une bête avec un outil de métal, sans même avoir besoin d’appeler sa propre mana.'],
     ],
     magiaIntro: 'Ce qu’Arum a enseigné, ou laissé échapper, jusqu’ici.',
     regras: [

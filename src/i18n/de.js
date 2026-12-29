@@ -36,17 +36,13 @@ export default {
   caps: {
     'o-mundo': ['Prolog', 'Die Welt', 'Atlams Buch: wie das Mana jedes Volk geformt hat.', null, 'Die Figuren der Geschichte als Holzschnitt'],
     'a-volta-de-arum': ['Kapitel 1', 'Arums Rückkehr', 'Sechs Jahre später kehrt Arum heim. Sein Zuhause ist nicht mehr dasselbe, und er auch nicht.', 'Als der Kaiser der Magie aus dem Norden zurückkehrte, brachte er die Geheimnisse einer ganzen Welt mit. Nichts fehlte ihm.', 'Der Felsenbär reißt das Tor von FoxTree nieder'],
-    'o-menino-e-o-vento': ['Kapitel 2', 'Der Junge und der Wind', 'In einer Straße im Reich der Elfen öffnet ein toter Vogel die Flügel.', 'An dem Tag, als der Kaiser der Magie den Erben fand, verneigte sich der Wind vor beiden.', 'Lioran, der Elfenjunge'],
-    'a-casa-no-fim-da-cidade': ['Kapitel 3', 'Das Haus am Ende der Stadt', 'Der König der Elfen sitzt in einer Küche und schält Kartoffeln.', 'Der König der Elfen empfing den Kaiser in seinem silbernen Saal, und tausend Lanzen hoben sich zum Gruß.'],
-    'a-espada-de-ponta-oca': ['Kapitel 4', 'Das Schwert mit der hohlen Spitze', 'Durch den Wind belauscht Lioran ein Gespräch, das er nicht hören sollte.', 'In jener Nacht sprachen die beiden Freunde nur vom Frieden.'],
-    'o-segredinho': ['Kapitel 5', 'Das kleine Geheimnis', 'Ein Magier, der an einem Ort die Augen schließt und sie an einem anderen öffnet.', 'Der Erbe zögerte nicht. Er verließ Wiege, Haus und Reich, denn er kannte bereits sein Schicksal.'],
-    'o-lugar-que-se-sabe-de-cor': ['Kapitel 6', 'Der Ort, den man auswendig kennt', 'Sieben Monate, um den Weg nach Hause zu lernen.', 'An einem einzigen Tag meisterte der Erbe die Kunst, für deren Verständnis die Weisen ein Leben brauchen.'],
+    'o-reino-dos-elfos': ['Kapitel 2', 'Das Reich der Elfen', 'Arum sucht im Reich der Elfen einen alten Freund und findet einen Jungen, der den Wind ruft, ohne es zu wissen.', null, 'Lioran, der Elfenjunge'],
   },
   per: {
     desc: 'Die Figuren von Die Legende der Ewigen.', rot: 'Wer ist wer', ficha: 'Figurenblatt: {n}',
     lista: [
       ['Arum', 'Der Kaiser der Magie. Zu Hause: das Weiße Licht.', 'Ein Magier der Tiervölker, aus dem Fuchsclan von FoxTree. Er hat die ganze Welt bereist und weigert sich, irgendjemanden Magie zu lehren: Er hat gesehen, was die Leute mit dem tun, was sie gewinnen. Nach dem Weg fragt er ungern.'],
-      ['Lioran', 'Der Junge, der den Wind ruft.', 'Sohn des Elfenkönigs, aufgewachsen in einem Haus mit schiefem Dach am Rand der Stadt. Er hebt den Wind, ohne zu wissen, dass es Magie ist. Etwas lebendig machen und etwas bewegen, das ist für ihn dasselbe.'],
+      ['Lioran', 'Der Junge, der den Wind ruft.', 'Das mittlere Kind des Elfenkönigs, aufgewachsen in einem Haus mit schiefem Dach am Rand der Stadt. Er hebt den Wind, ohne zu wissen, dass es Magie ist. Etwas lebendig machen und etwas bewegen, das ist für ihn dasselbe.'],
       ['Naru', 'Arums ältester Sohn.', 'Er wuchs heran, während sein Vater fort war, und lernte zu reparieren, was zerbrach. Er hat einen Übungsspeer ohne Spitze und mehr als genug Mut, um stehen zu bleiben.'],
       ['Neva', 'Arums Frau.', 'Sie hört das Tor, bevor sie die Stadt hört. Sie kündigt an, wenn sie wütend wird, und dann wird sie es.'],
       ['Pim', 'Der Jüngste.', 'Geboren, während sein Vater fort war. Seine Ohren sind zu groß für seinen Kopf, und er beschützt das Haus mit einem Zweig.'],
@@ -55,8 +51,9 @@ export default {
     tambem: 'Und außerdem',
     outros: [
       ['Ysa', 'Die mittlere Tochter, Schmierfett bis zu den Ellbogen und ein Zahnrad um den Hals. Mit der Achse hatte sie recht.'],
-      ['Elandor', 'König der Elfen und ein alter Freund Arums. Er hat herausgefunden, dass nicht einmal ein König alles kann.'],
+      ['Mozian', 'König der Elfen und ein alter Freund Arums. Er hat herausgefunden, dass nicht einmal ein König alles kann.'],
       ['Mirel', 'Elfe des Südens, Liorans Mutter. Sie sagte dem König vor allen Leuten, seine Brücke werde einstürzen. Die Brücke stürzte ein.'],
+      ['Alandra', 'Die älteste Tochter des Elfenkönigs. Sie liest schon besser als die Ratgeber ihres Vaters und widerspricht ihnen höflicher.'],
     ],
   },
   arte: {
@@ -108,7 +105,7 @@ export default {
       ['Tiervölker', 'Die mit dem warmen Blut', 'Länder mit viel Mana, wie Orvalin', 'Hoch. Sie spüren den Boden, wie andere den Wind spüren.', 'Metall, Bergbau, Bauwerke, die Jahrhunderte überdauern', 'Jedes Volk trägt die Gestalt des Tieres, das an seinem Ort am besten überleben würde: der Fuchs im kalten Tal, der Dachs in der harten Erde, der Otter im Fluss. Das Handwerk geht vom Meister auf den Lehrling über wie ein Erbe des Blutes. Arum gehört zu den Tiervölkern, zum Fuchsclan von FoxTree.'],
       ['Zwerge', 'Ein Zweig der Tiervölker', 'Unter den Tiervölkern', 'Wie bei den Tiervölkern', 'Stein und Metall', 'Der kleinste und sturste Zweig der Tiervölker. Man sagt, sie sprechen mit dem Stein, bevor sie ihn schneiden. In FoxTree ist Meister Orrin ein Zwerg, und er schwört, das Problem der Mühle sei das Holz.'],
       ['Menschen', 'Die mit dem kurzen Leben', 'Die großen Ebenen des Ostens', 'Fast keines. Selten wird ein Mensch als Magier geboren.', 'Waffen, Werkzeuge, Ingenieurskunst, Bau', 'Ohne Mana lernten sie, aus wenig genug zu machen: das Werkzeug anstelle der Kraft. Sie leben siebzig, achtzig Jahre, und vielleicht tun sie deshalb alles in Eile. Ihre Städte sind aus Ziegel und Eisen, mit Schornsteinen, die den ganzen Tag rauchen.'],
-      ['Elfen des Nordens', 'Die mit dem langen Leben', 'Die Länder mit dem höchsten bekannten Mana', 'Äußerst hoch. Niemand beherrscht es mit solcher Präzision.', 'Komplexe Magie, Studium, Geduld', 'Ruhig, geduldig und zurückhaltend. Sie verstehen lieber, als zu handeln. Sie brauchen hundert Jahre, um eine Flamme zu entzünden, und entzünden dann die vollkommenste, die je jemand gesehen hat. König Elandor stammt aus dem Norden. Lioran, sein Sohn, hat das Mana des Vaters.'],
+      ['Elfen des Nordens', 'Die mit dem langen Leben', 'Die Länder mit dem höchsten bekannten Mana', 'Äußerst hoch. Niemand beherrscht es mit solcher Präzision.', 'Komplexe Magie, Studium, Geduld', 'Ruhig, geduldig und zurückhaltend. Sie verstehen lieber, als zu handeln. Sie brauchen hundert Jahre, um eine Flamme zu entzünden, und entzünden dann die vollkommenste, die je jemand gesehen hat. König Mozian stammt aus dem Norden. Lioran, sein Sohn, hat das Mana der Elfen des Nordens.'],
       ['Elfen des Südens', 'Die Verwandten aus den armen Ländern', 'Länder mit wenig Mana', 'Niedrig. Sie sind kleiner und spüren es kaum.', 'Waffen und Kampf', 'Sie machten den Körper zur Waffe. Stolz, leicht aufbrausend und den Ihren treu bis zum Ende. Wenige Worte, viele Taten. Mirel, Liorans Mutter, stammt aus dem Süden, und am Hof des Nordens lacht man leise über sie, denn man ist dort sehr höflich.'],
     ],
     alem: ['Unbekannt', 'Die von jenseits des Meeres', '„Über jene, die jenseits des Meeres leben, kann ich nichts behaupten. Die wenigen, die von dort zurückkehrten, sind sich nicht einig.“', '— Atlam', 'Das ganze Buch der Völkerkunde lesen →'],
@@ -117,11 +114,11 @@ export default {
       ['Orvalin', 'Arums Heimat', 'Eine Ebene aus hohem Gras, die von Grün zu Silber wechselt, wenn der Wind darüberstreicht, wie ein riesiges Tier, das gestreichelt wird. Neun Tage zu Fuß liegen zwischen dem Meer und den Bergen.'],
       ['FoxTree', 'Die Stadt am Grund des Tals', 'Die Berge umgeben das Tal wie hohle Hände. Die Türme sind aus hellem Holz, gewunden wie Baumstämme, auf störrischen Sockeln aus Stein; die Brücken dazwischen sind aus geflochtenem Seil, weil dieses Volk noch nie gern Treppen hinabstieg. In der Mitte steht der Baum, eine Eiche, so alt, dass ihr Stamm Falten hat wie ein Mensch. Unter ihr wird geheiratet, gerichtet und begraben.'],
       ['Drei Brunnen', 'Das Dorf, das fortging', 'Dort backte eine Dachsfamilie das schlechteste Brot des Kontinents. Heute sind nur noch die Grundmauern übrig, ein Feigenbaum in einem der Brunnen und eine Stufe, die nirgendwohin führt. Niemand hat gekämpft: Die Leute gingen in Ruhe fort und nahmen sogar die Türangeln mit.'],
-      ['Eryandril', 'Das Reich der Elfen', 'Hängebrücken, Gärten, die auf die Straße tropfen, hohe Türme in der Mitte. Je weiter vom Schloss, desto kleiner die Häuser, bis das Pflaster zu gestampfter Erde wird. Hinter der letzten Tür der letzten Straße wohnt der Sohn des Königs.'],
+      ['Eryandril', 'Das Reich der Elfen', 'Hängebrücken, Gärten, die auf die Straße tropfen, hohe Türme in der Mitte. Je weiter vom Schloss, desto kleiner die Häuser, bis das Pflaster zu gestampfter Erde wird. Hinter der letzten Tür der letzten Straße wohnt die Familie des Königs.'],
       ['Wald der Blauen Flamme', 'Wo Arum lernte', 'Nachts brennen die Zweige mit einem blauen Feuer, das nichts verzehrt. In seinem Licht bauen die Elfen Türme, die sich an die Bäume schmiegen, ohne einen Ast zu schneiden. Es war die erste Tür, die sich Arum öffnete, als er so alt war wie Naru.'],
       ['Länder der Menschen', 'Der Osten', 'Städte aus Ziegel und Eisen, mit Laternen an jeder Ecke. An der ersten, die Arum sah, hing ein Schild am Tor: Tiere benutzen den Hintereingang.'],
       ['Das Nordmeer', 'Der Weg zurück', 'Nachts leuchtet das Meer auf. Kleine blaue Lichter steigen aus der Tiefe. Die Fährleute schwören, es seien Fische. Es sind keine.'],
-      ['Der Kontinent der Magie', 'Jenseits des Meeres', 'Ein Land, das es laut den Karten nicht gibt. An der Küste Bestien, groß wie Hügel. Weiter im Inneren Städte, in denen die Maschinen atmen, und Leute, die den Namen jedes Sterns kennen. Dort streckt eine Wäscherin ohne einen Tropfen Mana eine Bestie mit einem Werkzeug aus Metall nieder.'],
+      ['Der Kontinent der Magie', 'Jenseits des Meeres', 'Ein Land, das es laut den Karten nicht gibt. An der Küste Bestien, groß wie Hügel. Weiter im Inneren Städte, in denen die Maschinen atmen, und Leute, die den Namen jedes Sterns kennen. Wer dort lebt, wird aus Mana geboren und ist fern von ihm nichts. Eine Wäscherin streckt eine Bestie mit einem Werkzeug aus Metall nieder und muss dafür nicht einmal ihr eigenes Mana rufen.'],
     ],
     magiaIntro: 'Was Arum bisher gelehrt hat, oder was ihm herausgerutscht ist.',
     regras: [

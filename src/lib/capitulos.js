@@ -1,8 +1,14 @@
 // Lê os capítulos de src/capitulos/*.md, na ordem do campo "ordem".
-// Para publicar um capítulo novo: crie 07-nome.md com o mesmo cabeçalho.
-// A tradução fica em src/capitulos/<língua>/07-nome.md, com o cabeçalho traduzido.
+// Para publicar um capítulo novo: crie 03-nome.md com o mesmo cabeçalho.
+// A tradução fica em src/capitulos/<língua>/03-nome.md, com o cabeçalho traduzido.
 // Sem tradução, a página mostra o original em português com um aviso.
 import { textos } from '../i18n/index.js';
+
+// Capítulos que deixaram de ter página própria: hoje são partes do capítulo 2.
+// Serve ao "continuar lendo" de quem parou num deles. Os endereços antigos são redirecionados em vercel.json.
+export const ANTIGOS = Object.fromEntries(
+  ['o-menino-e-o-vento', 'a-casa-no-fim-da-cidade', 'a-espada-de-ponta-oca', 'o-segredinho', 'o-lugar-que-se-sabe-de-cor']
+    .map((slug) => [slug, 'o-reino-dos-elfos']));
 
 const arquivos = import.meta.glob('../capitulos/**/*.md', { eager: true });
 const originais = Object.entries(arquivos).filter(([c]) => /capitulos\/[^/]+\.md$/.test(c));

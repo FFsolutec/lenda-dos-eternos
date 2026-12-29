@@ -8,7 +8,7 @@ alt: "El Oso de Roca derriba el portón de FoxTree"
 resumo: "Seis años después, Arum vuelve a casa. Ya no es la misma, y él tampoco."
 ---
 
-### 1.1 Las aguas del norte
+### 1.1 El regreso
 
 Por las aguas que venían del norte, rumbo a su tierra, la nostalgia golpeaba desde lejos. Cuanto más se acercaba Arum, más recuerdos llegaban.
 
@@ -20,13 +20,69 @@ El segundo fue una voz de niño. Esa intentó apartarla, porque la voz se había
 
 —Un poco de cada.
 
-El barquero era un bestial viejo, de la gente de las nutrias, que hablaba poco y cobraba caro. Había sido el único que aceptó ir a buscarlo a la última isla antes de la nada. No preguntó qué había después de ella. Solo miró la capa rota de Arum, la cicatriz nueva que le subía por el brazo, abriendo una línea sin pelo de la muñeca al codo, y pidió el pago por adelantado.
+El barquero era un bestial viejo, de la gente de las nutrias, que se quejaba mucho y cobraba caro. Había ido a buscarlo a la última isla del norte, la última antes de la nada, y aquella mañana había empezado a quejarse antes incluso de arrimar el barco.
 
-De noche, el mar se encendió. Pequeñas luces azules subían del fondo y se deshacían contra el casco. El barquero refunfuñó que eran peces. Arum se inclinó y extendió la mano sobre el agua, y las luces vinieron, una a una, y se juntaron bajo su palma como polluelos en busca de calor.
+—¡No fue esto lo que acordamos! —había gritado, de pie en la proa, con la niebla por la cintura—. Usted tenía que haber llegado antes. Sabe cómo es este lugar, y encima me hace esperar.
 
-No eran peces. Era maná, el que se escurría del continente que había dejado atrás. Allí era tan espeso que se podía sentir en la lengua, con sabor a metal y a lluvia. Al lado de aquello, el maná de casa, que siempre le había parecido fuerte, era un hilo.
+—Perdón.
 
-Abrió los dedos, y las luces se dispersaron.
+—El único con valor suficiente para venir hasta aquí, Arum. ¡El único! Y es justo a él a quien dejan esperando.
+
+Arum había mirado atrás. La niebla ya se cerraba sobre las piedras por donde había venido.
+
+*Valor, venir hasta aquí*, pensó. *Valor es pasar de aquí.*
+
+No dijo nada. Subió al barco, y los dos partieron hacia el sur.
+
+Ahora, con la isla perdida en la distancia, el viejo remaba y miraba. Miraba la capa rota. Miraba la cicatriz nueva que subía por el brazo de Arum, una línea sin pelo de la muñeca al codo.
+
+—¿Qué anduvo haciendo usted en aquella isla? —preguntó, por fin—. Cuando lo dejé allí, me acuerdo bien, tenía menos cicatrices.
+
+—No fue en la isla.
+
+El remo se detuvo a mitad de camino.
+
+—Después de ella no hay nada.
+
+—Sí que hay. Hay muchas maravillas que ver más allá de aquella isla. Solo que no todas son mansas. —Arum se bajó la manga sobre el brazo—. Tu valor te trajo hasta allí, y eso es más de lo que cualquier otro puede decir. Mi consejo es que te conformes con ese punto. De allí en adelante, poca gente está preparada para lo que existe.
+
+—¿Y qué es lo que existe?
+
+—Un lugar más grande que todo esto donde vivimos.
+
+El barquero volvió a remar, un poco más deprisa que antes.
+
+De noche, el mar se encendió. Pequeñas luces azules subían del fondo y se deshacían contra el casco.
+
+—¿Te has fijado en estos puntos azules del agua? —preguntó Arum.
+
+—Peces.
+
+—¿De verdad crees que son peces?
+
+Se inclinó y extendió la mano sobre el agua, y las luces vinieron, una a una, y se juntaron bajo su palma como polluelos en busca de calor. Entonces cerró los dedos y levantó la mano. El viejo soltó el remo. El puñado de luz estaba allí, entero, goteando despacio, y pesaba.
+
+—Allá en el norte hay un gran continente —dijo Arum—. Está tan lleno de maná que se desborda, como un cubo debajo de un caño. Esto de aquí es solo lo que sobra.
+
+—Se puede coger.
+
+—Se puede. De tan denso. Ahora imagina esto por todas partes, en el aire, en la tierra, dentro de las piedras. Y ya estamos muy lejos de allí.
+
+Allí se podía sentir en la lengua, con sabor a metal y a lluvia. Al lado de aquello, el maná de casa, que siempre le había parecido fuerte, era un hilo.
+
+El barquero miró hacia el norte, donde no se veía nada.
+
+—¿Y cómo salió usted de allí hasta la isla?
+
+—Me trajeron. Allí también existen seres como nosotros. —Arum tardó en decir el resto—. Como nosotros, pero no iguales. Nosotros vamos juntando maná a medida que crecemos. Ellos nacen de él. El maná los moldeó, y sin él no son nada. Salir de allí les puede costar la vida. Lo máximo que pudieron hacer por mí fue llevarme hasta la isla, donde todavía queda un poco de este de aquí.
+
+—Pobrecillos.
+
+—Quizá. —Miró la luz en su mano—. Para nosotros, es bueno que sea así. Con seres como aquellos de este lado del mar, no sé qué sería de nuestras tierras.
+
+Remaron un buen rato sin que nadie dijera nada. El viejo empezó a mantener las manos lejos del agua.
+
+Arum abrió los dedos, y las luces se dispersaron.
 
 —Vete a casa —le dijo al agua—. Yo también voy.
 
@@ -34,7 +90,7 @@ Al tercer día apareció una línea oscura en el horizonte y, sobre ella, blanca
 
 Nunca había sentido tanto miedo.
 
-### 1.2 La tierra que no reconoció
+---
 
 Desde donde lo dejó el barco hasta las montañas había nueve días de camino por la llanura de Orvalin.
 
@@ -62,7 +118,7 @@ Subió la última colina casi corriendo, entre las dos montañas que formaban la
 
 Había dejado una aldea. Aquello de allá abajo era una ciudad.
 
-### 1.3 FoxTree
+---
 
 Las montañas rodeaban el valle por todos lados, como manos ahuecadas, y en el fondo del hueco brillaba FoxTree.
 
@@ -110,7 +166,7 @@ Una jarra se hizo añicos en el suelo. Al otro lado de la calle, un viejo zorro,
 
 La calle entera enmudeció. Y entonces, de torre en torre, de puente en puente, el nombre empezó a correr.
 
-### 1.4 La puerta de casa
+### 1.2 La puerta amarilla
 
 Logró escapar de la multitud en la tercera calle, con un truco barato de niebla. No era digno de un anciano. Pero había una persona que no podía enterarse de la noticia por boca de otros.
 
@@ -174,7 +230,7 @@ Arum se rio. Se rio hasta llorar, o lloró hasta reír, allí de rodillas, y lue
 
 Pim soltó la ramita.
 
-### 1.5 Historias junto al fuego
+---
 
 Naru llegó al anochecer, con un haz de leña al hombro, y casi lo tira todo.
 
@@ -240,7 +296,7 @@ El silencio duró un buen rato. Allá arriba, el viento movía las hojas del Ár
 
 —Creen que el mundo les pertenece —dijo—. Son inteligentes, y son cerrados, y tienen mucho miedo. De ellos aprendí el puente, el arco, la polea. Y aprendí por qué los elfos atrancan las ventanas cuando los ven pasar. Traje las dos cosas. Necesitáis las dos.
 
-### 1.6 Lo que se enseña y lo que se guarda
+### 1.3 Luz Blanca
 
 El enfado de Neva llegó al día siguiente del regreso, como había prometido, y duró once días. Arum fregó ollas, cargó agua y escuchó todo lo que había que escuchar. Al duodécimo día ella le sirvió el té sin golpear la taza contra la mesa, y él supo que podía quedarse.
 
@@ -288,7 +344,7 @@ Arum sostuvo la hoja sobre la vela durante mucho tiempo.
 
 Después la volvió a doblar y la guardó. Se dijo a sí mismo que era para recordar el peligro. No estaba seguro de que fuera verdad.
 
-### 1.7 Luz Blanca
+---
 
 En el tercer invierno, la montaña mandó a uno de sus hijos.
 
@@ -318,7 +374,6 @@ La barrera se abrió sobre los dos como una flor de cristal. El golpe resonó po
 
 <figure><img src="/img/luz3.webp" alt="La barrera de luz entre Arum y la zarpa del oso" loading="lazy" width="1600" height="900"></figure>
 
-
 —Padre...
 
 —Llévate a tu hermana.
@@ -347,7 +402,6 @@ Los copos se quedaron quietos en el aire.
 
 <figure><img src="/img/luz6.webp" alt="Arum abre los brazos y un sol blanco nace tras él" loading="lazy" width="1600" height="900"></figure>
 
-
 El oso de roca soltó un suspiro que levantó la nieve de la plaza entera. Las venas se apagaron. Miró a Arum con el ojo bueno, largamente. Después dio media vuelta, despacio, y subió de nuevo hacia la oscuridad, para dormir otros cien años.
 
 Cuando la luz se apagó, nadie habló. Un viejo se quitó el sombrero. Fue Pim, agarrado a la falda de su madre, quien rompió el silencio:
@@ -360,8 +414,7 @@ Naru lo había visto.
 
 <figure><img src="/img/luz8.webp" alt="Arum sentado en la nieve, escondiendo el brazo; Naru a lo lejos" loading="lazy" width="1600" height="900"></figure>
 
-
-### 1.8 La petición
+### 1.4 La promesa
 
 La primavera llegó temprano, y con ella la inquietud.
 
@@ -417,7 +470,7 @@ El muchacho asintió con la cabeza. Al cabo de un rato, sin mirarlo, preguntó:
 
 Lo dijo con toda sinceridad. Aquel día era verdad.
 
-### 1.9 La advertencia
+---
 
 Esta vez partió con el sol alto.
 

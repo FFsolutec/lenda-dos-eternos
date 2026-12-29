@@ -34,7 +34,7 @@ export default {
     desc: 'The characters of The Legend of the Eternal.', rot: 'Who is who', ficha: 'Character sheet: {n}',
     lista: [
       ['Arum', 'The Emperor of Magic. At home, the White Light.', 'A beastfolk mage of the fox clan of FoxTree. He has travelled the whole world and refuses to teach magic to anyone at all: he has seen what people do with what they gain. He does not like asking for directions.'],
-      ['Lioran', 'The boy who calls the wind.', 'Son of the king of the elves, raised in a crooked-roofed house at the edge of the city. He lifts the wind without knowing it is magic. To him, giving life to a thing and moving it seem to be the same.'],
+      ['Lioran', 'The boy who calls the wind.', 'Middle child of the king of the elves, raised in a crooked-roofed house at the edge of the city. He lifts the wind without knowing it is magic. To him, giving life to a thing and moving it seem to be the same.'],
       ['Naru', 'Arum’s eldest son.', 'He grew up while his father was away and learned to fix whatever broke. He has a training spear with no point, and more than enough courage to stand his ground.'],
       ['Neva', 'Arum’s wife.', 'She hears the gate before she hears the city. She gives notice when she is going to be angry, and then she is.'],
       ['Pim', 'The youngest.', 'Born while his father was away. His ears are too big for his head, and he guards the house with a twig.'],
@@ -43,8 +43,9 @@ export default {
     tambem: 'And also',
     outros: [
       ['Ysa', 'The middle child, grease up to her elbows and a cogwheel around her neck. She was right about the axle.'],
-      ['Elandor', 'King of the elves and an old friend of Arum’s. He found out that not even a king can do everything.'],
+      ['Mozian', 'King of the elves and an old friend of Arum’s. He found out that not even a king can do everything.'],
       ['Mirel', 'An elf of the South, Lioran’s mother. She told the king, in front of everyone, that his bridge was going to fall. The bridge fell.'],
+      ['Alandra', 'The eldest daughter of the king of the elves. She already reads better than her father’s councillors, and disagrees with them more politely.'],
     ],
   },
   arte: {
@@ -96,7 +97,7 @@ export default {
       ['Beastfolk', 'Those of warm blood', 'Lands of high mana, such as Orvalin', 'High. They feel the ground the way others feel the wind.', 'Metal, mining, structures that outlast centuries', 'Each people keeps the shape of the animal that would best survive in its place: the fox in the cold valley, the badger in the hard earth, the otter in the river. Trades pass from master to apprentice like an inheritance of blood. Arum is beastfolk, of the fox clan of FoxTree.'],
       ['Dwarves', 'A branch of the beastfolk', 'Among the beastfolk', 'Like that of the beastfolk', 'Stone and metal', 'The shortest and most stubborn branch of the beastfolk. It is said that they talk to the stone before cutting it. In FoxTree, Master Orrin is a dwarf, and swears that the trouble with the mill is the wood.'],
       ['Humans', 'Those of short life', 'The great plains of the East', 'Almost none. Rarely is a human born a mage.', 'Weapons, tools, engineering, building', 'Without mana, they learned to make a little be enough: the tool in place of strength. They live seventy, eighty years, and perhaps that is why they do everything in a hurry. Their cities are brick and iron, with chimneys that smoke all day long.'],
-      ['Elves of the North', 'Those of long life', 'The lands of the highest mana known', 'Extremely high. No one controls it with such precision.', 'Complex magic, study, patience', 'Calm, patient and reserved. They would rather understand than act. They take a hundred years to light a flame, and they light the most perfect one anyone has ever seen. King Elandor is of the North. Lioran, his son, has his father’s mana.'],
+      ['Elves of the North', 'Those of long life', 'The lands of the highest mana known', 'Extremely high. No one controls it with such precision.', 'Complex magic, study, patience', 'Calm, patient and reserved. They would rather understand than act. They take a hundred years to light a flame, and they light the most perfect one anyone has ever seen. King Mozian is of the North. Lioran, his son, has the mana of the elves of the North.'],
       ['Elves of the South', 'The cousins from the poor lands', 'Lands of little mana', 'Low. They are smaller and barely feel it.', 'Weapons and combat', 'They made a weapon of the body. Proud, short-tempered and loyal to their own to the end. A people of few words and many deeds. Mirel, Lioran’s mother, is of the South, and at the court of the North they laugh at her quietly, because they are very polite.'],
     ],
     alem: ['Unknown', 'Those from beyond the sea', '“Of those who live beyond the sea, I can affirm nothing. The few who came back from there do not agree with one another.”', '— Atlam', 'Read the full Book of Ethnology →'],
@@ -105,11 +106,11 @@ export default {
       ['Orvalin', 'Arum’s homeland', 'A plain of tall grass that turns from green to silver when the wind goes by, like a huge animal being stroked. Nine days on foot separate the sea from the mountains.'],
       ['FoxTree', 'The city at the bottom of the valley', 'The mountains surround the valley like cupped hands. The towers are of pale wood, twisted like trunks, on stubborn stone bases; the bridges between them are braided rope, because the people never did like going down stairs. In the centre stands the Tree, an oak so old that its trunk has wrinkles like a person’s. Under it they marry, they judge and they bury.'],
       ['Three Wells', 'The village that left', 'A family of badgers there used to make the worst bread on the continent. Today only the foundations remain, a fig tree in one of the wells and a step that leads nowhere. No one fought: the people left calmly, taking even the hinges with them.'],
-      ['Eryandril', 'The kingdom of the elves', 'Hanging bridges, gardens that drip onto the street, tall towers in the centre. The farther from the castle, the smaller the houses, until the paving turns to beaten earth. Behind the last door of the last street lives the king’s son.'],
+      ['Eryandril', 'The kingdom of the elves', 'Hanging bridges, gardens that drip onto the street, tall towers in the centre. The farther from the castle, the smaller the houses, until the paving turns to beaten earth. Behind the last door of the last street lives the king’s family.'],
       ['Forest of the Blue Flame', 'Where Arum learned', 'At night, the branches burn with a blue fire that does not consume them. By its light, the elves raise towers that embrace the trees, without cutting a single branch. It was the first door that opened to Arum, when he was Naru’s age.'],
       ['Lands of the humans', 'The East', 'Cities of brick and iron, with lamps on every corner. At the first one Arum saw, there was a sign on the gate: animals enter through the back.'],
       ['The northern sea', 'The way back', 'At night, the sea lights up. Small blue lights rise from the deep. The boatmen swear they are fish. They are not.'],
-      ['The Continent of Magic', 'Beyond the sea', 'A land that, according to the maps, does not exist. On the coast, beasts the size of hills. Farther in, cities where the machines breathe and people who know the name of every star. There, a washerwoman without a drop of mana brings down a beast with a metal tool.'],
+      ['The Continent of Magic', 'Beyond the sea', 'A land that, according to the maps, does not exist. On the coast, beasts the size of hills. Farther in, cities where the machines breathe and people who know the name of every star. Those who live there are born of mana and, away from it, are nothing. A washerwoman brings down a beast with a metal tool, and does not even need to call her own mana.'],
     ],
     magiaIntro: 'What Arum has taught, or let slip, so far.',
     regras: [

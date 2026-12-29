@@ -8,7 +8,7 @@ alt: "The Rock Bear brings down the gate of FoxTree"
 resumo: "Six years later, Arum comes home. It is no longer the same, and neither is he."
 ---
 
-### 1.1 The waters of the north
+### 1.1 The return
 
 On the waters coming down from the north, bound for his own land, homesickness struck from far off. The closer Arum came, the more memories arrived.
 
@@ -20,13 +20,69 @@ The second was a child's voice. That one he tried to push away, because the voic
 
 "A little of each."
 
-The boatman was an old beastman of the otter people, who spoke little and charged a lot. He had been the only one willing to fetch him from the last island before nothing. He did not ask what lay beyond it. He only looked at Arum's torn cloak, at the new scar that climbed his arm, opening a furless line from wrist to elbow, and asked to be paid in advance.
+The boatman was an old beastman of the otter people, who complained a great deal and charged a lot. He had come to fetch him from the last island to the north, the last one before nothing, and that morning he had started complaining before the boat even touched the shore.
 
-At night, the sea lit up. Small blue lights rose from the deep and came apart against the hull. The boatman grumbled that they were fish. Arum leaned over and held his hand above the water, and the lights came, one by one, and gathered under his palm like chicks looking for warmth.
+"This isn't what we agreed!" he had shouted, standing at the bow with the mist up to his waist. "You should have been here earlier, sir. You know what this place is like, and still you keep me waiting."
 
-They were not fish. It was mana, the kind that trickled from the continent he had left behind. There it was so thick you could feel it on your tongue, with a taste of metal and rain. Next to that, the mana of home, which he had always thought strong, was a thread.
+"Forgive me."
 
-He opened his fingers, and the lights scattered.
+"The only one with enough courage to come all the way out here, Arum. The only one! And he's the very one who gets left waiting."
+
+Arum had looked back. The mist was already closing over the stones he had come by.
+
+*Courage, to come this far*, he thought. *Courage is going past here.*
+
+He said nothing. He got into the boat, and the two of them set off south.
+
+Now, with the island lost in the distance, the old man rowed and looked. He looked at the torn cloak. He looked at the new scar that climbed Arum's arm, a furless line from wrist to elbow.
+
+"What have you been up to on that island, sir?" he asked, at last. "When I left you there, I remember it well, you had fewer scars."
+
+"It wasn't on the island."
+
+The oar stopped halfway through its stroke.
+
+"There's nothing after it."
+
+"There is. There are many wonders to see beyond that island. Only not all of them are tame." Arum pulled his sleeve down over his arm. "Your courage brought you that far, and that's more than anyone else can say. My advice is to be content with that point. From there on, few people are ready for what exists."
+
+"And what is it that exists?"
+
+"A place bigger than all of this where we live."
+
+The boatman went back to rowing, a little faster than before.
+
+At night, the sea lit up. Small blue lights rose from the deep and came apart against the hull.
+
+"Have you ever noticed these blue specks in the water?" asked Arum.
+
+"Fish."
+
+"Do you really think it's fish?"
+
+He leaned over and held his hand above the water, and the lights came, one by one, and gathered under his palm like chicks looking for warmth. Then he closed his fingers and raised his hand. The old man let go of the oar. The handful of light was there, whole, dripping slowly, and it had weight.
+
+"Up there in the north there is a great continent," said Arum. "It's so full of mana that it overflows, like a bucket under a spout. This here is only what's left over."
+
+"You can hold it."
+
+"You can. That's how thick it is. Now imagine this everywhere, in the air, in the earth, inside the stones. And we're already a long way from there."
+
+There, you could feel it on your tongue, with a taste of metal and rain. Next to that, the mana of home, which he had always thought strong, was a thread.
+
+The boatman looked north, where there was nothing to be seen.
+
+"And how did you get from there to the island, sir?"
+
+"I was brought. There are beings like us there too." Arum took his time over the rest. "Like us, but not the same. We gather mana as we grow. They are born of it. Mana shaped them, and without it they are nothing. Leaving that place can cost them their lives. The most they could do for me was to take me as far as the island, where there is still a little of this left."
+
+"Poor things."
+
+"Maybe." He looked at the light in his hand. "For us, it's just as well. With beings like those on this side of the sea, I don't know what would become of our lands."
+
+They rowed on for a good while without either of them saying a thing. The old man took to keeping his hands away from the water.
+
+Arum opened his fingers, and the lights scattered.
 
 "Go home," he told the water. "I'm going too."
 
@@ -34,7 +90,7 @@ On the third day a dark line appeared on the horizon, and above it, white, the m
 
 He had never been so afraid.
 
-### 1.2 The land he did not recognise
+---
 
 From where the boat left him to the mountains, it was nine days on foot across the plain of Orvalin.
 
@@ -62,7 +118,7 @@ He climbed the last hill almost at a run, between the two mountains that formed 
 
 He had left a village. That thing down there was a city.
 
-### 1.3 FoxTree
+---
 
 The mountains ringed the valley on every side, like cupped hands, and at the bottom of the cup shone FoxTree.
 
@@ -110,7 +166,7 @@ A mug shattered on the ground. Across the street, an old fox, half blind, his mu
 
 The whole street went silent. And then, from tower to tower, from bridge to bridge, the name began to run.
 
-### 1.4 The door of home
+### 1.2 The yellow door
 
 He managed to slip away from the crowd on the third street, with a cheap trick of mist. It was not worthy of an elder. But there was one person who could not be allowed to get the news from someone else's mouth.
 
@@ -174,7 +230,7 @@ Arum laughed. He laughed until he cried, or cried until he laughed, there on his
 
 Pim dropped the twig.
 
-### 1.5 Stories by the fire
+---
 
 Naru arrived at nightfall with a bundle of firewood on his shoulder, and nearly dropped the lot.
 
@@ -240,7 +296,7 @@ The silence lasted a good while. Up above, the wind stirred the leaves of the Tr
 
 "They think the world belongs to them," he said. "They are clever, and they are closed, and they are very afraid. From them I learned the bridge, the arch, the pulley. And I learned why the elves bolt their windows when they see them go by. I brought back both things. You need both."
 
-### 1.6 What is taught and what is kept
+### 1.3 White Light
 
 Neva's anger arrived the day after he did, as promised, and lasted eleven days. Arum washed pots, carried water and listened to everything there was to hear. On the twelfth day she served him his tea without banging the cup on the table, and he knew he could stay.
 
@@ -288,7 +344,7 @@ Arum held the sheet over the candle for a long time.
 
 Then he folded it again and put it away. He told himself it was to remember the danger. He was not sure that was true.
 
-### 1.7 White Light
+---
 
 In the third winter, the mountain sent one of its children.
 
@@ -318,7 +374,6 @@ The barrier opened over the two of them like a flower of glass. The blow rang th
 
 <figure><img src="/img/luz3.webp" alt="The barrier of light between Arum and the bear's paw" loading="lazy" width="1600" height="900"></figure>
 
-
 "Father..."
 
 "Take your sister."
@@ -347,7 +402,6 @@ The snowflakes hung still in the air.
 
 <figure><img src="/img/luz6.webp" alt="Arum opens his arms and a white sun rises behind him" loading="lazy" width="1600" height="900"></figure>
 
-
 The rock bear let out a sigh that lifted the snow of the whole square. The veins went dark. It looked at Arum with its good eye, for a long time. Then it turned around, slowly, and climbed back up into the dark, to sleep another hundred years.
 
 When the light went out, no one spoke. An old man took off his hat. It was Pim, clinging to his mother's skirt, who broke the silence:
@@ -360,8 +414,7 @@ Naru had.
 
 <figure><img src="/img/luz8.webp" alt="Arum sitting in the snow, hiding his arm; Naru in the distance" loading="lazy" width="1600" height="900"></figure>
 
-
-### 1.8 The request
+### 1.4 The promise
 
 Spring came early, and with it the restlessness.
 
@@ -417,7 +470,7 @@ The boy nodded. After a while, without looking at him, he asked:
 
 He said it with complete sincerity. It was true that day.
 
-### 1.9 The warning
+---
 
 This time, he left with the sun high.
 

@@ -35,7 +35,7 @@ export default {
     desc: 'Os personagens de A Lenda dos Eternos.', rot: 'Quem é quem', ficha: 'Ficha de {n}',
     lista: [
       ['Arum', 'O Imperador da Magia. Em casa, o Luz Branca.', 'Mago bestial do clã das raposas de FoxTree. Viajou o mundo inteiro e recusa ensinar magia a quem quer que seja: viu o que as pessoas fazem com o que ganham. Não gosta de perguntar o caminho.'],
-      ['Lioran', 'O menino que chama o vento.', 'Filho do rei dos elfos, criado numa casa de telhado torto no fim da cidade. Levanta o vento sem saber que é magia. Para ele, dar vida e mover uma coisa parecem a mesma coisa.'],
+      ['Lioran', 'O menino que chama o vento.', 'Filho do meio do rei dos elfos, criado numa casa de telhado torto no fim da cidade. Levanta o vento sem saber que é magia. Para ele, dar vida e mover uma coisa parecem a mesma coisa.'],
       ['Naru', 'O filho mais velho de Arum.', 'Cresceu enquanto o pai estava longe e aprendeu a consertar o que quebrava. Tem uma lança de treino sem ponta, e coragem de sobra para ficar onde está.'],
       ['Neva', 'A esposa de Arum.', 'Ouve o portão antes de ouvir a cidade. Avisa quando vai ficar com raiva, e fica.'],
       ['Pim', 'O caçula.', 'Nasceu enquanto o pai estava fora. Tem as orelhas grandes demais para a cabeça e protege a casa com um graveto.'],
@@ -44,8 +44,9 @@ export default {
     tambem: 'E também',
     outros: [
       ['Ysa', 'A filha do meio, com graxa até os cotovelos e uma engrenagem no pescoço. Estava certa sobre o eixo.'],
-      ['Elandor', 'O rei dos elfos e velho amigo de Arum. Descobriu que nem um rei pode tudo.'],
+      ['Mozian', 'O rei dos elfos e velho amigo de Arum. Descobriu que nem um rei pode tudo.'],
       ['Mirel', 'Elfa do Sul, mãe de Lioran. Disse ao rei, na frente de todo mundo, que a ponte dele ia cair. A ponte caiu.'],
+      ['Alandra', 'A filha mais velha do rei dos elfos. Já lê melhor do que os conselheiros do pai, e discorda deles com mais educação.'],
     ],
   },
   arte: {
@@ -98,7 +99,7 @@ export default {
       ['Bestiais', 'Os de sangue quente', 'Terras de mana alta, como Orvalin', 'Alta. Sentem o chão como os outros sentem o vento.', 'Metal, mineração, estruturas que atravessam séculos', 'Cada povo guarda a forma do animal que melhor sobreviveria ao seu lugar: a raposa no vale frio, o texugo na terra dura, a lontra no rio. Os ofícios passam de mestre para aprendiz como herança de sangue. Arum é bestial, do clã das raposas de FoxTree.'],
       ['Anões', 'Um ramo dos bestiais', 'Entre os bestiais', 'Como a dos bestiais', 'Pedra e metal', 'O ramo mais baixo e mais teimoso dos bestiais. Diz-se que conversam com a pedra antes de cortá-la. Em FoxTree, o mestre Orrin é anão, e jura que o problema do moinho é a madeira.'],
       ['Humanos', 'Os de vida curta', 'As grandes planícies do Leste', 'Quase nenhuma. Raramente um humano nasce mago.', 'Armas, ferramentas, engenharia, construção', 'Sem mana, aprenderam a fazer do pouco o bastante: a ferramenta no lugar da força. Vivem setenta, oitenta anos, e talvez por isso façam tudo correndo. Suas cidades são de tijolo e ferro, com chaminés que fumam o dia inteiro.'],
-      ['Elfos do Norte', 'Os de vida longa', 'As terras de mana mais alta que se conhece', 'Altíssima. Ninguém a controla com tanta precisão.', 'Magia complexa, estudo, paciência', 'Calmos, pacientes e reservados. Preferem entender a agir. Levam cem anos para acender uma chama, e acendem a mais perfeita que alguém já viu. O rei Elandor é do Norte. Lioran, seu filho, tem a mana do pai.'],
+      ['Elfos do Norte', 'Os de vida longa', 'As terras de mana mais alta que se conhece', 'Altíssima. Ninguém a controla com tanta precisão.', 'Magia complexa, estudo, paciência', 'Calmos, pacientes e reservados. Preferem entender a agir. Levam cem anos para acender uma chama, e acendem a mais perfeita que alguém já viu. O rei Mozian é do Norte. Lioran, seu filho, tem a mana dos elfos do Norte.'],
       ['Elfos do Sul', 'Os primos das terras pobres', 'Terras de pouca mana', 'Baixa. São menores e quase não a sentem.', 'Armas e combate', 'Fizeram do corpo uma arma. Orgulhosos, de pavio curto e fiéis aos seus até o fim. São de poucas palavras e muitas ações. Mirel, a mãe de Lioran, é do Sul, e na corte do Norte riem dela baixinho, porque são muito educados.'],
     ],
     alem: ['Desconhecido', 'Os de além do mar', '“Dos que vivem além do mar, nada posso afirmar. Os poucos que voltaram de lá não concordam entre si.”', '— Atlam', 'Ler o Livro da Etnologia completo →'],
@@ -107,11 +108,11 @@ export default {
       ['Orvalin', 'Terra natal de Arum', 'Uma planície de capim alto que muda do verde para o prata quando o vento passa, como um bicho enorme sendo acariciado. Nove dias de caminhada separam o mar das montanhas.'],
       ['FoxTree', 'A cidade no fundo do vale', 'As montanhas cercam o vale como mãos em concha. As torres são de madeira clara e torcidas como troncos, sobre bases teimosas de pedra; as pontes entre elas são de corda trançada, porque o povo nunca gostou de descer escada. No centro fica a Árvore, um carvalho tão velho que o tronco tem rugas de gente. Debaixo dela se casa, se julga e se enterra.'],
       ['Três Poços', 'A aldeia que foi embora', 'Ali uma família de texugos fazia o pior pão do continente. Hoje restam os alicerces, uma figueira num dos poços e um degrau que não leva a lugar nenhum. Ninguém lutou: a gente foi embora com calma, levando até as dobradiças.'],
-      ['Eryandril', 'O reino dos elfos', 'Pontes suspensas, jardins que pingam sobre a rua, torres altas no centro. Quanto mais longe do castelo, menores as casas, até o calçamento virar terra batida. Na última porta da última rua mora o filho do rei.'],
+      ['Eryandril', 'O reino dos elfos', 'Pontes suspensas, jardins que pingam sobre a rua, torres altas no centro. Quanto mais longe do castelo, menores as casas, até o calçamento virar terra batida. Na última porta da última rua mora a família do rei.'],
       ['Floresta da Chama Azul', 'Onde Arum aprendeu', 'De noite, os galhos ardem com um fogo azul que não queima. À luz dele, os elfos erguem torres abraçadas às árvores, sem cortar um ramo. Foi a primeira porta que se abriu para Arum, quando ele tinha a idade de Naru.'],
       ['Terras dos humanos', 'O Leste', 'Cidades de tijolo e ferro, com lampiões em cada esquina. Na primeira que Arum viu, havia uma placa no portão: animais entram pelos fundos.'],
       ['O mar do norte', 'O caminho de volta', 'À noite, o mar acende. Pequenas luzes azuis sobem do fundo. Os barqueiros juram que são peixes. Não são.'],
-      ['O Continente da Magia', 'Além do mar', 'Uma terra que, segundo os mapas, não existe. Na costa, feras do tamanho de colinas. Mais para dentro, cidades onde as máquinas respiram e gente que sabe o nome de cada estrela. Ali, uma lavadeira sem uma gota de mana derruba uma fera com uma ferramenta de metal.'],
+      ['O Continente da Magia', 'Além do mar', 'Uma terra que, segundo os mapas, não existe. Na costa, feras do tamanho de colinas. Mais para dentro, cidades onde as máquinas respiram e gente que sabe o nome de cada estrela. Quem vive ali nasce da mana e, longe dela, não é nada. Uma lavadeira derruba uma fera com uma ferramenta de metal, e nem precisa chamar a própria mana.'],
     ],
     magiaIntro: 'O que Arum ensinou, ou deixou escapar, até aqui.',
     regras: [

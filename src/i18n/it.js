@@ -36,17 +36,13 @@ export default {
   caps: {
     'o-mundo': ['Prologo', 'Il mondo', 'Il libro di Atlam: come il mana ha plasmato ogni popolo.', null, 'I personaggi della storia disegnati in xilografia'],
     'a-volta-de-arum': ['Capitolo 1', 'Il ritorno di Arum', 'Sei anni dopo, Arum torna a casa. Lei non è più la stessa, e nemmeno lui.', 'Quando l’Imperatore della Magia tornò dal nord, portò con sé i segreti di un mondo intero. Nulla gli mancava.', 'L’Orso di Roccia abbatte il portone di FoxTree'],
-    'o-menino-e-o-vento': ['Capitolo 2', 'Il bambino e il vento', 'In una strada del regno degli elfi, un uccellino morto apre le ali.', 'Il giorno in cui l’Imperatore della Magia incontrò l’Erede, il vento si inchinò davanti a entrambi.', 'Lioran, il bambino elfo'],
-    'a-casa-no-fim-da-cidade': ['Capitolo 3', 'La casa in fondo alla città', 'Il re degli elfi è in una cucina, a pelare patate.', 'Il Re degli Elfi accolse l’Imperatore nella sua sala d’argento, e mille lance si levarono in saluto.'],
-    'a-espada-de-ponta-oca': ['Capitolo 4', 'La spada dalla punta cava', 'Attraverso il vento, Lioran ascolta una conversazione che non dovrebbe sentire.', 'Quella notte, i due amici parlarono soltanto di pace.'],
-    'o-segredinho': ['Capitolo 5', 'Il piccolo segreto', 'Un mago che chiude gli occhi in un luogo e li riapre in un altro.', 'L’Erede non esitò. Lasciò la culla, la casa e il regno, perché già conosceva il suo destino.'],
-    'o-lugar-que-se-sabe-de-cor': ['Capitolo 6', 'Il luogo che si sa a memoria', 'Sette mesi per imparare la strada di casa.', 'In un solo giorno, l’Erede dominò l’arte che i saggi impiegano una vita a comprendere.'],
+    'o-reino-dos-elfos': ['Capitolo 2', 'Il regno degli elfi', 'Arum cerca un vecchio amico nel regno degli elfi e trova un bambino che chiama il vento senza saperlo.', null, 'Lioran, il bambino elfo'],
   },
   per: {
     desc: 'I personaggi di La leggenda degli Eterni.', rot: 'Chi è chi', ficha: 'Scheda di {n}',
     lista: [
       ['Arum', 'L’Imperatore della Magia. A casa, Luce Bianca.', 'Mago bestiale del clan delle volpi di FoxTree. Ha viaggiato per il mondo intero e si rifiuta di insegnare la magia a chiunque: ha visto cosa fanno le persone con ciò che ottengono. Non gli piace chiedere la strada.'],
-      ['Lioran', 'Il bambino che chiama il vento.', 'Figlio del re degli elfi, cresciuto in una casa dal tetto storto in fondo alla città. Solleva il vento senza sapere che è magia. Per lui, dare vita a una cosa e muoverla sembrano lo stesso.'],
+      ['Lioran', 'Il bambino che chiama il vento.', 'Figlio di mezzo del re degli elfi, cresciuto in una casa dal tetto storto in fondo alla città. Solleva il vento senza sapere che è magia. Per lui, dare vita a una cosa e muoverla sembrano lo stesso.'],
       ['Naru', 'Il figlio maggiore di Arum.', 'È cresciuto mentre il padre era lontano e ha imparato ad aggiustare quello che si rompeva. Ha una lancia da addestramento senza punta, e coraggio da vendere per restare dov’è.'],
       ['Neva', 'La moglie di Arum.', 'Sente il cancello prima di sentire la città. Avvisa quando sta per arrabbiarsi, e si arrabbia.'],
       ['Pim', 'Il più piccolo.', 'È nato mentre il padre era via. Ha le orecchie troppo grandi per la testa e protegge la casa con un rametto.'],
@@ -55,8 +51,9 @@ export default {
     tambem: 'E anche',
     outros: [
       ['Ysa', 'La figlia di mezzo, grasso fino ai gomiti e un ingranaggio al collo. Aveva ragione sull’asse.'],
-      ['Elandor', 'Il re degli elfi e vecchio amico di Arum. Ha scoperto che nemmeno un re può tutto.'],
+      ['Mozian', 'Il re degli elfi e vecchio amico di Arum. Ha scoperto che nemmeno un re può tutto.'],
       ['Mirel', 'Elfa del Sud, madre di Lioran. Disse al re, davanti a tutti, che il suo ponte sarebbe crollato. Il ponte crollò.'],
+      ['Alandra', 'La figlia maggiore del re degli elfi. Legge già meglio dei consiglieri del padre, e dissente da loro con più educazione.'],
     ],
   },
   arte: {
@@ -108,7 +105,7 @@ export default {
       ['Bestiali', 'Quelli dal sangue caldo', 'Terre di mana alto, come Orvalin', 'Alto. Sentono il suolo come gli altri sentono il vento.', 'Metallo, miniere, strutture che attraversano i secoli', 'Ogni popolo conserva la forma dell’animale che meglio sopravvivrebbe nel suo luogo: la volpe nella valle fredda, il tasso nella terra dura, la lontra nel fiume. I mestieri passano da maestro ad apprendista come un’eredità di sangue. Arum è un bestiale, del clan delle volpi di FoxTree.'],
       ['Nani', 'Un ramo dei bestiali', 'Tra i bestiali', 'Come quello dei bestiali', 'Pietra e metallo', 'Il ramo più basso e più testardo dei bestiali. Si dice che parlino con la pietra prima di tagliarla. A FoxTree, mastro Orrin è un nano, e giura che il problema del mulino è il legno.'],
       ['Umani', 'Quelli dalla vita breve', 'Le grandi pianure dell’Est', 'Quasi nessuno. Di rado un umano nasce mago.', 'Armi, attrezzi, ingegneria, costruzioni', 'Senza mana, hanno imparato a farsi bastare il poco: l’attrezzo al posto della forza. Vivono settanta, ottant’anni, e forse per questo fanno tutto di corsa. Le loro città sono di mattoni e ferro, con ciminiere che fumano tutto il giorno.'],
-      ['Elfi del Nord', 'Quelli dalla vita lunga', 'Le terre dal mana più alto che si conosca', 'Altissimo. Nessuno lo controlla con tanta precisione.', 'Magia complessa, studio, pazienza', 'Calmi, pazienti e riservati. Preferiscono capire che agire. Impiegano cento anni ad accendere una fiamma, e accendono la più perfetta che si sia mai vista. Re Elandor è del Nord. Lioran, suo figlio, ha il mana del padre.'],
+      ['Elfi del Nord', 'Quelli dalla vita lunga', 'Le terre dal mana più alto che si conosca', 'Altissimo. Nessuno lo controlla con tanta precisione.', 'Magia complessa, studio, pazienza', 'Calmi, pazienti e riservati. Preferiscono capire che agire. Impiegano cento anni ad accendere una fiamma, e accendono la più perfetta che si sia mai vista. Re Mozian è del Nord. Lioran, suo figlio, ha il mana degli elfi del Nord.'],
       ['Elfi del Sud', 'I cugini delle terre povere', 'Terre di poco mana', 'Basso. Sono più piccoli e quasi non lo sentono.', 'Armi e combattimento', 'Hanno fatto del corpo un’arma. Orgogliosi, dalla miccia corta e fedeli ai loro fino in fondo. Di poche parole e molte azioni. Mirel, la madre di Lioran, è del Sud, e alla corte del Nord ridono di lei a bassa voce, perché sono molto educati.'],
     ],
     alem: ['Sconosciuto', 'Quelli al di là del mare', '«Di coloro che vivono al di là del mare, nulla posso affermare. I pochi che ne sono tornati non concordano tra loro.»', '— Atlam', 'Leggi il Libro dell’Etnologia completo →'],
@@ -117,11 +114,11 @@ export default {
       ['Orvalin', 'Terra natale di Arum', 'Una pianura di erba alta che passa dal verde all’argento quando soffia il vento, come un animale enorme che viene accarezzato. Nove giorni di cammino separano il mare dalle montagne.'],
       ['FoxTree', 'La città in fondo alla valle', 'Le montagne circondano la valle come mani a coppa. Le torri sono di legno chiaro, ritorte come tronchi, su ostinate basi di pietra; i ponti che le uniscono sono di corda intrecciata, perché a quel popolo non è mai piaciuto scendere le scale. Al centro c’è l’Albero, una quercia così vecchia che il tronco ha rughe umane. Sotto di lei ci si sposa, si giudica e si seppellisce.'],
       ['Tre Pozzi', 'Il villaggio che se n’è andato', 'Lì una famiglia di tassi faceva il pane peggiore del continente. Oggi restano le fondamenta, un fico in uno dei pozzi e un gradino che non porta da nessuna parte. Nessuno ha combattuto: la gente se n’è andata con calma, portandosi via persino i cardini.'],
-      ['Eryandril', 'Il regno degli elfi', 'Ponti sospesi, giardini che gocciolano sulla strada, alte torri al centro. Più ci si allontana dal castello, più le case si fanno piccole, finché il selciato diventa terra battuta. Dietro l’ultima porta dell’ultima strada abita il figlio del re.'],
+      ['Eryandril', 'Il regno degli elfi', 'Ponti sospesi, giardini che gocciolano sulla strada, alte torri al centro. Più ci si allontana dal castello, più le case si fanno piccole, finché il selciato diventa terra battuta. Dietro l’ultima porta dell’ultima strada abita la famiglia del re.'],
       ['Foresta della Fiamma Blu', 'Dove Arum ha imparato', 'Di notte, i rami ardono di un fuoco blu che non brucia. Alla sua luce, gli elfi innalzano torri abbracciate agli alberi, senza tagliare un ramo. Fu la prima porta che si aprì per Arum, quando aveva l’età di Naru.'],
       ['Terre degli umani', 'L’Est', 'Città di mattoni e ferro, con lampioni a ogni angolo. Nella prima che Arum vide c’era un cartello sul portone: gli animali entrano dal retro.'],
       ['Il mare del nord', 'La via del ritorno', 'Di notte, il mare si accende. Piccole luci blu salgono dal fondo. I barcaioli giurano che siano pesci. Non lo sono.'],
-      ['Il Continente della Magia', 'Al di là del mare', 'Una terra che, secondo le mappe, non esiste. Sulla costa, belve grandi come colline. Più all’interno, città dove le macchine respirano e gente che sa il nome di ogni stella. Lì, una lavandaia senza una goccia di mana abbatte una belva con un attrezzo di metallo.'],
+      ['Il Continente della Magia', 'Al di là del mare', 'Una terra che, secondo le mappe, non esiste. Sulla costa, belve grandi come colline. Più all’interno, città dove le macchine respirano e gente che sa il nome di ogni stella. Chi vive lì nasce dal mana e, lontano da esso, non è nulla. Una lavandaia abbatte una belva con un attrezzo di metallo, senza nemmeno aver bisogno di chiamare il proprio mana.'],
     ],
     magiaIntro: 'Quello che Arum ha insegnato, o si è lasciato sfuggire, fin qui.',
     regras: [

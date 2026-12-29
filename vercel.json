@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/capitulos/:antigo(o-menino-e-o-vento|a-casa-no-fim-da-cidade|a-espada-de-ponta-oca|o-segredinho|o-lugar-que-se-sabe-de-cor)",
+      "destination": "/capitulos/o-reino-dos-elfos",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|fr|de|it|ru|zh|ja|ko|hi|ar)/capitulos/:antigo(o-menino-e-o-vento|a-casa-no-fim-da-cidade|a-espada-de-ponta-oca|o-segredinho|o-lugar-que-se-sabe-de-cor)",
+      "destination": "/:lang/capitulos/o-reino-dos-elfos",
+      "permanent": true
+    },
+    {
+      "source": "/capitulos/:antigo(o-menino-e-o-vento|a-casa-no-fim-da-cidade|a-espada-de-ponta-oca|o-segredinho|o-lugar-que-se-sabe-de-cor)/",
+      "destination": "/capitulos/o-reino-dos-elfos",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|fr|de|it|ru|zh|ja|ko|hi|ar)/capitulos/:antigo(o-menino-e-o-vento|a-casa-no-fim-da-cidade|a-espada-de-ponta-oca|o-segredinho|o-lugar-que-se-sabe-de-cor)/",
+      "destination": "/:lang/capitulos/o-reino-dos-elfos",
+      "permanent": true
+    }
+  ]
+}

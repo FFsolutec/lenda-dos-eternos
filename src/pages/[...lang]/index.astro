@@ -1,14 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { textos, url, rotas } from '../../i18n/index.js';
-import { capitulosDe } from '../../lib/capitulos.js';
+import { capitulosDe, ANTIGOS } from '../../lib/capitulos.js';
 export const getStaticPaths = () => rotas();
 const { lang } = Astro.props;
 const t = textos(lang);
 const capitulos = capitulosDe(lang);
 const entradas = [['/historia', 'luz1'], ['/mundo', 'arum-neve'], ['/personagens', 'elenco'], ['/arte', 'luz3']]
   .map(([href, img], i) => ({ nome: t.ui.nav[i], href, img, texto: t.home.ent[i] }));
-const continuar = { base: url(lang, '/capitulos/'), pre: t.home.contPre, titulos: Object.fromEntries(capitulos.map((c) => [c.slug, c.titulo])) };
+const continuar = { base: url(lang, '/capitulos/'), pre: t.home.contPre, titulos: Object.fromEntries(capitulos.map((c) => [c.slug, c.titulo])), antigos: ANTIGOS };
 ---
 <Base lang={lang} caminho="/">
   <div class="capa">
@@ -37,10 +37,11 @@ const continuar = { base: url(lang, '/capitulos/'), pre: t.home.contPre, titulos
   <script is:inline define:vars={{ continuar }}>
     try {
       const ult = JSON.parse(localStorage.getItem('ultimo') || 'null');
-      if (ult && continuar.titulos[ult.slug]) {
+      const slug = ult && (continuar.antigos[ult.slug] || ult.slug);
+      if (slug && continuar.titulos[slug]) {
         const b = document.querySelector('.continuar');
-        b.href = continuar.base + ult.slug;
-        b.textContent = continuar.pre + continuar.titulos[ult.slug];
+        b.href = continuar.base + slug;
+        b.textContent = continuar.pre + continuar.titulos[slug];
         b.hidden = false;
       }
     } catch (e) {}

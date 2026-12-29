@@ -32,7 +32,7 @@ An afternoon. Six years away, three at home, and what he had to show for it was 
 
 There could have been more. He had done the sum many times, and the sum never changed.
 
-His face closed. His eyes grew heavy. Arum stopped in the middle of the road, with his father on one side and his children on the other, and something gripped his chest so hard that he looked at his hand, thinking it was the scar.
+His face closed. His eyes grew heavy. Arum stopped in the middle of the road, with his father on one side and his children on the other, and something gripped his chest so hard that he looked at his arm, thinking it was the scar.
 
 It was not.
 
@@ -498,19 +498,19 @@ The next night, the prince did not come. He had been caught, and forbidden to ta
 
 It took a hundred and seventeen nights. When the last sheet arrived, the prince's fingers were black with ink, and Arum had, for the first time away from home, someone he could trust.
 
-And he was like that with everyone. On a feast day, an old woman dropped a basket of turnips in front of the procession, and the guards ordered her out of the way. Mozian got down from his horse, knelt in the mud in his silks, and picked them up, turnip by turnip. The nobles thought it was charming. Arum, who was standing close, heard the rest: he was asking why the price had doubled.
+And Mozian was like that with everyone. On a feast day, an old woman dropped a basket of turnips in front of the procession, and the guards ordered her out of the way. Mozian got down from his horse, knelt in the mud in his silks, and picked them up, turnip by turnip. The nobles thought it was charming. Arum, who was standing close, heard the rest: he was asking why the price had doubled.
 
-Arum had met many kings since that prince. All of them knew the size of their own throne. Only one knew the price of a turnip. And what he promised, he did. He had promised a market, with breadcrumbs on a tabletop, and the market was there, fountain and all.
+Arum had met many kings since that prince. All of them knew the size of their own throne. Only one knew the price of a turnip. And what he promised, he did. Even the market, which the two of them had only ever drawn in breadcrumbs on a tabletop, was there, fountain and all.
 
 The lantern came back through the mud, slowly.
 
 "Did you close it?"
 
-"I closed it. But Patches had already got out. I had to tell her I was sorry."
+"I closed it. But Patches had already got out. I had to go and get her, and tell her I was sorry."
 
 He said it as if he had done nothing special. He had mud up to his knees, and his father's chin.
 
-So that was it. Arum had not offered magic to a boy who called the wind. He had offered it to the lad with the candle.
+So that was it. In the street, before he knew whose son he was, Arum had already recognized something. He had not offered magic to a boy who called the wind. He had offered it to the lad with the candle.
 
 Once, beside a canal, he had told three young men that he would not put this in anyone's hands and then pray that the hand was a good one. But this hand had been raised by Mozian. For this one, he thought, he would not need to pray.
 
@@ -522,7 +522,7 @@ Once, beside a canal, he had told three young men that he would not put this in 
 
 Lioran made a face and went in.
 
-Arum stayed a while longer, lighter than he had been in years. He looked at the son and saw the father, as if in a mirror.
+Arum stayed a while longer, lighter than he had been in years. He had looked at Lioran and seen Mozian, as if in a mirror.
 
 ### 2.4 The place you know by heart
 
@@ -537,7 +537,7 @@ It was the next morning, and there was bread on the table. The mage had just ask
 
 "No one is going to force you," said Arum.
 
-He did not seem angry. He even seemed a little relieved, which offended Lioran. Then he turned to the father, and there, yes, he got angry.
+He did not seem angry. He even seemed to have expected it, which offended Lioran. Then he turned to the father, and there, yes, he got angry.
 
 "You're the one I want to talk to. You know what I am. You know what magic is. The boy lifts the wind in the street, and you tell him it's *spirits*?"
 
@@ -707,13 +707,13 @@ Arum found that funny. He put his enormous hand on the boy's head and ruffled hi
 
 "Let's go and have dinner, little one."
 
-Only much later, lying in the dark, did he realise he had not answered.
+Only much later, lying in the dark, did Arum realise he had not answered.
 
 ---
 
 It happened on a rainy night.
 
-Arum took him outside the gates, an hour's walk into the forest, and put out the lantern.
+Arum took him outside the gates, an hour's walk into the forest, to where the branches no longer burned, and put out the lantern.
 
 "Go home," he said.
 

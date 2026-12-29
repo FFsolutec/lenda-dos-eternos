@@ -32,7 +32,7 @@ Uma tarde. Seis anos fora, três em casa, e o que ele tinha para mostrar era um 
 
 Podiam ter sido mais. Ele fizera a conta muitas vezes, e a conta nunca mudava.
 
-O rosto se fechou. Os olhos pesaram. Arum parou no meio da estrada, com o pai de um lado e os filhos do outro, e alguma coisa lhe apertou o peito com tanta força que ele olhou para a mão, achando que fosse a cicatriz.
+O rosto se fechou. Os olhos pesaram. Arum parou no meio da estrada, com o pai de um lado e os filhos do outro, e alguma coisa lhe apertou o peito com tanta força que ele olhou para o braço, achando que fosse a cicatriz.
 
 Não era.
 
@@ -374,7 +374,7 @@ O pai não riu. Debaixo da coberta, Lioran também não.
 
 — Ela era maga?
 
-— Não do jeito que você pensa. É isso que não me deixa dormir. Lá eles não juntam mana crescendo, como nós. Nascem dela, como a gente nasce de carne. E ela nem precisou chamar a sua. A magia estava *na ferramenta*. Eles têm uma palavra para isso, mecânica. Eu já a tinha ouvido entre os humanos, mas lá ela quer dizer moinhos, roldanas, um portão que abre sozinho. Coisas simples. No Continente da Magia, as engrenagens respiram. E há gente lá, meu amigo, que sabe tanto, sobre tantas coisas, que passei semanas fazendo perguntas e saí com vergonha de ter feito as primeiras.
+— Não do jeito que você pensa. É isso que não me deixa dormir. Lá eles não juntam mana crescendo, como nós. Nascem dela, como a gente nasce de carne. E ela nem precisou chamar a sua. A magia estava *na ferramenta*. Eles têm uma palavra para isso, mecânica. Eu já a tinha ouvido entre os humanos, mas para eles ela quer dizer moinhos, roldanas, um portão que abre sozinho. Coisas simples. No Continente da Magia, as engrenagens respiram. E há gente lá, meu amigo, que sabe tanto, sobre tantas coisas, que passei semanas fazendo perguntas e saí com vergonha de ter feito as primeiras.
 
 O silêncio durou tanto que Lioran achou que tinha perdido o vento.
 
@@ -498,19 +498,19 @@ Na noite seguinte, o príncipe não veio. Tinha sido pego, e proibido de tirar q
 
 Foram cento e dezessete noites. Quando chegou a última folha, o príncipe tinha os dedos pretos de tinta, e Arum tinha, pela primeira vez longe de casa, alguém em quem confiar.
 
-E ele era assim com todo mundo. Num dia de festa, uma velha deixou cair um cesto de nabos na frente do cortejo, e os guardas a mandaram sair do caminho. Mozian desceu do cavalo, ajoelhou-se na lama com a roupa de seda e catou nabo por nabo. Os nobres acharam bonito. Arum, que estava perto, ouviu o resto: ele perguntava por que o preço tinha dobrado.
+E Mozian era assim com todo mundo. Num dia de festa, uma velha deixou cair um cesto de nabos na frente do cortejo, e os guardas a mandaram sair do caminho. Mozian desceu do cavalo, ajoelhou-se na lama com a roupa de seda e catou nabo por nabo. Os nobres acharam bonito. Arum, que estava perto, ouviu o resto: ele perguntava por que o preço tinha dobrado.
 
-Arum conhecera muitos reis depois daquele príncipe. Todos sabiam o tamanho do próprio trono. Só um sabia o preço do nabo. E o que ele prometia, cumpria. Prometera um mercado com farelo de pão em cima de uma mesa, e o mercado estava lá, com fonte e tudo.
+Arum conhecera muitos reis depois daquele príncipe. Todos sabiam o tamanho do próprio trono. Só um sabia o preço do nabo. E o que ele prometia, cumpria. Até o mercado, que os dois só tinham desenhado com farelo de pão em cima de uma mesa, estava lá, com fonte e tudo.
 
 A lanterna voltou pelo barro, devagar.
 
 — Fechou?
 
-— Fechei. Mas a Malhada já tinha saído. Tive que pedir desculpa para ela.
+— Fechei. Mas a Malhada já tinha saído. Tive que ir buscar, e pedir desculpa para ela.
 
-Disse isso sem achar que tivesse feito nada de mais. Tinha lama até os joelhos e o queixo do pai.
+Disse isso sem achar que tivesse feito nada de mais. Tinha lama até os joelhos. E tinha o queixo do pai.
 
-Então era isso. Arum não tinha oferecido magia a um menino que chamava o vento. Tinha oferecido ao rapaz da vela.
+Então era isso. Na rua, antes de saber de quem ele era filho, Arum já tinha reconhecido alguma coisa. Não tinha oferecido magia a um menino que chamava o vento. Tinha oferecido ao rapaz da vela.
 
 Uma vez, na beira de um canal, dissera a três jovens que não poria aquilo nas mãos de ninguém para depois rezar que a mão fosse boa. Mas aquela mão tinha sido criada por Mozian. Por ela, achou que não ia precisar rezar.
 
@@ -522,7 +522,7 @@ Uma vez, na beira de um canal, dissera a três jovens que não poria aquilo nas 
 
 Lioran fez uma careta e entrou.
 
-Arum ficou ainda um pouco, mais leve do que andava havia anos. Olhava para o filho e via o pai, como num espelho.
+Arum ficou ainda um pouco, mais leve do que andava havia anos. Tinha olhado para Lioran e visto Mozian, como num espelho.
 
 ### 2.4 O lugar que se sabe de cor
 
@@ -537,7 +537,7 @@ Era a manhã seguinte, e havia pão na mesa. O mago tinha acabado de fazer a per
 
 — Ninguém vai obrigar você — disse Arum.
 
-Ele não parecia zangado. Parecia até um pouco aliviado, o que deixou Lioran ofendido. Depois, virou-se para o pai, e aí, sim, ficou zangado.
+Ele não parecia zangado. Parecia até que já esperava por aquilo, o que deixou Lioran ofendido. Depois, virou-se para o pai, e aí, sim, ficou zangado.
 
 — Com você é que eu quero falar. Você sabe o que eu sou. Sabe o que é magia. O menino levanta vento na rua, e você lhe diz que são *espíritos*?
 
@@ -707,13 +707,13 @@ Arum achou graça. Pôs a mão enorme na cabeça dele e despenteou seu cabelo.
 
 — Vamos jantar, pequeno.
 
-Só muito mais tarde, deitado no escuro, percebeu que não tinha respondido.
+Só muito mais tarde, deitado no escuro, Arum percebeu que não tinha respondido.
 
 ---
 
 Aconteceu numa noite de chuva.
 
-Arum o levou para fora dos portões, uma hora de caminhada floresta adentro, e apagou a lanterna.
+Arum o levou para fora dos portões, uma hora de caminhada floresta adentro, até onde os galhos já não ardiam, e apagou a lanterna.
 
 — Volte para casa — disse.
 

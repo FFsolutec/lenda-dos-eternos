@@ -272,7 +272,7 @@ Contava, então, da floresta. Os galhos ardiam de noite com um fogo azul que nã
 
 — Do meu sotaque.
 
-— Eles sabem quase tudo sobre a mana. Escreveram mil livros. Sabem de onde ela vem, como corre, por que se cansa. Levam cem anos para acender uma chama, e acendem a mais perfeita que você já viu. Eu era impaciente demais para isso.
+— Eles sabem quase tudo sobre a mana — continuava Arum. — Escreveram mil livros. Sabem de onde ela vem, como corre, por que se cansa. Levam cem anos para acender uma chama, e acendem a mais perfeita que você já viu. Eu era impaciente demais para isso.
 
 — E você conseguia? — perguntou Pim, do colo da mãe.
 
@@ -366,7 +366,7 @@ Nevava. As pessoas corriam em camisa de dormir, com crianças no colo. Do lado d
 
 — Um urso-rocha! — gritou alguém. — Derrubou a torre!
 
-Ele conhecia o bicho. Dormiam por décadas no fundo das cavernas, e a pedra crescia sobre eles. Quando acordavam, eram uma montanha com fome. Aquele tinha a altura de três casas. Entre as placas cinzentas do lombo, corriam veias de um brilho fraco, azulado.
+Ele conhecia aqueles bichos. Dormiam por décadas no fundo das cavernas, e a pedra crescia sobre eles. Quando acordavam, eram uma montanha com fome. Aquele tinha a altura de três casas. Entre as placas cinzentas do lombo, corriam veias de um brilho fraco, azulado.
 
 *Mana*, pensou Arum. *Aqui também. Está ficando mais forte aqui também.*
 
@@ -414,7 +414,7 @@ Os flocos ficaram parados no ar.
 
 <figure><img src="/img/luz6.webp" alt="Arum abre os braços e um sol branco nasce atrás dele" loading="lazy" width="1600" height="900"></figure>
 
-O urso-rocha soltou um suspiro que levantou a neve da praça inteira. As veias se apagaram. Ele olhou para Arum com o olho bom, longamente. Depois deu meia-volta, devagar, e subiu de novo para o escuro, a fim de dormir mais cem anos.
+O urso-rocha soltou um suspiro que levantou a neve da praça inteira. As veias azuis do lombo se apagaram. Ele olhou para Arum com o olho bom, longamente. Depois deu meia-volta, devagar, e subiu de novo para o escuro, a fim de dormir mais cem anos.
 
 Quando a luz se apagou, ninguém falou. Um velho tirou o chapéu. Foi Pim, agarrado à saia da mãe, quem quebrou o silêncio:
 
@@ -470,7 +470,7 @@ Naru não queria sorrir. Sorriu um pouco.
 
 — Promete?
 
-Lá embaixo, acendeu-se a última janela. Era a da porta amarela.
+Lá embaixo, acendeu-se a última janela. Era a da casa de porta amarela.
 
 — Prometo.
 
@@ -518,7 +518,7 @@ Procurou os rostos. O velho quase cego, da taverna. A parteira. Os três jovens 
 
 Um murmúrio correu pela praça.
 
-— Não digo isso para que tenham medo. Digo para que usem bem o tempo. Estas montanhas protegem vocês, então aproveitem. Levantem o portão de novo, e mais forte. Aprendam uns com os outros. Cuidem das suas casas, e da casa do vizinho. Um dia eu posso não chegar a tempo.
+— Não digo isso para que tenham medo. Digo para que usem bem o tempo. Estas montanhas protegem vocês, então aproveitem. Levantem a torre de novo, e mais forte. Aprendam uns com os outros. Cuidem das suas casas, e da casa do vizinho. Um dia eu posso não chegar a tempo.
 
 Ninguém aplaudiu. Um a um, levaram a mão ao peito, do jeito antigo do clã. Na primeira fila, com a lança na mão, e agora com ponta, Naru fez o mesmo.
 

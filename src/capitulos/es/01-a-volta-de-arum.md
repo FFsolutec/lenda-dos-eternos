@@ -272,7 +272,7 @@ Y entonces hablaba del bosque. Las ramas ardían de noche con un fuego azul que 
 
 —De mi acento.
 
-—Saben casi todo sobre el maná. Han escrito mil libros. Saben de dónde viene, cómo corre, por qué se cansa. Tardan cien años en encender una llama, y encienden la más perfecta que hayas visto. Yo era demasiado impaciente para eso.
+—Saben casi todo sobre el maná —seguía Arum—. Han escrito mil libros. Saben de dónde viene, cómo corre, por qué se cansa. Tardan cien años en encender una llama, y encienden la más perfecta que hayas visto. Yo era demasiado impaciente para eso.
 
 —¿Y tú podías? —preguntó Pim, desde el regazo de su madre.
 
@@ -366,7 +366,7 @@ Nevaba. La gente corría en camisa de dormir, con niños en brazos. Del lado del
 
 —¡Un oso de roca! —gritó alguien—. ¡Ha derribado la torre!
 
-Conocía a la bestia. Dormían durante décadas en el fondo de las cuevas, y la piedra crecía sobre ellos. Cuando despertaban, eran una montaña con hambre. Aquel tenía la altura de tres casas. Entre las placas grises del lomo corrían venas de un brillo débil, azulado.
+Conocía a aquellos osos. Dormían durante décadas en el fondo de las cuevas, y la piedra crecía sobre ellos. Cuando despertaban, eran una montaña con hambre. Aquel tenía la altura de tres casas. Entre las placas grises del lomo corrían venas de un brillo débil, azulado.
 
 *Maná*, pensó Arum. *Aquí también. Aquí también se está haciendo más fuerte.*
 
@@ -414,7 +414,7 @@ Los copos se quedaron quietos en el aire.
 
 <figure><img src="/img/luz6.webp" alt="Arum abre los brazos y un sol blanco nace tras él" loading="lazy" width="1600" height="900"></figure>
 
-El oso de roca soltó un suspiro que levantó la nieve de la plaza entera. Las venas se apagaron. Miró a Arum con el ojo bueno, largamente. Después dio media vuelta, despacio, y subió de nuevo hacia la oscuridad, para dormir otros cien años.
+El oso de roca soltó un suspiro que levantó la nieve de la plaza entera. Las venas azules del lomo se apagaron. Miró a Arum con el ojo bueno, largamente. Después dio media vuelta, despacio, y subió de nuevo hacia la oscuridad, para dormir otros cien años.
 
 Cuando la luz se apagó, nadie habló. Un viejo se quitó el sombrero. Fue Pim, agarrado a la falda de su madre, quien rompió el silencio:
 
@@ -470,7 +470,7 @@ Naru no quería sonreír. Sonrió un poco.
 
 —¿Lo prometes?
 
-Allá abajo se encendió la última ventana. Era la de la puerta amarilla.
+Allá abajo se encendió la última ventana. Era la de la casa de la puerta amarilla.
 
 —Lo prometo.
 
@@ -518,7 +518,7 @@ Buscó los rostros. El viejo casi ciego, el de la taberna. La partera. Los tres 
 
 Un murmullo corrió por la plaza.
 
-—No lo digo para que tengáis miedo. Lo digo para que uséis bien el tiempo. Estas montañas os protegen, así que aprovechadlo. Levantad otra vez el portón, y más fuerte. Aprended unos de otros. Cuidad de vuestras casas, y de la casa del vecino. Un día puede que yo no llegue a tiempo.
+—No lo digo para que tengáis miedo. Lo digo para que uséis bien el tiempo. Estas montañas os protegen, así que aprovechadlo. Levantad otra vez la torre, y más fuerte. Aprended unos de otros. Cuidad de vuestras casas, y de la casa del vecino. Un día puede que yo no llegue a tiempo.
 
 Nadie aplaudió. Uno a uno, se llevaron la mano al pecho, a la manera antigua del clan. En la primera fila, con la lanza en la mano, y ahora con punta, Naru hizo lo mismo.
 

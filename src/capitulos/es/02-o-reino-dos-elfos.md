@@ -32,7 +32,7 @@ Una tarde. Seis años fuera, tres en casa, y lo que tenía para mostrar era un p
 
 Podían haber sido más. Había hecho la cuenta muchas veces, y la cuenta nunca cambiaba.
 
-El rostro se le cerró. Los ojos le pesaron. Arum se detuvo en medio del camino, con su padre a un lado y sus hijos al otro, y algo le apretó el pecho con tanta fuerza que se miró la mano, creyendo que era la cicatriz.
+El rostro se le cerró. Los ojos le pesaron. Arum se detuvo en medio del camino, con su padre a un lado y sus hijos al otro, y algo le apretó el pecho con tanta fuerza que se miró el brazo, creyendo que era la cicatriz.
 
 No lo era.
 
@@ -498,19 +498,19 @@ A la noche siguiente, el príncipe no vino. Lo habían pillado, y le habían pro
 
 Fueron ciento diecisiete noches. Cuando llegó la última hoja, el príncipe tenía los dedos negros de tinta, y Arum tenía, por primera vez lejos de casa, a alguien en quien confiar.
 
-Y era así con todo el mundo. Un día de fiesta, a una vieja se le cayó un cesto de nabos delante del cortejo, y los guardias le mandaron quitarse de en medio. Mozian bajó del caballo, se arrodilló en el barro con la ropa de seda y recogió nabo por nabo. A los nobles les pareció bonito. Arum, que estaba cerca, oyó el resto: le preguntaba por qué el precio se había doblado.
+Y Mozian era así con todo el mundo. Un día de fiesta, a una vieja se le cayó un cesto de nabos delante del cortejo, y los guardias le mandaron quitarse de en medio. Mozian bajó del caballo, se arrodilló en el barro con la ropa de seda y recogió nabo por nabo. A los nobles les pareció bonito. Arum, que estaba cerca, oyó el resto: le preguntaba por qué el precio se había doblado.
 
-Arum había conocido a muchos reyes después de aquel príncipe. Todos sabían el tamaño de su propio trono. Solo uno sabía el precio de los nabos. Y lo que prometía, lo cumplía. Había prometido un mercado con migas de pan sobre una mesa, y el mercado estaba allí, con fuente y todo.
+Arum había conocido a muchos reyes después de aquel príncipe. Todos sabían el tamaño de su propio trono. Solo uno sabía el precio de los nabos. Y lo que prometía, lo cumplía. Hasta el mercado, que los dos solo habían dibujado con migas de pan sobre una mesa, estaba allí, con fuente y todo.
 
 El farol volvió por el barro, despacio.
 
 —¿Lo cerraste?
 
-—Lo cerré. Pero la Manchada ya se había salido. Tuve que pedirle perdón.
+—Lo cerré. Pero la Manchada ya se había salido. Tuve que ir a buscarla y pedirle perdón.
 
-Lo dijo sin pensar que hubiera hecho nada especial. Tenía barro hasta las rodillas y la barbilla de su padre.
+Lo dijo sin pensar que hubiera hecho nada especial. Tenía barro hasta las rodillas. Y tenía la barbilla de su padre.
 
-Así que era eso. Arum no le había ofrecido magia a un niño que llamaba al viento. Se la había ofrecido al muchacho de la vela.
+Así que era eso. En la calle, antes de saber de quién era hijo, Arum ya había reconocido algo. No le había ofrecido magia a un niño que llamaba al viento. Se la había ofrecido al muchacho de la vela.
 
 Una vez, a la orilla de un canal, les había dicho a tres jóvenes que no pondría aquello en manos de nadie para después rezar por que la mano fuera buena. Pero a aquella mano la había criado Mozian. Por ella, pensó, no iba a necesitar rezar.
 
@@ -522,7 +522,7 @@ Una vez, a la orilla de un canal, les había dicho a tres jóvenes que no pondr�
 
 Lioran hizo una mueca y entró.
 
-Arum se quedó un poco más, más ligero de lo que se había sentido en años. Miraba al hijo y veía al padre, como en un espejo.
+Arum se quedó un poco más, más ligero de lo que se había sentido en años. Había mirado a Lioran y había visto a Mozian, como en un espejo.
 
 ### 2.4 El lugar que se sabe de memoria
 
@@ -537,7 +537,7 @@ Era la mañana siguiente, y había pan en la mesa. El mago acababa de hacer la p
 
 —Nadie te va a obligar —dijo Arum.
 
-No parecía enfadado. Hasta parecía un poco aliviado, lo que ofendió a Lioran. Después se volvió hacia el padre, y ahí sí se enfadó.
+No parecía enfadado. Hasta parecía que ya se lo esperaba, lo que ofendió a Lioran. Después se volvió hacia el padre, y ahí sí se enfadó.
 
 —Contigo es con quien quiero hablar. Tú sabes lo que soy. Sabes lo que es la magia. El niño levanta el viento en la calle, ¿y tú le dices que son *espíritus*?
 
@@ -707,13 +707,13 @@ A Arum le hizo gracia. Le puso la mano enorme en la cabeza y le despeinó el pel
 
 —Vamos a cenar, pequeño.
 
-Solo mucho más tarde, acostado en la oscuridad, se dio cuenta de que no había respondido.
+Solo mucho más tarde, acostado en la oscuridad, Arum se dio cuenta de que no había respondido.
 
 ---
 
 Ocurrió una noche de lluvia.
 
-Arum lo llevó fuera de las puertas, a una hora de camino bosque adentro, y apagó el farol.
+Arum lo llevó fuera de las puertas, a una hora de camino bosque adentro, hasta donde las ramas ya no ardían, y apagó el farol.
 
 —Vuelve a casa —dijo.
 

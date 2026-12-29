@@ -272,7 +272,7 @@ Then he would tell them about the forest. At night the branches burned with a bl
 
 "My accent."
 
-"They know almost everything about mana. They have written a thousand books. They know where it comes from, how it flows, why it tires. They take a hundred years to light a flame, and they light the most perfect one you have ever seen. I was far too impatient for that."
+"They know almost everything about mana," Arum went on. "They have written a thousand books. They know where it comes from, how it flows, why it tires. They take a hundred years to light a flame, and they light the most perfect one you have ever seen. I was far too impatient for that."
 
 "But could you do it?" asked Pim, from his mother's lap.
 
@@ -366,7 +366,7 @@ It was snowing. People were running in their nightshirts with children in their 
 
 "A rock bear!" someone shouted. "It's brought down the tower!"
 
-He knew the creature. They slept for decades deep in the caves, and the stone grew over them. When they woke, they were a mountain with an appetite. This one was as tall as three houses. Between the grey plates of its back ran veins of a faint, bluish glow.
+He knew these creatures. They slept for decades deep in the caves, and the stone grew over them. When they woke, they were a mountain with an appetite. This one was as tall as three houses. Between the grey plates of its back ran veins of a faint, bluish glow.
 
 *Mana*, thought Arum. *Here too. It's getting stronger here too.*
 
@@ -414,7 +414,7 @@ The snowflakes hung still in the air.
 
 <figure><img src="/img/luz6.webp" alt="Arum opens his arms and a white sun rises behind him" loading="lazy" width="1600" height="900"></figure>
 
-The rock bear let out a sigh that lifted the snow of the whole square. The veins went dark. It looked at Arum with its good eye, for a long time. Then it turned around, slowly, and climbed back up into the dark, to sleep another hundred years.
+The rock bear let out a sigh that lifted the snow of the whole square. The blue veins on its back went dark. It looked at Arum with its good eye, for a long time. Then it turned around, slowly, and climbed back up into the dark, to sleep another hundred years.
 
 When the light went out, no one spoke. An old man took off his hat. It was Pim, clinging to his mother's skirt, who broke the silence:
 
@@ -470,7 +470,7 @@ Naru did not want to smile. He smiled a little.
 
 "Promise?"
 
-Down below, the last window lit up. It was the one with the yellow door.
+Down below, the last window lit up. It was in the house with the yellow door.
 
 "I promise."
 
@@ -518,7 +518,7 @@ He searched for faces. The old man from the tavern, almost blind. The midwife. T
 
 A murmur ran through the square.
 
-"I'm not saying this to make you afraid. I'm saying it so that you use the time well. These mountains protect you, so make the most of it. Raise the gate again, and stronger. Learn from one another. Look after your homes, and your neighbour's home. One day I may not get here in time."
+"I'm not saying this to make you afraid. I'm saying it so that you use the time well. These mountains protect you, so make the most of it. Raise the tower again, and stronger. Learn from one another. Look after your homes, and your neighbour's home. One day I may not get here in time."
 
 No one applauded. One by one, they brought a hand to their chest, in the old way of the clan. In the front row, spear in hand, and with a point on it now, Naru did the same.
 

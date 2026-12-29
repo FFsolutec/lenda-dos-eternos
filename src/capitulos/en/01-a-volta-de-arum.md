@@ -32,31 +32,45 @@ The first was a smell. Oak smoke. There was not an oak within three weeks of him
 
 It was only a memory. It was not a leap. That one he had already tried, once, and he did not like to think about what had come of it.
 
-On the next island lived birds, thousands of them, all talking at the same time and none of them listening. Arum thought of Ysa, who at four years old already had dinner that way, and laughed out loud. The birds fell silent, offended.
+The second leap took him to an island with people on it. There were some twenty houses with their backs turned to the wind, in a place no boat from the south ever reached. They remembered him. He had come through on the way out, with his cloak still whole. Nobody asked questions. They set another plate on the table.
 
-Then came one with a single tree, crooked, holding on to the rock like someone with no plans to leave. He slept against it. It was not even a branch of the other one, the one that stood in the middle of his city. But it had a nest. In the morning, before he left, he said excuse me, and was not quite sure to whom.
+The children all talked at the same time, and none of them listened. Arum thought of Ysa, who at four years old already had dinner that way, and laughed out loud. They fell silent, offended.
 
-Then, one of tall grass. The wind passed, the whole island went from green to silver, and Arum had to sit down.
+In the morning he learned that the last storm had thrown the sea into the village well. They had been drinking rain for a month. Arum knelt at the edge, put his hand in the water and talked with it for a good while. The salt rose slowly, white, and gathered in his palm.
+
+"What do I owe you for the soup?" he asked.
+
+The woman of the house tasted the water. She tasted it again.
+
+"Take a fish," she said.
+
+The next island was one of tall grass. The wind passed, the whole of it went from green to silver, and Arum had to sit down.
+
+There was a village there too, a smaller one, with grass growing on top of the roofs, and a fishing boat stuck on the rocks since the day before. Half the men were pulling. The other half were giving opinions. Arum had no mana left at all. He took hold of the rope like everyone else.
+
+It took until nightfall. He ate with them, his hands burning, and lay down near the fire.
 
 That was where the child's voice came. That one he tried to push away, because the voice had stopped in time. In his memory, Naru spoke to him as a boy of seven, the age he had been on the day Arum left. That was six years ago.
 
 He worked out how old that voice must be by now. He did not like the answer.
 
+And so he went on. A leap, a night, a plate of food, something to mend, and another leap. There was an island of nothing but birds. There was one with a single tree, crooked, holding on to the rock like someone with no plans to leave.
+
 The islands came closer and closer together, and the mana grew thinner. At first, one night was enough to fill up. Then it took two. Then, three.
 
-In the third week, he reached the first one with real smoke. There was only one leap left: the beach on the other side, the one he had set out from. He remembered it very well. A net shed, an overturned boat, a stump where he had sat down to tie his boot. He closed his eyes and thought of it with all his strength.
+In the third week, he reached one where he no longer had it in him to go on. He sat down, closed his eyes, and the only thing he managed to imagine was a bed.
 
-He opened his eyes in the same place.
+But that island he knew. It was the last one a boat from the south ever came to. One day, from there, a boat would take him back.
 
-He tried again. A seagull watched him with pity.
+So, for the first time since the north, he decided to rest.
 
-Something on that beach had changed. Perhaps only the stump. It was enough.
+He slept for two days. He woke with a shadow over him.
 
-"Now you turn up, sir," said someone behind him.
+"Now you turn up, sir," said the shadow.
 
 ---
 
-The boatman was an old beastman of the otter people, who complained a great deal and charged a lot. No other went so far north. Six years earlier, he had left Arum on that very island, the last one where anybody still lit a fire.
+The boatman was an old beastman of the otter people, who complained a great deal and charged a lot. No other went so far north. Six years earlier, he had left Arum on that very beach.
 
 "This isn't what we agreed!" The old man dropped his net on the ground. "You said you'd be back before winter, sir."
 
@@ -74,7 +88,7 @@ Arum looked back. The mist was already closing over the rocks he had come by.
 
 He said nothing. He got into the boat, and the two of them set off south.
 
-The smoke from the hut followed them for a good while. It was oak. Arum closed his eyes.
+The old man kept a small stove burning in the stern. The wood was oak. Arum closed his eyes.
 
 "Are you laughing, sir, or are you in pain?" asked the boatman.
 

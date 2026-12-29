@@ -32,31 +32,45 @@ El primero fue un olor. Humo de leña de roble. No había ningún roble a tres s
 
 Era solo un recuerdo. No era un salto. Ese ya lo había intentado, una vez, y no le gustaba pensar en lo que había pasado.
 
-En la isla siguiente vivían aves, miles, todas hablando al mismo tiempo y ninguna escuchando. Arum pensó en Ysa, que a los cuatro años ya cenaba así, y se rio en voz alta. Las aves se callaron, ofendidas.
+El segundo salto lo llevó a una isla con gente. Eran unas veinte casas puestas de espaldas al viento, en un lugar adonde no llegaba ningún barco del sur. Se acordaban de él. Había pasado por allí a la ida, con la capa entera. Nadie hizo preguntas. Pusieron un plato más en la mesa.
 
-Después vino una con un solo árbol, torcido, agarrado a la roca como quien no piensa irse. Durmió apoyado en él. No era ni una rama del otro, del que estaba en medio de su ciudad. Pero tenía un nido. Por la mañana, antes de marcharse, pidió permiso, y no supo bien a quién.
+Los niños hablaban todos al mismo tiempo, y ninguno escuchaba. Arum pensó en Ysa, que a los cuatro años ya cenaba así, y se rio en voz alta. Ellos se callaron, ofendidos.
 
-Después, una de hierba alta. Pasó el viento, la isla entera fue del verde a la plata, y Arum tuvo que sentarse.
+Por la mañana supo que la última tormenta había echado el mar dentro del pozo de la aldea. Hacía un mes que bebían lluvia. Arum se arrodilló en el borde, metió la mano en el agua y conversó con ella un buen rato. La sal fue subiendo despacio, blanca, y se juntó en su palma.
+
+—¿Cuánto debo por la sopa? —preguntó.
+
+La dueña de la casa probó el agua. La probó otra vez.
+
+—Llévese un pescado —dijo ella.
+
+La isla siguiente era de hierba alta. Pasó el viento, toda ella fue del verde a la plata, y Arum tuvo que sentarse.
+
+Allí también había una aldea, más pequeña, con hierba creciendo encima de los tejados, y un barco de pesca encallado en las rocas desde el día anterior. La mitad de los hombres tiraba. La otra mitad opinaba. A Arum ya no le quedaba nada de maná. Agarró la cuerda como todos los demás.
+
+Les llevó hasta el anochecer. Cenó con ellos, con las manos ardiendo, y se acostó cerca del fuego.
 
 Fue allí donde vino una voz de niño. Esa intentó apartarla, porque la voz se había detenido en el tiempo. En su memoria, Naru le hablaba como un niño de siete años, la edad que tenía el día de la partida. Hacía seis años de eso.
 
 Echó la cuenta de los años que debía de tener ahora aquella voz. No le gustó el resultado.
 
+Y así siguió. Un salto, una noche, un plato de comida, algo que arreglar, y otro salto. Hubo una isla solo de aves. Hubo una con un solo árbol, torcido, agarrado a la roca como quien no piensa irse.
+
 Las islas fueron quedando más cerca unas de otras, y el maná, más ralo. Al principio, una noche bastaba para llenarse. Después fueron dos. Después, tres.
 
-A la tercera semana llegó a la primera que tenía humo de verdad. Faltaba un solo salto: la playa del otro lado, de donde había partido. La recordaba muy bien. Una cabaña de redes, un barco volcado, un tocón donde se había sentado a atarse la bota. Cerró los ojos y pensó en aquello con todas sus fuerzas.
+A la tercera semana llegó a una donde ya no le quedaban ánimos para continuar. Se sentó, cerró los ojos, y lo único que consiguió imaginar fue una cama.
 
-Abrió los ojos en el mismo lugar.
+Pero aquella isla la conocía. Era la última adonde iba un barco del sur. Un día, desde allí, un barco lo llevaría de vuelta.
 
-Lo intentó otra vez. Una gaviota lo observaba, con pena.
+Entonces, por primera vez desde el norte, decidió descansar.
 
-Algo había cambiado en aquella playa. Quizá solo el tocón. Bastaba.
+Durmió dos días. Lo despertó una sombra encima de él.
 
-—Ahora aparece usted —dijo alguien detrás de él.
+—Ahora aparece usted —dijo la sombra.
 
 ---
 
-El barquero era un bestial viejo, de la gente de las nutrias, que se quejaba mucho y cobraba caro. Ningún otro iba tan al norte. Seis años antes había dejado a Arum en aquella misma isla, la última donde alguien encendía todavía un fuego.
+El barquero era un bestial viejo, de la gente de las nutrias, que se quejaba mucho y cobraba caro. Ningún otro iba tan al norte. Seis años antes había dejado a Arum en aquella misma playa.
 
 —¡No fue esto lo que acordamos! —El viejo soltó la red en el suelo—. Usted dijo que volvía antes del invierno.
 
@@ -74,7 +88,7 @@ Arum miró atrás. La niebla ya se cerraba sobre las piedras por donde había ve
 
 No dijo nada. Subió al barco, y los dos partieron hacia el sur.
 
-El humo de la cabaña los siguió un buen trecho. Era de roble. Arum cerró los ojos.
+El viejo llevaba un hornillo encendido en la popa. La leña era de roble. Arum cerró los ojos.
 
 —¿Se está riendo o le duele algo? —preguntó el barquero.
 

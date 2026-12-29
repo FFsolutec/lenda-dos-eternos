@@ -32,31 +32,45 @@ A primeira foi um cheiro. Fumaça de lenha de carvalho. Não havia carvalho nenh
 
 Era só lembrança. Não era um salto. Esse ele já tinha tentado, uma vez, e não gostava de pensar no que acontecera.
 
-Na ilha seguinte moravam aves, milhares, todas falando ao mesmo tempo e nenhuma escutando. Arum pensou em Ysa, que aos quatro anos já jantava daquele jeito, e riu alto. As aves se calaram, ofendidas.
+O segundo salto foi dar numa ilha com gente. Eram umas vinte casas viradas de costas para o vento, num lugar aonde nenhum barco do sul chegava. Lembravam-se dele. Tinha passado por ali na ida, com a capa inteira. Ninguém fez perguntas. Puseram mais um prato na mesa.
 
-Depois veio uma com uma árvore só, torta, agarrada à rocha como quem não pretende sair. Ele dormiu encostado nela. Não era nem um galho da outra, da que ficava no meio da sua cidade. Mas tinha um ninho. De manhã, antes de ir embora, pediu licença, e não soube bem a quem.
+As crianças falavam todas ao mesmo tempo, e nenhuma escutava. Arum pensou em Ysa, que aos quatro anos já jantava daquele jeito, e riu alto. Elas se calaram, ofendidas.
 
-Depois, uma de capim alto. O vento passou, a ilha inteira foi do verde para o prata, e Arum precisou se sentar.
+De manhã, soube que a última tempestade tinha jogado o mar dentro do poço da vila. Fazia um mês que bebiam chuva. Arum se ajoelhou na beira, pôs a mão na água e conversou com ela um bom tempo. O sal foi subindo devagar, branco, e se juntou na palma dele.
+
+— Quanto eu devo pela sopa? — perguntou.
+
+A dona da casa provou a água. Provou outra vez.
+
+— Leve um peixe — disse ela.
+
+A ilha seguinte era de capim alto. O vento passou, ela inteira foi do verde para o prata, e Arum precisou se sentar.
+
+Ali também havia uma vila, menor, com capim crescendo em cima dos telhados, e um barco de pesca preso nas pedras desde a véspera. Metade dos homens puxava. A outra metade dava opinião. Arum já não tinha mana nenhuma. Pegou na corda como todo mundo.
+
+Levou até o anoitecer. Comeu com eles, com as mãos ardendo, e deitou perto do fogo.
 
 Foi ali que veio uma voz de criança. Essa ele tentou afastar, porque a voz tinha parado no tempo. Naru falava com ele na memória como um menino de sete anos, a idade que tinha no dia da partida. Fazia seis anos.
 
 Fez a conta de quantos anos aquela voz devia ter agora. Não gostou do resultado.
 
+E assim ele seguiu. Um salto, uma noite, um prato de comida, alguma coisa para consertar, e outro salto. Houve uma ilha só de aves. Houve uma com uma árvore só, torta, agarrada à rocha como quem não pretende sair.
+
 As ilhas foram ficando mais próximas umas das outras, e a mana, mais rala. No começo, uma noite bastava para encher. Depois foram duas. Depois, três.
 
-Na terceira semana, chegou à primeira que tinha fumaça de verdade. Faltava um salto só: a praia do outro lado, de onde partira. Lembrava-se dela muito bem. Uma cabana de redes, um barco virado, um toco onde se sentara para amarrar a bota. Fechou os olhos e pensou naquilo com toda a força.
+Na terceira semana, chegou a uma onde já não tinha disposição para continuar. Sentou-se, fechou os olhos, e a única coisa que conseguiu imaginar foi uma cama.
 
-Abriu os olhos no mesmo lugar.
+Mas aquela ilha ele conhecia. Era a última aonde ia um barco do sul. Um dia, dali, um barco o levaria de volta.
 
-Tentou outra vez. Uma gaivota o observava, com pena.
+Então, pela primeira vez desde o norte, decidiu descansar.
 
-Alguma coisa naquela praia tinha mudado. Talvez só o toco. Bastava.
+Dormiu dois dias. Acordou com uma sombra em cima dele.
 
-— Agora o senhor aparece — disse alguém atrás dele.
+— Agora o senhor aparece — disse a sombra.
 
 ---
 
-O barqueiro era um bestial velho, da gente das lontras, que reclamava muito e cobrava caro. Nenhum outro ia tão longe para o norte. Seis anos antes, tinha deixado Arum naquela mesma ilha, a última onde alguém ainda acendia um fogo.
+O barqueiro era um bestial velho, da gente das lontras, que reclamava muito e cobrava caro. Nenhum outro ia tão longe para o norte. Seis anos antes, tinha deixado Arum naquela mesma praia.
 
 — Não foi esse o combinado! — O velho largou a rede no chão. — O senhor disse que voltava antes do inverno.
 
@@ -74,7 +88,7 @@ Arum olhou para trás. A névoa já se fechava sobre as pedras por onde ele vier
 
 Não disse nada. Entrou no barco, e os dois partiram para o sul.
 
-A fumaça da cabana foi atrás deles por um bom pedaço. Era de carvalho. Arum fechou os olhos.
+O velho levava um fogareiro aceso na popa. A lenha era de carvalho. Arum fechou os olhos.
 
 — O senhor está rindo ou está com dor? — perguntou o barqueiro.
 

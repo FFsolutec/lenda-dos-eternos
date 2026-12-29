@@ -1,0 +1,11 @@
+---
+// Capa do livro: a arte é uma só, o texto acompanha a língua da página.
+const { serie, livro, titulo } = Astro.props;
+---
+<figure class="livro" role="img" aria-label={`${serie} · ${livro}: ${titulo}`}>
+  <div class="livro-texto" aria-hidden="true">
+    <span class="serie">{serie}</span>
+    <span class="num">{livro}</span>
+    <span class="nome">{titulo}</span>
+  </div>
+</figure>

@@ -5,7 +5,7 @@ import '@fontsource/im-fell-english/400.css';
 import '../styles/global.css';
 import { LINGUAS, textos, url } from '../i18n/index.js';
 
-const { lang = 'pt', caminho = '/', titulo, imagem = '/img/luz6.webp', leitura = false } = Astro.props;
+const { lang = 'pt', caminho = '/', titulo, imagem = '/img/ilha.webp', leitura = false } = Astro.props;
 const t = textos(lang).ui;
 const descricao = Astro.props.descricao ?? t.desc;
 const lingua = LINGUAS.find((l) => l.c === lang);

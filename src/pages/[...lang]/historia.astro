@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Capa from '../../components/Capa.astro';
 import { textos, url, rotas } from '../../i18n/index.js';
 import { capitulosDe } from '../../lib/capitulos.js';
 export const getStaticPaths = () => rotas();
@@ -11,6 +12,7 @@ const total = capitulos.reduce((s, c) => s + c.minutos, 0);
 ---
 <Base lang={lang} caminho="/historia" titulo={t.ui.nav[0]} descricao={h.desc}>
   <div class="coluna">
+    <Capa serie={t.ui.nome} livro={h.rot} titulo={h.titulo} />
     <header class="cab">
       <div class="rot">{h.rot}</div>
       <h1>{h.titulo}</h1>

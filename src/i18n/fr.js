@@ -7,8 +7,8 @@ export default {
     rodape: ['La Légende des Éternels · histoire originale. Tous droits réservés.', 'Illustrations réalisées avec l’aide de l’intelligence artificielle, sous la direction artistique de l’auteur.'],
   },
   home: {
-    alt: 'Arum ouvre les bras dans la neige et un soleil blanc se lève derrière lui, face à l’Ours de Roche',
-    sub: 'Volume 1 · Le Premier Éternel',
+    alt: 'Arum debout, seul sur un rocher noir au milieu de la mer, la cape au vent',
+    sub: 'Livre 1 · Le Premier Éternel',
     sin: [
       'On appelle Arum l’Empereur de la Magie. Il a passé sa vie entière à dire non : à des rois, à des généraux, à des hommes à genoux. La magie ne met de méchanceté en personne, il le sait. Elle ne fait qu’augmenter ce qui est déjà là.',
       'Après six ans au-delà de la mer, il rentre chez lui avec une cicatrice au bras, un secret plié en huit au fond de son sac et la certitude que quelque chose s’éveille dans le monde.',
@@ -20,11 +20,11 @@ export default {
   },
   hist: {
     desc: 'Tous les chapitres de La Légende des Éternels, dans l’ordre.',
-    rot: 'Volume 1', titulo: 'Le Premier Éternel',
+    rot: 'Livre 1', titulo: 'Le Premier Éternel',
     epi: 'Être Éternel, ce n’est pas vivre pour toujours. C’est rester pour toujours dans les mémoires.',
     sin: [
       'Arum est un mage des peuples-bêtes que tous les royaumes veulent garder près d’eux, et qu’aucun roi n’a réussi à convaincre. Il a vu ce que la magie devient entre les mains de ceux qui en veulent toujours un peu plus, et il a donc décidé de ne l’enseigner à personne.',
-      'Ce volume raconte son retour chez lui, après six ans au-delà de la mer, et la rencontre qui change cette décision : un enfant elfe qui soulève le vent sans le savoir.',
+      'Ce livre raconte son retour chez lui, après six ans au-delà de la mer, et la rencontre qui change cette décision : un enfant elfe qui soulève le vent sans le savoir.',
     ],
     conta: '{n} textes publiés · environ {m} minutes de lecture', min: 'min',
     fim: 'L’histoire continue. De nouveaux chapitres arrivent bientôt.',

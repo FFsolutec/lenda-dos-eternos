@@ -8,8 +8,8 @@ export default {
     rodape: ['A Lenda dos Eternos · história original. Todos os direitos reservados.', 'Ilustrações feitas com apoio de inteligência artificial, a partir da direção de arte do autor.'],
   },
   home: {
-    alt: 'Arum abre os braços na neve e um sol branco nasce atrás dele, diante do Urso-Rocha',
-    sub: 'Volume 1 · O Primeiro Eterno',
+    alt: 'Arum de pé, sozinho numa rocha negra no meio do mar, com o manto ao vento',
+    sub: 'Livro 1 · O Primeiro Eterno',
     sin: [
       'Chamam Arum de Imperador da Magia. Ele passou a vida inteira dizendo não: a reis, a generais, a homens de joelhos. A magia não põe maldade em ninguém, ele sabe. Só aumenta o que já está lá.',
       'Depois de seis anos além do mar, ele volta para casa com uma cicatriz no braço, um segredo dobrado em oito no fundo da bolsa e a certeza de que alguma coisa está acordando no mundo.',
@@ -21,11 +21,11 @@ export default {
   },
   hist: {
     desc: 'Todos os capítulos de A Lenda dos Eternos, em ordem.',
-    rot: 'Volume 1', titulo: 'O Primeiro Eterno',
+    rot: 'Livro 1', titulo: 'O Primeiro Eterno',
     epi: 'Ser Eterno não é viver para sempre. É ser lembrado para sempre.',
     sin: [
       'Arum é um mago bestial que todos os reinos querem por perto, e que nenhum rei conseguiu convencer. Viu o que a magia faz nas mãos de quem quer sempre um pouco mais, e por isso decidiu que não a ensinaria a ninguém.',
-      'Este volume conta a volta dele para casa, depois de seis anos além do mar, e o encontro que muda essa decisão: um menino elfo que levanta o vento sem saber.',
+      'Este livro conta a volta dele para casa, depois de seis anos além do mar, e o encontro que muda essa decisão: um menino elfo que levanta o vento sem saber.',
     ],
     conta: '{n} textos publicados · cerca de {m} minutos de leitura', min: 'min',
     fim: 'A história continua. Novos capítulos em breve.',

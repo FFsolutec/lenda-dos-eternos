@@ -7,8 +7,8 @@ export default {
     rodape: ['Die Legende der Ewigen · eine Originalgeschichte. Alle Rechte vorbehalten.', 'Illustrationen mit Unterstützung künstlicher Intelligenz, nach der künstlerischen Leitung des Autors.'],
   },
   home: {
-    alt: 'Arum breitet im Schnee die Arme aus, hinter ihm geht eine weiße Sonne auf, vor ihm der Felsenbär',
-    sub: 'Band 1 · Der Erste Ewige',
+    alt: 'Arum steht allein auf einem schwarzen Felsen mitten im Meer, der Umhang weht im Wind',
+    sub: 'Buch 1 · Der Erste Ewige',
     sin: [
       'Man nennt Arum den Kaiser der Magie. Sein ganzes Leben lang hat er Nein gesagt: zu Königen, zu Generälen, zu Männern auf Knien. Magie pflanzt niemandem Bosheit ein, das weiß er. Sie vergrößert nur, was schon da ist.',
       'Nach sechs Jahren jenseits des Meeres kehrt er heim, mit einer Narbe am Arm, einem achtfach gefalteten Geheimnis unten in der Tasche und der Gewissheit, dass in der Welt etwas erwacht.',
@@ -20,11 +20,11 @@ export default {
   },
   hist: {
     desc: 'Alle Kapitel von Die Legende der Ewigen, der Reihe nach.',
-    rot: 'Band 1', titulo: 'Der Erste Ewige',
+    rot: 'Buch 1', titulo: 'Der Erste Ewige',
     epi: 'Ewig zu sein heißt nicht, für immer zu leben. Es heißt, für immer in Erinnerung zu bleiben.',
     sin: [
       'Arum ist ein Magier der Tiervölker, den jedes Reich in seiner Nähe haben will und den noch kein König überreden konnte. Er hat gesehen, was Magie in den Händen derer anrichtet, die immer noch ein wenig mehr wollen, und darum beschlossen, sie niemanden zu lehren.',
-      'Dieser Band erzählt von seiner Heimkehr nach sechs Jahren jenseits des Meeres und von der Begegnung, die diesen Entschluss ändert: ein Elfenjunge, der den Wind hebt, ohne es zu wissen.',
+      'Dieses Buch erzählt von seiner Heimkehr nach sechs Jahren jenseits des Meeres und von der Begegnung, die diesen Entschluss ändert: ein Elfenjunge, der den Wind hebt, ohne es zu wissen.',
     ],
     conta: '{n} Texte veröffentlicht · etwa {m} Minuten Lesezeit', min: 'Min.',
     fim: 'Die Geschichte geht weiter. Neue Kapitel folgen bald.',

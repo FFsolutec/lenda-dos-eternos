@@ -7,8 +7,8 @@ export default {
     rodape: ['La leggenda degli Eterni · storia originale. Tutti i diritti riservati.', 'Illustrazioni realizzate con l’aiuto dell’intelligenza artificiale, sotto la direzione artistica dell’autore.'],
   },
   home: {
-    alt: 'Arum apre le braccia nella neve e un sole bianco sorge dietro di lui, davanti all’Orso di Roccia',
-    sub: 'Volume 1 · Il Primo Eterno',
+    alt: 'Arum in piedi, solo su uno scoglio nero in mezzo al mare, con il mantello al vento',
+    sub: 'Libro 1 · Il Primo Eterno',
     sin: [
       'Chiamano Arum l’Imperatore della Magia. Ha passato la vita intera a dire di no: a re, a generali, a uomini in ginocchio. La magia non mette cattiveria in nessuno, lui lo sa. Accresce soltanto quello che c’è già.',
       'Dopo sei anni al di là del mare, torna a casa con una cicatrice sul braccio, un segreto piegato in otto in fondo alla borsa e la certezza che qualcosa si sta svegliando nel mondo.',
@@ -20,11 +20,11 @@ export default {
   },
   hist: {
     desc: 'Tutti i capitoli di La leggenda degli Eterni, in ordine.',
-    rot: 'Volume 1', titulo: 'Il Primo Eterno',
+    rot: 'Libro 1', titulo: 'Il Primo Eterno',
     epi: 'Essere Eterno non è vivere per sempre. È essere ricordato per sempre.',
     sin: [
       'Arum è un mago bestiale che tutti i regni vogliono vicino e che nessun re è mai riuscito a convincere. Ha visto cosa fa la magia nelle mani di chi vuole sempre un po’ di più, e per questo ha deciso che non l’avrebbe insegnata a nessuno.',
-      'Questo volume racconta il suo ritorno a casa, dopo sei anni al di là del mare, e l’incontro che cambia quella decisione: un bambino elfo che solleva il vento senza saperlo.',
+      'Questo libro racconta il suo ritorno a casa, dopo sei anni al di là del mare, e l’incontro che cambia quella decisione: un bambino elfo che solleva il vento senza saperlo.',
     ],
     conta: '{n} testi pubblicati · circa {m} minuti di lettura', min: 'min',
     fim: 'La storia continua. Presto nuovi capitoli.',

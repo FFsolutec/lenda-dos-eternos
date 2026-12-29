@@ -1,14 +1,14 @@
 export default {
   ui: {
-    nome: 'The Legend of the Eternals',
-    desc: 'The Legend of the Eternals: the story of Arum, the mage who spent his life saying no.',
+    nome: 'The Legend of the Eternal',
+    desc: 'The Legend of the Eternal: the story of Arum, the mage who spent his life saying no.',
     nav: ['Story', 'World', 'Characters', 'Art', 'Videos'],
     principal: 'Main', pular: 'Skip to the text', noite: 'Toggle night mode', idioma: 'Language',
-    rodape: ['The Legend of the Eternals · an original story. All rights reserved.', 'Illustrations made with the help of artificial intelligence, under the author’s art direction.'],
+    rodape: ['The Legend of the Eternal · an original story. All rights reserved.', 'Illustrations made with the help of artificial intelligence, under the author’s art direction.'],
   },
   home: {
-    alt: 'Arum opens his arms in the snow as a white sun rises behind him, facing the Rock Bear',
-    sub: 'Volume 1 · The First Eternal',
+    alt: 'Arum stands alone on a black rock in the middle of the sea, his cloak in the wind',
+    sub: 'Book One · The First Eternal',
     sin: [
       'They call Arum the Emperor of Magic. He has spent his whole life saying no: to kings, to generals, to men on their knees. Magic puts no evil in anyone, he knows that. It only makes more of what is already there.',
       'After six years beyond the sea, he comes home with a scar on his arm, a secret folded in eight at the bottom of his bag, and the certainty that something is waking up in the world.',
@@ -19,19 +19,19 @@ export default {
     ent: ['Every chapter, in order.', 'The peoples, the places and the rules of magic.', 'Who is who in this story.', 'Gouache and woodcut: how the world is drawn.'],
   },
   hist: {
-    desc: 'Every chapter of The Legend of the Eternals, in order.',
-    rot: 'Volume 1', titulo: 'The First Eternal',
+    desc: 'Every chapter of The Legend of the Eternal, in order.',
+    rot: 'Book One', titulo: 'The First Eternal',
     epi: 'To be Eternal is not to live forever. It is to be remembered forever.',
     sin: [
       'Arum is a beastfolk mage whom every kingdom wants close by, and whom no king has ever managed to persuade. He has seen what magic does in the hands of those who always want a little more, and so he decided he would teach it to no one.',
-      'This volume tells of his return home, after six years beyond the sea, and of the meeting that changes that decision: an elf boy who lifts the wind without knowing it.',
+      'This book tells of his return home, after six years beyond the sea, and of the meeting that changes that decision: an elf boy who lifts the wind without knowing it.',
     ],
     conta: '{n} texts published · about {m} minutes of reading', min: 'min',
     fim: 'The story goes on. New chapters coming soon.',
   },
   cap: { nav: 'Chapters', ant: '← Previous', prox: 'Next →', fim: 'The end, for now', voltar: 'Back to the chapters' },
   per: {
-    desc: 'The characters of The Legend of the Eternals.', rot: 'Who is who', ficha: 'Character sheet: {n}',
+    desc: 'The characters of The Legend of the Eternal.', rot: 'Who is who', ficha: 'Character sheet: {n}',
     lista: [
       ['Arum', 'The Emperor of Magic. At home, the White Light.', 'A beastfolk mage of the fox clan of FoxTree. He has travelled the whole world and refuses to teach magic to anyone at all: he has seen what people do with what they gain. He does not like asking for directions.'],
       ['Lioran', 'The boy who calls the wind.', 'Son of the king of the elves, raised in a crooked-roofed house at the edge of the city. He lifts the wind without knowing it is magic. To him, giving life to a thing and moving it seem to be the same.'],
@@ -48,7 +48,7 @@ export default {
     ],
   },
   arte: {
-    desc: 'How the world of The Legend of the Eternals is drawn: gouache and woodcut.',
+    desc: 'How the world of The Legend of the Eternal is drawn: gouache and woodcut.',
     rot: 'Art direction', titulo: 'Gouache and woodcut',
     p: [
       'The world of the Legend is drawn as if every image had been carved in wood and printed by hand, then painted with matte gouache. The outlines are gouge cuts. The colours are flat, with no shine and no gradients.',
@@ -74,21 +74,21 @@ export default {
     nota: 'The illustrations are made with the help of artificial intelligence, from the author’s art direction and character sheets.',
   },
   vid: {
-    desc: 'The animated series of The Legend of the Eternals.', rot: 'Animated series', alt: 'Arum walks toward the Rock Bear',
+    desc: 'The animated series of The Legend of the Eternal.', rot: 'Animated series', alt: 'Arum walks toward the Rock Bear',
     p: [
-      'The Legend of the Eternals is becoming an animation, in the same gouache and woodcut style, with narration and a voice for each character.',
+      'The Legend of the Eternal is becoming an animation, in the same gouache and woodcut style, with narration and a voice for each character.',
       'The first finished scene is <em>White Light</em>, from Chapter 1: the night the Rock Bear came down from the mountain.',
     ],
     fim: 'The first episodes are coming soon.',
   },
   mundo: {
-    desc: 'The peoples, the places and the rules of magic in The Legend of the Eternals.',
+    desc: 'The peoples, the places and the rules of magic in The Legend of the Eternal.',
     alt: 'Arum runs through the snow under a starry sky', rot: 'The world of the story', secoes: 'Sections of the world',
     abas: ['The Eternals', 'Peoples', 'Places', 'Magic', 'Glossary'],
     et: [
       'In this world, some names cross the ages. Not because their owners lived forever: none did. But what they did changed the world in a way no one has been able to forget.',
       '“To be Eternal is not to live forever. It is to be remembered forever.”',
-      'The bards tell these stories with crowns, silver halls and a thousand spears raised in salute. The quotations at the start of each chapter come from one of those books, <em>The Legend of the Eternals</em>. The chapters tell how it really was, and it is almost never the same.',
+      'The bards tell these stories with crowns, silver halls and a thousand spears raised in salute. The quotations at the start of each chapter come from one of those books, <em>The Legend of the Eternal</em>. The chapters tell how it really was, and it is almost never the same.',
     ],
     povosIntro: 'According to Atlam’s Book of Ethnology: where mana is thick, bodies learned to drink it; where it is thin, they learned to live without it.',
     dt: ['Land', 'Mana', 'Strong in'],

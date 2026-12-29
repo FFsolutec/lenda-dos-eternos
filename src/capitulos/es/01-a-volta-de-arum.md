@@ -12,7 +12,7 @@ resumo: "Seis años después, Arum vuelve a casa. Ya no es la misma, y él tampo
 
 Por las aguas que venían del norte, rumbo a su tierra, la nostalgia golpeaba desde lejos. Cuanto más se acercaba Arum, más recuerdos llegaban.
 
-El primero fue un olor. Humo de leña de roble. No había ningún roble a tres días de distancia, solo el mar gris y el crujido del barco, pero cerró los ojos y estaba en casa, con el techo bajo y la olla al fuego.
+El primero fue un olor. Humo de leña de roble. No había ningún roble a tres semanas de distancia, solo el mar gris y el crujido del barco, pero cerró los ojos y estaba en casa, con el techo bajo y la olla al fuego.
 
 El segundo fue una voz de niño. Esa intentó apartarla, porque la voz se había detenido en el tiempo. En su memoria, Naru le hablaba como un niño de siete años, la edad que tenía el día de la partida. Hacía seis años de eso.
 
@@ -90,7 +90,7 @@ El agua respondió. Las luces parpadearon todas juntas, una sola vez, y después
 
 El barquero lo vio todo, y por primera vez en el viaje no se quejó de nada.
 
-Al tercer día apareció una línea oscura en el horizonte y, sobre ella, blancas, las montañas que conocía desde antes de saber hablar. Arum se puso de pie en la proa. Se había enfrentado a fieras del tamaño de colinas. Había dormido en zanjas, atravesado ciudades donde las máquinas respiraban, conversado con seres que sabían el nombre de cada estrella.
+Otras islas fueron apareciendo por el camino, primero una, días después dos más, luego muchas. A la tercera semana apareció una línea oscura en el horizonte y, sobre ella, blancas, las montañas que conocía desde antes de saber hablar. Arum se puso de pie en la proa. Se había enfrentado a fieras del tamaño de colinas. Había dormido en zanjas, atravesado ciudades donde las máquinas respiraban, conversado con seres que sabían el nombre de cada estrella.
 
 Nunca había sentido tanto miedo.
 

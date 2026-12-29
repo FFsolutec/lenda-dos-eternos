@@ -12,7 +12,7 @@ resumo: "Six years later, Arum comes home. It is no longer the same, and neither
 
 On the waters coming down from the north, bound for his own land, homesickness struck from far off. The closer Arum came, the more memories arrived.
 
-The first was a smell. Oak smoke. There was not an oak within three days of him, only the grey sea and the creaking of the boat, but he closed his eyes and he was home, with the low roof and the pot on the fire.
+The first was a smell. Oak smoke. There was not an oak within three weeks of him, only the grey sea and the creaking of the boat, but he closed his eyes and he was home, with the low roof and the pot on the fire.
 
 The second was a child's voice. That one he tried to push away, because the voice had stopped in time. In his memory, Naru spoke to him as a boy of seven, the age he had been on the day Arum left. That was six years ago.
 
@@ -90,7 +90,7 @@ The water answered. The lights blinked all together, just once, and then let go,
 
 The boatman saw it all, and for the first time on the voyage he had nothing to complain about.
 
-On the third day a dark line appeared on the horizon, and above it, white, the mountains he had known since before he could speak. Arum stood up at the bow. He had faced beasts the size of hills. He had slept in ditches, crossed cities where the machines breathed, talked with beings who knew the name of every star.
+Other islands began to appear along the way, first one, days later two more, then many. In the third week a dark line appeared on the horizon, and above it, white, the mountains he had known since before he could speak. Arum stood up at the bow. He had faced beasts the size of hills. He had slept in ditches, crossed cities where the machines breathed, talked with beings who knew the name of every star.
 
 He had never been so afraid.
 

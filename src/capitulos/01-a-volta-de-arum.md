@@ -12,7 +12,7 @@ resumo: "Seis anos depois, Arum volta para casa. Ela não é mais a mesma, e ele
 
 Pelas águas vindas do norte, rumo à sua terra, a saudade batia de longe. Quanto mais Arum se aproximava, mais lembranças vinham.
 
-A primeira foi um cheiro. Fumaça de lenha de carvalho. Não havia carvalho nenhum a três dias de distância, só o mar cinzento e o rangido do barco, mas ele fechou os olhos e estava em casa, com o telhado baixo e a panela no fogo.
+A primeira foi um cheiro. Fumaça de lenha de carvalho. Não havia carvalho nenhum a três semanas de distância, só o mar cinzento e o rangido do barco, mas ele fechou os olhos e estava em casa, com o telhado baixo e a panela no fogo.
 
 A segunda foi uma voz de criança. Essa ele tentou afastar, porque a voz tinha parado no tempo. Naru falava com ele na memória como um menino de sete anos, a idade que tinha no dia da partida. Fazia seis anos.
 
@@ -90,7 +90,7 @@ A água respondeu. As luzes piscaram todas juntas, uma vez só, e depois foram s
 
 O barqueiro viu tudo, e pela primeira vez na viagem não reclamou de nada.
 
-No terceiro dia, uma linha escura apareceu no horizonte, e sobre ela, brancas, as montanhas que conhecia desde antes de saber falar. Arum ficou de pé na proa. Tinha enfrentado feras do tamanho de colinas. Tinha dormido em valas, atravessado cidades onde as máquinas respiravam, conversado com seres que sabiam o nome de cada estrela.
+Outras ilhas foram aparecendo no caminho, primeiro uma, dias depois mais duas, depois muitas. Na terceira semana, uma linha escura apareceu no horizonte, e sobre ela, brancas, as montanhas que conhecia desde antes de saber falar. Arum ficou de pé na proa. Tinha enfrentado feras do tamanho de colinas. Tinha dormido em valas, atravessado cidades onde as máquinas respiravam, conversado com seres que sabiam o nome de cada estrela.
 
 Nunca sentira tanto medo.
 

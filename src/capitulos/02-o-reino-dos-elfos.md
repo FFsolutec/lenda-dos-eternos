@@ -466,6 +466,64 @@ Lioran olhou bem para os rostos. Ninguém ali tinha ficado bom de repente. Estav
 
 Pareceu a ele que dava no mesmo.
 
+---
+
+Naquela noite, Arum não dormiu. Ficou sentado no degrau dos fundos da casa, com as costas na parede da cozinha.
+
+Tinha oferecido magia a uma criança. Ele. Passara o dia procurando o motivo, e não era o vento, nem o pássaro. Já tinha visto meninos com talento em muitos lugares. A todos dissera não.
+
+A porta rangeu. Lioran saiu descalço, com uma lanterna maior do que a cabeça, e deu com ele ali.
+
+— Eu não estou fugindo — avisou.
+
+— Eu não disse nada.
+
+— É a porteira das cabras. Prometi ao tio Bren que ia fechar, e esqueci.
+
+— Está frio. Ele nunca ia saber.
+
+O menino pensou nisso com muita seriedade.
+
+— Mas eu ia.
+
+E foi, escorregando no barro, com a luz balançando na mão.
+
+Arum ficou olhando aquela luz atravessar o escuro. Já tinha visto uma igual, vindo na sua direção.
+
+Fora no seu primeiro inverno entre os elfos. A biblioteca dos mestres só abria para quem tivesse cem anos, e ele tinha treze. Um príncipe que escapava da aula pela janela o encontrou do lado de fora, na neve, lendo os títulos pelo vidro. Perguntou qual ele queria. "Eu trago para você", disse. Arum não acreditou. Muita gente já tinha lhe prometido coisas.
+
+Na noite seguinte, o príncipe não veio. Tinha sido pego, e proibido de tirar qualquer livro dali. Na outra, apareceu pela neve, com uma vela na mão e uma folha dobrada dentro da camisa. Tinha copiado a primeira página.
+
+"Eu disse que trazia", explicou Mozian. "Não disse que ia ser rápido."
+
+Foram cento e dezessete noites. Quando chegou a última folha, o príncipe tinha os dedos pretos de tinta, e Arum tinha, pela primeira vez longe de casa, alguém em quem confiar.
+
+E ele era assim com todo mundo. Num dia de festa, uma velha deixou cair um cesto de nabos na frente do cortejo, e os guardas a mandaram sair do caminho. Mozian desceu do cavalo, ajoelhou-se na lama com a roupa de seda e catou nabo por nabo. Os nobres acharam bonito. Arum, que estava perto, ouviu o resto: ele perguntava por que o preço tinha dobrado.
+
+Arum conhecera muitos reis depois daquele príncipe. Todos sabiam o tamanho do próprio trono. Só um sabia o preço do nabo. E o que ele prometia, cumpria. Prometera um mercado com farelo de pão em cima de uma mesa, e o mercado estava lá, com fonte e tudo.
+
+A lanterna voltou pelo barro, devagar.
+
+— Fechou?
+
+— Fechei. Mas a Malhada já tinha saído. Tive que pedir desculpa para ela.
+
+Disse isso sem achar que tivesse feito nada de mais. Tinha lama até os joelhos e o queixo do pai.
+
+Então era isso. Arum não tinha oferecido magia a um menino que chamava o vento. Tinha oferecido ao rapaz da vela.
+
+Uma vez, na beira de um canal, dissera a três jovens que não poria aquilo nas mãos de ninguém para depois rezar que a mão fosse boa. Mas aquela mão tinha sido criada por Mozian. Por ela, achou que não ia precisar rezar.
+
+— Boa noite, pequeno.
+
+— O senhor vai me perguntar de novo, não vai?
+
+— Amanhã.
+
+Lioran fez uma careta e entrou.
+
+Arum ficou ainda um pouco, mais leve do que andava havia anos. Olhava para o filho e via o pai, como num espelho.
+
 ### 2.4 O lugar que se sabe de cor
 
 > *"O Herdeiro não hesitou. Deixou o berço, a casa e o reino, pois já conhecia o seu destino."*
@@ -490,6 +548,14 @@ Ele não parecia zangado. Parecia até um pouco aliviado, o que deixou Lioran of
 Mozian olhou para Lioran, que se interessou muito pelo próprio pão.
 
 — Eu ia contar — disse o pai. — Quando ele fosse maior. Ia contar tudo e mandá-lo procurar você, porque não confio em mais ninguém para isso. Só que você apareceu antes. — Ele abriu as mãos sobre a mesa. — Então eu peço agora. Ensine o meu filho.
+
+Arum olhou para o amigo por um bom tempo.
+
+— Cento e dezessete páginas — disse.
+
+— E com a minha letra — respondeu o pai.
+
+Lioran não entendeu nada.
 
 — Eu já ofereci. Ele fugiu. Duas vezes, com esta. — Arum se inclinou para Lioran. — E fez bem em pensar antes. Vou lhe dizer como é, sem enfeite. Eu não fico parado. Quem aprende comigo anda comigo, dorme no chão, come o que tiver. Seriam anos longe daqui. É isso que estou oferecendo.
 

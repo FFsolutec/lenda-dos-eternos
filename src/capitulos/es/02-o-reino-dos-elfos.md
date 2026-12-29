@@ -466,6 +466,64 @@ Lioran miró bien las caras. Nadie allí se había vuelto bueno de repente. Le t
 
 A él le pareció que daba lo mismo.
 
+---
+
+Aquella noche, Arum no durmió. Se quedó sentado en el escalón de atrás de la casa, con la espalda contra la pared de la cocina.
+
+Le había ofrecido magia a un niño. Él. Había pasado el día buscando el motivo, y no era el viento, ni el pájaro. Ya había visto niños con talento en muchos lugares. A todos les había dicho que no.
+
+La puerta chirrió. Lioran salió descalzo, con un farol más grande que su cabeza, y se lo encontró allí.
+
+—No me estoy escapando —avisó.
+
+—Yo no he dicho nada.
+
+—Es el portillo de las cabras. Le prometí al tío Bren que lo cerraría, y se me olvidó.
+
+—Hace frío. Él nunca lo sabría.
+
+El niño lo pensó con mucha seriedad.
+
+—Pero yo sí.
+
+Y se fue, resbalando en el barro, con la luz balanceándose en la mano.
+
+Arum se quedó mirando cómo aquella luz atravesaba la oscuridad. Ya había visto una igual, viniendo hacia él.
+
+Había sido en su primer invierno entre los elfos. La biblioteca de los maestros solo se abría para quien tuviera cien años, y él tenía trece. Un príncipe que se escapaba de clase por la ventana lo encontró fuera, en la nieve, leyendo los títulos a través del cristal. Le preguntó cuál quería. «Yo te lo traigo», dijo. Arum no le creyó. Mucha gente le había prometido cosas antes.
+
+A la noche siguiente, el príncipe no vino. Lo habían pillado, y le habían prohibido sacar de allí ningún libro. A la otra, apareció por la nieve, con una vela en la mano y una hoja doblada dentro de la camisa. Había copiado la primera página.
+
+«Dije que te lo traería», explicó Mozian. «No dije que fuera a ser rápido».
+
+Fueron ciento diecisiete noches. Cuando llegó la última hoja, el príncipe tenía los dedos negros de tinta, y Arum tenía, por primera vez lejos de casa, a alguien en quien confiar.
+
+Y era así con todo el mundo. Un día de fiesta, a una vieja se le cayó un cesto de nabos delante del cortejo, y los guardias le mandaron quitarse de en medio. Mozian bajó del caballo, se arrodilló en el barro con la ropa de seda y recogió nabo por nabo. A los nobles les pareció bonito. Arum, que estaba cerca, oyó el resto: le preguntaba por qué el precio se había doblado.
+
+Arum había conocido a muchos reyes después de aquel príncipe. Todos sabían el tamaño de su propio trono. Solo uno sabía el precio de los nabos. Y lo que prometía, lo cumplía. Había prometido un mercado con migas de pan sobre una mesa, y el mercado estaba allí, con fuente y todo.
+
+El farol volvió por el barro, despacio.
+
+—¿Lo cerraste?
+
+—Lo cerré. Pero la Manchada ya se había salido. Tuve que pedirle perdón.
+
+Lo dijo sin pensar que hubiera hecho nada especial. Tenía barro hasta las rodillas y la barbilla de su padre.
+
+Así que era eso. Arum no le había ofrecido magia a un niño que llamaba al viento. Se la había ofrecido al muchacho de la vela.
+
+Una vez, a la orilla de un canal, les había dicho a tres jóvenes que no pondría aquello en manos de nadie para después rezar por que la mano fuera buena. Pero a aquella mano la había criado Mozian. Por ella, pensó, no iba a necesitar rezar.
+
+—Buenas noches, pequeño.
+
+—Me lo va a preguntar otra vez, ¿verdad?
+
+—Mañana.
+
+Lioran hizo una mueca y entró.
+
+Arum se quedó un poco más, más ligero de lo que se había sentido en años. Miraba al hijo y veía al padre, como en un espejo.
+
 ### 2.4 El lugar que se sabe de memoria
 
 > *“El Heredero no dudó. Dejó la cuna, la casa y el reino, pues ya conocía su destino.”*
@@ -490,6 +548,14 @@ No parecía enfadado. Hasta parecía un poco aliviado, lo que ofendió a Lioran.
 Mozian miró a Lioran, que se interesó muchísimo por su propio pan.
 
 —Iba a contárselo —dijo su padre—. Cuando fuera mayor. Iba a contárselo todo y a mandarlo a buscarte, porque no confío en nadie más para esto. Solo que tú apareciste antes. —Abrió las manos sobre la mesa—. Así que te lo pido ahora. Enseña a mi hijo.
+
+Arum miró a su amigo un buen rato.
+
+—Ciento diecisiete páginas —dijo.
+
+—Y con mi letra —respondió su padre.
+
+Lioran no entendió nada.
 
 —Ya se lo ofrecí. Huyó. Dos veces, con esta. —Arum se inclinó hacia Lioran—. E hiciste bien en pensarlo antes. Te voy a decir cómo es, sin adornos. Yo no me quedo quieto. Quien aprende conmigo camina conmigo, duerme en el suelo, come lo que haya. Serían años lejos de aquí. Eso es lo que te ofrezco.
 

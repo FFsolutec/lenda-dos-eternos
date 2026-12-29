@@ -466,6 +466,64 @@ Lioran took a good look at the faces. No one there had suddenly become good. The
 
 It seemed to him that it came to the same thing.
 
+---
+
+That night, Arum did not sleep. He sat on the back step of the house, leaning against the kitchen wall.
+
+He had offered magic to a child. He, of all people. He had spent the day looking for the reason, and it wasn't the wind, nor the bird. He had seen gifted children in many places. To every one of them he had said no.
+
+The door creaked. Lioran came out barefoot, with a lantern bigger than his head, and found him there.
+
+"I'm not running away," he announced.
+
+"I didn't say anything."
+
+"It's the goats' gate. I promised Uncle Bren I'd close it, and I forgot."
+
+"It's cold. He would never know."
+
+The boy thought about this very seriously.
+
+"But I would."
+
+And off he went, slipping in the mud, the light swinging in his hand.
+
+Arum watched that light cross the dark. He had seen one like it before, coming toward him.
+
+It had been his first winter among the elves. The masters' library opened only to those who were a hundred years old, and he was thirteen. A prince who was escaping his lessons through the window found him outside in the snow, reading the titles through the glass. He asked which one he wanted. "I'll bring it to you," he said. Arum didn't believe him. Plenty of people had promised him things before.
+
+The next night, the prince did not come. He had been caught, and forbidden to take any book out of there. The night after that he appeared through the snow, with a candle in his hand and a folded sheet inside his shirt. He had copied out the first page.
+
+"I said I'd bring it," Mozian explained. "I didn't say it would be quick."
+
+It took a hundred and seventeen nights. When the last sheet arrived, the prince's fingers were black with ink, and Arum had, for the first time away from home, someone he could trust.
+
+And he was like that with everyone. On a feast day, an old woman dropped a basket of turnips in front of the procession, and the guards ordered her out of the way. Mozian got down from his horse, knelt in the mud in his silks, and picked them up, turnip by turnip. The nobles thought it was charming. Arum, who was standing close, heard the rest: he was asking why the price had doubled.
+
+Arum had met many kings since that prince. All of them knew the size of their own throne. Only one knew the price of a turnip. And what he promised, he did. He had promised a market, with breadcrumbs on a tabletop, and the market was there, fountain and all.
+
+The lantern came back through the mud, slowly.
+
+"Did you close it?"
+
+"I closed it. But Patches had already got out. I had to tell her I was sorry."
+
+He said it as if he had done nothing special. He had mud up to his knees, and his father's chin.
+
+So that was it. Arum had not offered magic to a boy who called the wind. He had offered it to the lad with the candle.
+
+Once, beside a canal, he had told three young men that he would not put this in anyone's hands and then pray that the hand was a good one. But this hand had been raised by Mozian. For this one, he thought, he would not need to pray.
+
+"Good night, little one."
+
+"You're going to ask me again, aren't you?"
+
+"Tomorrow."
+
+Lioran made a face and went in.
+
+Arum stayed a while longer, lighter than he had been in years. He looked at the son and saw the father, as if in a mirror.
+
 ### 2.4 The place you know by heart
 
 > *"The Heir did not hesitate. He left cradle, home and kingdom, for he already knew his destiny."*
@@ -490,6 +548,14 @@ He did not seem angry. He even seemed a little relieved, which offended Lioran. 
 Mozian looked at Lioran, who became very interested in his own bread.
 
 "I was going to tell him," said his father. "When he was older. I was going to tell him everything and send him to find you, because I don't trust anyone else with this. Only you showed up first." He opened his hands on the table. "So I'm asking now. Teach my son."
+
+Arum looked at his friend for a good while.
+
+"A hundred and seventeen pages," he said.
+
+"And in my handwriting," his father answered.
+
+Lioran did not understand a thing.
 
 "I already offered. He ran away. Twice, counting this one." Arum leaned toward Lioran. "And you were right to think first. I'll tell you what it's like, with no trimmings. I don't stay still. Whoever learns with me walks with me, sleeps on the ground, eats whatever there is. It would be years away from here. That's what I'm offering."
 

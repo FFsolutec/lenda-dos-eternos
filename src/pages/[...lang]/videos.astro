@@ -5,11 +5,13 @@ export const getStaticPaths = () => rotas();
 const { lang } = Astro.props;
 const t = textos(lang);
 const v = t.vid;
+// fora do portugues abre com legenda em ingles
+const yt = `https://www.youtube-nocookie.com/embed/0m5gDOuZ9q8?rel=0&${lang === 'pt' ? 'hl=pt-BR' : 'cc_load_policy=1&cc_lang_pref=en&hl=' + lang}`;
 ---
 <Base lang={lang} caminho="/videos" titulo={t.ui.nav[4]} descricao={v.desc} imagem="/img/luz6.webp">
   <div class="coluna">
     <header class="cab"><div class="rot">{v.rot}</div><h1>{t.ui.nav[4]}</h1></header>
-    <div class="ilustra"><img src="/img/luz5.webp" alt={v.alt} width="1600" height="900" /></div>
+    <div class="ilustra"><iframe class="video" src={yt} title={v.tit} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     <div class="texto">{v.p.map((x) => <p set:html={x} />)}</div>
     <p class="fim-provisorio">{v.fim}</p>
   </div>

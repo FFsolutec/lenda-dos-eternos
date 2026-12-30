@@ -78,9 +78,9 @@ export default {
     desc: 'The animated series of The Legend of the Eternal.', rot: 'Animated series', alt: 'Arum walks toward the Rock Bear',
     p: [
       'The Legend of the Eternal is becoming an animation, in the same gouache and woodcut style, with narration and a voice for each character.',
-      'The first finished scene is <em>White Light</em>, from Chapter 1: the night the Rock Bear came down from the mountain.',
+      'The first video is out: the opening, where Atlam introduces the world, its peoples and the mana. Narrated in Portuguese, with English subtitles.',
     ],
-    fim: 'The first episodes are coming soon.',
+    fim: 'New episodes soon.', tit: 'Video: the opening of The Legend of the Eternal',
   },
   mundo: {
     desc: 'The peoples, the places and the rules of magic in The Legend of the Eternal.',

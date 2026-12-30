@@ -107,6 +107,7 @@ main { padding: 0 1.25rem 5rem; }
 .epigrafe cite { display: block; font-style: normal; font-size: .95rem; margin-top: .3rem; }
 .ilustra { margin: 2rem -1.25rem; }
 .ilustra img, figure img { width: 100%; }
+.video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #14333c; }
 figure { margin: 2.5rem -1.25rem; }
 @media (min-width: 52rem) { .ilustra, figure { margin-left: -6rem; margin-right: -6rem; } }
 .texto p { margin: 0 0 1.1em; text-wrap: pretty; hyphens: auto; }

@@ -86,9 +86,9 @@ export default {
     desc: 'Die Animationsserie zu Die Legende der Ewigen.', rot: 'Animationsserie', alt: 'Arum geht auf den Felsenbären zu',
     p: [
       'Die Legende der Ewigen wird zur Animation, im selben Stil aus Gouache und Holzschnitt, mit Erzähler und einer Stimme für jede Figur.',
-      'Die erste fertige Szene ist <em>Weißes Licht</em> aus Kapitel 1: die Nacht, in der der Felsenbär vom Berg herabkam.',
+      'Das erste Video ist da: die Eröffnung, in der Atlam die Welt, ihre Völker und das Mana vorstellt. Auf Portugiesisch erzählt, mit englischen Untertiteln.',
     ],
-    fim: 'Die ersten Folgen kommen bald.',
+    fim: 'Neue Folgen bald.', tit: 'Video: die Eröffnung',
   },
   mundo: {
     desc: 'Die Völker, die Orte und die Regeln der Magie in Die Legende der Ewigen.',

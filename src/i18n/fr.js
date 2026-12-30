@@ -86,9 +86,9 @@ export default {
     desc: 'La série animée de La Légende des Éternels.', rot: 'Série animée', alt: 'Arum marche vers l’Ours de Roche',
     p: [
       'La Légende des Éternels devient une animation, dans le même style de gouache et de gravure sur bois, avec une narration et une voix pour chaque personnage.',
-      'La première scène terminée est <em>Lumière Blanche</em>, tirée du Chapitre 1 : la nuit où l’Ours de Roche est descendu de la montagne.',
+      'La première vidéo est en ligne : l’ouverture, où Atlam présente le monde, ses peuples et le mana. Narration en portugais, sous-titres en anglais.',
     ],
-    fim: 'Les premiers épisodes arrivent bientôt.',
+    fim: 'Nouveaux épisodes bientôt.', tit: 'Vidéo : l’ouverture',
   },
   mundo: {
     desc: 'Les peuples, les lieux et les règles de la magie dans La Légende des Éternels.',

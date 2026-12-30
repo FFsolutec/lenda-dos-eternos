@@ -79,9 +79,9 @@ export default {
     desc: 'A série animada de A Lenda dos Eternos.', rot: 'Série animada', alt: 'Arum caminha até o Urso-Rocha',
     p: [
       'A Lenda dos Eternos está virando animação, no mesmo estilo de guache e xilogravura, com narração e vozes para cada personagem.',
-      'A primeira cena pronta é <em>Luz Branca</em>, do Capítulo 1: a noite em que o Urso-Rocha desceu da montanha.',
+      'O primeiro vídeo já está no ar: a abertura, em que Atlam apresenta o mundo, os povos e a mana.',
     ],
-    fim: 'Os primeiros episódios chegam em breve.',
+    fim: 'Novos episódios em breve.', tit: 'Vídeo: a abertura de A Lenda dos Eternos',
   },
   mundo: {
     desc: 'Os povos, os lugares e as regras da magia em A Lenda dos Eternos.',

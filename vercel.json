@@ -13,14 +13,14 @@
       "permanent": false
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "lenda-dos-eternos.vercel.app"
         }
       ],
-      "destination": "https://lendadoseternos.com/:path*",
+      "destination": "https://lendadoseternos.com/$1",
       "permanent": true
     },
     {

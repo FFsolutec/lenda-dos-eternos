@@ -12,7 +12,8 @@ const lingua = LINGUAS.find((l) => l.c === lang);
 const nomeSite = t.nome;
 const tituloPagina = titulo ? `${titulo} · ${nomeSite}` : nomeSite;
 const abas = ['/historia', '/mundo', '/personagens', '/arte', '/videos'].map((href, i) => ({ nome: t.nav[i], href }));
-const abs = (l) => new URL(url(l, caminho), Astro.site).href;
+const DOMINIO_EN = 'https://legendoftheeternal.com';
+const abs = (l) => new URL(url(l, caminho), l === 'en' ? DOMINIO_EN : Astro.site).href;
 const imagemAbs = new URL(imagem, Astro.site).href;
 const erro = caminho === '/404';
 ---

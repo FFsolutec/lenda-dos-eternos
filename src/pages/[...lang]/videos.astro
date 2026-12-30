@@ -5,8 +5,13 @@ export const getStaticPaths = () => rotas();
 const { lang } = Astro.props;
 const t = textos(lang);
 const v = t.vid;
-// fora do portugues abre com legenda em ingles
-const yt = `https://www.youtube-nocookie.com/embed/0m5gDOuZ9q8?rel=0&${lang === 'pt' ? 'hl=pt-BR' : 'cc_load_policy=1&cc_lang_pref=en&hl=' + lang}`;
+// portugues usa o video do canal em portugues; as outras linguas, o do canal em ingles
+const VIDEO_PT = '0m5gDOuZ9q8';
+const VIDEO_EN = ''; // introducao em ingles: por aqui o codigo do YouTube quando ela subir
+const temEn = VIDEO_EN !== '';
+const yt = lang === 'pt'
+  ? `https://www.youtube-nocookie.com/embed/${VIDEO_PT}?rel=0&hl=pt-BR`
+  : `https://www.youtube-nocookie.com/embed/${VIDEO_EN || VIDEO_PT}?rel=0&${temEn && lang === 'en' ? '' : 'cc_load_policy=1&cc_lang_pref=en&'}hl=${lang}`;
 ---
 <Base lang={lang} caminho="/videos" titulo={t.ui.nav[4]} descricao={v.desc} imagem="/img/luz6.webp">
   <div class="coluna">

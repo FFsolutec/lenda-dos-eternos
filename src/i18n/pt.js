@@ -5,7 +5,7 @@ export default {
     desc: 'A Lenda dos Eternos: a história de Arum, o mago que passou a vida dizendo não.',
     nav: ['História', 'Mundo', 'Personagens', 'Arte', 'Vídeos'],
     principal: 'Principal', pular: 'Pular para o texto', noite: 'Alternar modo noite', idioma: 'Idioma',
-    rodape: ['A Lenda dos Eternos · história original. Todos os direitos reservados.', 'Ilustrações feitas com apoio de inteligência artificial, a partir da direção de arte do autor.'],
+    rodape: ['A Lenda dos Eternos · história original. Todos os direitos reservados.'],
   },
   home: {
     alt: 'Arum de pé, sozinho numa rocha negra no meio do mar, com o manto ao vento',
@@ -73,7 +73,6 @@ export default {
       ['Arum, Naru, Lioran e o Urso-Rocha em fichas de personagem', 'Arum, Naru, Lioran e o Urso-Rocha. Cada personagem novo nasce de uma silhueta simples.'],
       ['Arum de perto, com o capuz e a trança', 'Arum: o capuz sempre erguido, uma única trança no queixo.'],
     ],
-    nota: 'As ilustrações são feitas com apoio de inteligência artificial, a partir da direção de arte e das fichas do autor.',
   },
   vid: {
     desc: 'A série animada de A Lenda dos Eternos.', rot: 'Série animada', alt: 'Arum caminha até o Urso-Rocha',

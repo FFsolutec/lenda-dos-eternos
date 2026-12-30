@@ -4,7 +4,7 @@ export default {
     desc: 'La Légende des Éternels : l’histoire d’Arum, le mage qui a passé sa vie à dire non.',
     nav: ['Histoire', 'Monde', 'Personnages', 'Art', 'Vidéos'],
     principal: 'Navigation principale', pular: 'Aller au texte', noite: 'Activer ou désactiver le mode nuit', idioma: 'Langue', aspas: ['« ', ' »'],
-    rodape: ['La Légende des Éternels · histoire originale. Tous droits réservés.', 'Illustrations réalisées avec l’aide de l’intelligence artificielle, sous la direction artistique de l’auteur.'],
+    rodape: ['La Légende des Éternels · histoire originale. Tous droits réservés.'],
   },
   home: {
     alt: 'Arum debout, seul sur un rocher noir au milieu de la mer, la cape au vent',
@@ -80,7 +80,6 @@ export default {
       ['Fiches de personnage d’Arum, Naru, Lioran et de l’Ours de Roche', 'Arum, Naru, Lioran et l’Ours de Roche. Chaque nouveau personnage naît d’une silhouette simple.'],
       ['Arum de près, avec sa capuche et sa tresse', 'Arum : la capuche toujours relevée, une seule tresse au menton.'],
     ],
-    nota: 'Les illustrations sont réalisées avec l’aide de l’intelligence artificielle, à partir de la direction artistique et des fiches de l’auteur.',
   },
   vid: {
     desc: 'La série animée de La Légende des Éternels.', rot: 'Série animée', alt: 'Arum marche vers l’Ours de Roche',

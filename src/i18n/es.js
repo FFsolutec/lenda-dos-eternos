@@ -4,7 +4,7 @@ export default {
     desc: 'La leyenda de los Eternos: la historia de Arum, el mago que pasó la vida diciendo que no.',
     nav: ['Historia', 'Mundo', 'Personajes', 'Arte', 'Vídeos'],
     principal: 'Principal', pular: 'Saltar al texto', noite: 'Alternar modo noche', idioma: 'Idioma',
-    rodape: ['La leyenda de los Eternos · historia original. Todos los derechos reservados.', 'Ilustraciones hechas con apoyo de inteligencia artificial, a partir de la dirección de arte del autor.'],
+    rodape: ['La leyenda de los Eternos · historia original. Todos los derechos reservados.'],
   },
   home: {
     alt: 'Arum de pie, solo sobre una roca negra en medio del mar, con el manto al viento',
@@ -72,7 +72,6 @@ export default {
       ['Arum, Naru, Lioran y el Oso de Roca en fichas de personaje', 'Arum, Naru, Lioran y el Oso de Roca. Cada personaje nuevo nace de una silueta sencilla.'],
       ['Arum de cerca, con la capucha y la trenza', 'Arum: la capucha siempre puesta, una única trenza en la barbilla.'],
     ],
-    nota: 'Las ilustraciones se hacen con apoyo de inteligencia artificial, a partir de la dirección de arte y de las fichas del autor.',
   },
   vid: {
     desc: 'La serie animada de La leyenda de los Eternos.', rot: 'Serie animada', alt: 'Arum camina hacia el Oso de Roca',

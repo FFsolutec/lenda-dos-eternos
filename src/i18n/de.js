@@ -4,7 +4,7 @@ export default {
     desc: 'Die Legende der Ewigen: die Geschichte von Arum, dem Magier, der sein Leben lang Nein sagte.',
     nav: ['Geschichte', 'Welt', 'Figuren', 'Kunst', 'Videos'],
     principal: 'Hauptnavigation', pular: 'Zum Text springen', noite: 'Nachtmodus umschalten', idioma: 'Sprache', aspas: ['„', '“'],
-    rodape: ['Die Legende der Ewigen · eine Originalgeschichte. Alle Rechte vorbehalten.', 'Illustrationen mit Unterstützung künstlicher Intelligenz, nach der künstlerischen Leitung des Autors.'],
+    rodape: ['Die Legende der Ewigen · eine Originalgeschichte. Alle Rechte vorbehalten.'],
   },
   home: {
     alt: 'Arum steht allein auf einem schwarzen Felsen mitten im Meer, der Umhang weht im Wind',
@@ -80,7 +80,6 @@ export default {
       ['Figurenblätter von Arum, Naru, Lioran und dem Felsenbären', 'Arum, Naru, Lioran und der Felsenbär. Jede neue Figur entsteht aus einer einfachen Silhouette.'],
       ['Arum aus der Nähe, mit Kapuze und Zopf', 'Arum: die Kapuze immer auf, ein einziger Zopf am Kinn.'],
     ],
-    nota: 'Die Illustrationen entstehen mit Unterstützung künstlicher Intelligenz, nach der künstlerischen Leitung und den Figurenblättern des Autors.',
   },
   vid: {
     desc: 'Die Animationsserie zu Die Legende der Ewigen.', rot: 'Animationsserie', alt: 'Arum geht auf den Felsenbären zu',

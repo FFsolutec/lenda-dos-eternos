@@ -4,7 +4,7 @@ export default {
     desc: 'La leggenda degli Eterni: la storia di Arum, il mago che ha passato la vita a dire di no.',
     nav: ['Storia', 'Mondo', 'Personaggi', 'Arte', 'Video'],
     principal: 'Principale', pular: 'Vai al testo', noite: 'Attiva o disattiva la modalità notte', idioma: 'Lingua', aspas: ['«', '»'],
-    rodape: ['La leggenda degli Eterni · storia originale. Tutti i diritti riservati.', 'Illustrazioni realizzate con l’aiuto dell’intelligenza artificiale, sotto la direzione artistica dell’autore.'],
+    rodape: ['La leggenda degli Eterni · storia originale. Tutti i diritti riservati.'],
   },
   home: {
     alt: 'Arum in piedi, solo su uno scoglio nero in mezzo al mare, con il mantello al vento',
@@ -80,7 +80,6 @@ export default {
       ['Schede dei personaggi: Arum, Naru, Lioran e l’Orso di Roccia', 'Arum, Naru, Lioran e l’Orso di Roccia. Ogni nuovo personaggio nasce da una sagoma semplice.'],
       ['Arum da vicino, con il cappuccio e la treccia', 'Arum: il cappuccio sempre alzato, una sola treccia sul mento.'],
     ],
-    nota: 'Le illustrazioni sono realizzate con l’aiuto dell’intelligenza artificiale, a partire dalla direzione artistica e dalle schede dell’autore.',
   },
   vid: {
     desc: 'La serie animata di La leggenda degli Eterni.', rot: 'Serie animata', alt: 'Arum cammina verso l’Orso di Roccia',

@@ -4,7 +4,7 @@ export default {
     desc: 'The Legend of the Eternal: the story of Arum, the mage who spent his life saying no.',
     nav: ['Story', 'World', 'Characters', 'Art', 'Videos'],
     principal: 'Main', pular: 'Skip to the text', noite: 'Toggle night mode', idioma: 'Language',
-    rodape: ['The Legend of the Eternal · an original story. All rights reserved.', 'Illustrations made with the help of artificial intelligence, under the author’s art direction.'],
+    rodape: ['The Legend of the Eternal · an original story. All rights reserved.'],
   },
   home: {
     alt: 'Arum stands alone on a black rock in the middle of the sea, his cloak in the wind',
@@ -72,7 +72,6 @@ export default {
       ['Character sheets of Arum, Naru, Lioran and the Rock Bear', 'Arum, Naru, Lioran and the Rock Bear. Every new character is born from a simple silhouette.'],
       ['Arum up close, with his hood and braid', 'Arum: the hood always up, a single braid on his chin.'],
     ],
-    nota: 'The illustrations are made with the help of artificial intelligence, from the author’s art direction and character sheets.',
   },
   vid: {
     desc: 'The animated series of The Legend of the Eternal.', rot: 'Animated series', alt: 'Arum walks toward the Rock Bear',

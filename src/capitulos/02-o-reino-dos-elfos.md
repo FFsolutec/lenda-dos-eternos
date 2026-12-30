@@ -175,7 +175,7 @@ Lioran já tinha ouvido. Todo mundo tinha. Havia um bestial nas histórias que o
 
 Arum fez uma careta.
 
-— Imperador é quem governa. Eu mal consigo governar a minha barba. Sou só um mago, pequeno. Como você.
+— Imperador é quem governa. Eu mal consigo governar a minha cauda. Sou só um mago, pequeno. Como você.
 
 — Eu não sou mago.
 
@@ -454,7 +454,7 @@ Lioran viu os conselheiros se olharem. Durante dez anos, tinham discutido de ond
 
 Um riso baixinho começou em algum lugar, do tipo que Lioran conhecia. Não era para o pai. Era porque a mãe tinha entrado pela porta principal, com um filho em cada mão e um vestido lavado muitas vezes.
 
-Arum também ouviu. Virou-se. Passou pelos conselheiros, pelos generais, pela tia do rei, que já estendia os dedos para serem beijados, e se inclinou diante de Mirel, tanto que a barba quase tocou o chão.
+Arum também ouviu. Virou-se. Passou pelos conselheiros, pelos generais, pela tia do rei, que já estendia os dedos para serem beijados, e se inclinou diante de Mirel, tanto que o focinho quase tocou o chão.
 
 — Senhora — disse, para o salão inteiro ouvir —, me contaram que a ponte caiu.
 

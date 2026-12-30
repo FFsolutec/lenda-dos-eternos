@@ -70,7 +70,7 @@ export default {
     fichas: 'Fichas',
     figs: [
       ['Arum, Naru, Lioran y el Oso de Roca en fichas de personaje', 'Arum, Naru, Lioran y el Oso de Roca. Cada personaje nuevo nace de una silueta sencilla.'],
-      ['Arum de cerca, con la capucha y la trenza', 'Arum: la capucha siempre puesta, una única trenza en la barbilla.'],
+      ['Arum de cerca, con la capucha', 'Arum, con la capucha puesta contra el frío.'],
     ],
   },
   vid: {
@@ -126,7 +126,7 @@ export default {
       ['Maná', 'La fuerza que lo rodea todo. Más espesa en unas tierras, escasa en otras. En el Continente de la Magia, sabe a metal y a lluvia.'],
       ['Bestial', 'Los pueblos de forma animal: zorros, tejones, nutrias, liebres, y también los enanos.'],
       ['Eterno', 'No quien vive para siempre: quien es recordado para siempre.'],
-      ['Emperador de la Magia', 'El título que el mundo le dio a Arum. Él lo detesta: «Emperador es quien gobierna. Yo a duras penas gobierno mi barba».'],
+      ['Emperador de la Magia', 'El título que el mundo le dio a Arum. Él lo detesta: «Emperador es quien gobierna. Yo a duras penas gobierno mi cola».'],
       ['Luz Blanca', 'El nombre con el que el pueblo de FoxTree llama a Arum.'],
       ['Mecánica', 'Entre los humanos: molinos y poleas. En el Continente de la Magia: engranajes que respiran.'],
       ['Oso de roca', 'Fiera que duerme durante décadas en el fondo de las cuevas mientras la piedra crece sobre ella.'],

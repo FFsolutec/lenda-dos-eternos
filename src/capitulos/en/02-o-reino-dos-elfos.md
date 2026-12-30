@@ -175,7 +175,7 @@ Lioran had. Everyone had. There was a beastman in the stories his father told be
 
 Arum made a face.
 
-"An emperor is someone who governs. I can barely govern my own beard. I'm only a mage, little one. Like you."
+"An emperor is someone who governs. I can barely govern my own tail. I'm only a mage, little one. Like you."
 
 "I'm not a mage."
 
@@ -454,7 +454,7 @@ Lioran saw the councillors look at one another. For ten years they had argued ov
 
 A quiet little laugh started somewhere, of the kind Lioran knew. It was not for his father. It was because his mother had come in through the main door, with a child on each hand and a dress that had been washed many times.
 
-Arum heard it too. He turned. He walked past the councillors, past the generals, past the king's aunt, who was already holding out her fingers to be kissed, and bowed before Mirel, so low that his beard almost touched the floor.
+Arum heard it too. He turned. He walked past the councillors, past the generals, past the king's aunt, who was already holding out her fingers to be kissed, and bowed before Mirel, so low that his muzzle almost touched the floor.
 
 "My lady," he said, for the whole hall to hear, "I was told that the bridge fell down."
 

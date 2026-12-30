@@ -175,7 +175,7 @@ Lioran había oído. Todo el mundo había oído. Había un bestial en las histor
 
 Arum hizo una mueca.
 
-—Emperador es quien gobierna. Yo a duras penas gobierno mi barba. Solo soy un mago, pequeño. Como tú.
+—Emperador es quien gobierna. Yo a duras penas gobierno mi cola. Solo soy un mago, pequeño. Como tú.
 
 —Yo no soy mago.
 
@@ -454,7 +454,7 @@ Lioran vio a los consejeros mirarse unos a otros. Durante diez años habían dis
 
 Una risita empezó en alguna parte, de las que Lioran conocía. No era por su padre. Era porque su madre había entrado por la puerta principal, con un hijo en cada mano y un vestido lavado muchas veces.
 
-Arum también la oyó. Se volvió. Pasó de largo ante los consejeros, ante los generales, ante la tía del rey, que ya extendía los dedos para que se los besaran, y se inclinó ante Mirel, tanto que la barba casi tocó el suelo.
+Arum también la oyó. Se volvió. Pasó de largo ante los consejeros, ante los generales, ante la tía del rey, que ya extendía los dedos para que se los besaran, y se inclinó ante Mirel, tanto que el hocico casi tocó el suelo.
 
 —Señora —dijo, para que lo oyera el salón entero—, me han contado que el puente se cayó.
 

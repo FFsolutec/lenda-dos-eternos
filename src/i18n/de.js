@@ -78,7 +78,7 @@ export default {
     fichas: 'Figurenblätter',
     figs: [
       ['Figurenblätter von Arum, Naru, Lioran und dem Felsenbären', 'Arum, Naru, Lioran und der Felsenbär. Jede neue Figur entsteht aus einer einfachen Silhouette.'],
-      ['Arum aus der Nähe, mit Kapuze und Zopf', 'Arum: die Kapuze immer auf, ein einziger Zopf am Kinn.'],
+      ['Arum aus der Nähe, mit Kapuze', 'Arum, die Kapuze gegen die Kälte aufgesetzt.'],
     ],
   },
   vid: {
@@ -134,7 +134,7 @@ export default {
       ['Mana', 'Die Kraft, die alles umgibt. In manchen Ländern dichter, in anderen dünn. Auf dem Kontinent der Magie schmeckt sie nach Metall und Regen.'],
       ['Tiervölker', 'Die Völker in Tiergestalt: Füchse, Dachse, Otter, Hasen und auch die Zwerge.'],
       ['Ewiger', 'Nicht, wer für immer lebt: wer für immer in Erinnerung bleibt.'],
-      ['Kaiser der Magie', 'Der Titel, den die Welt Arum gab. Er verabscheut ihn: „Ein Kaiser ist einer, der regiert. Ich kann kaum meinen Bart regieren.“'],
+      ['Kaiser der Magie', 'Der Titel, den die Welt Arum gab. Er verabscheut ihn: „Ein Kaiser ist einer, der regiert. Ich kann kaum meinen Schwanz regieren.“'],
       ['Weißes Licht', 'Der Name, mit dem das Volk von FoxTree Arum ruft.'],
       ['Mechanik', 'Bei den Menschen: Mühlen und Flaschenzüge. Auf dem Kontinent der Magie: Zahnräder, die atmen.'],
       ['Felsenbär', 'Eine Bestie, die jahrzehntelang tief in den Höhlen schläft, während der Stein über sie wächst.'],

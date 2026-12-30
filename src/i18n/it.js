@@ -78,7 +78,7 @@ export default {
     fichas: 'Schede',
     figs: [
       ['Schede dei personaggi: Arum, Naru, Lioran e l’Orso di Roccia', 'Arum, Naru, Lioran e l’Orso di Roccia. Ogni nuovo personaggio nasce da una sagoma semplice.'],
-      ['Arum da vicino, con il cappuccio e la treccia', 'Arum: il cappuccio sempre alzato, una sola treccia sul mento.'],
+      ['Arum da vicino, con il cappuccio', 'Arum, con il cappuccio alzato contro il freddo.'],
     ],
   },
   vid: {
@@ -134,7 +134,7 @@ export default {
       ['Mana', 'La forza intorno a ogni cosa. Più densa in alcune terre, rada in altre. Nel Continente della Magia, sa di metallo e pioggia.'],
       ['Bestiale', 'I popoli dalla forma animale: volpi, tassi, lontre, lepri, e anche i nani.'],
       ['Eterno', 'Non chi vive per sempre: chi è ricordato per sempre.'],
-      ['Imperatore della Magia', 'Il titolo che il mondo ha dato ad Arum. Lui lo detesta: «Imperatore è chi governa. Io a stento governo la mia barba.»'],
+      ['Imperatore della Magia', 'Il titolo che il mondo ha dato ad Arum. Lui lo detesta: «Imperatore è chi governa. Io a stento governo la mia coda.»'],
       ['Luce Bianca', 'Il nome con cui il popolo di FoxTree chiama Arum.'],
       ['Meccanica', 'Tra gli umani: mulini e carrucole. Nel Continente della Magia: ingranaggi che respirano.'],
       ['Orso di roccia', 'Belva che dorme per decenni in fondo alle caverne mentre la pietra cresce su di lei.'],

@@ -71,7 +71,7 @@ export default {
     fichas: 'Fichas',
     figs: [
       ['Arum, Naru, Lioran e o Urso-Rocha em fichas de personagem', 'Arum, Naru, Lioran e o Urso-Rocha. Cada personagem novo nasce de uma silhueta simples.'],
-      ['Arum de perto, com o capuz e a trança', 'Arum: o capuz sempre erguido, uma única trança no queixo.'],
+      ['Arum de perto, com o capuz', 'Arum, de capuz erguido contra o frio.'],
     ],
   },
   vid: {
@@ -128,7 +128,7 @@ export default {
       ['Mana', 'A força em volta de tudo. Mais espessa em umas terras, rala em outras. No Continente da Magia, tem gosto de metal e chuva.'],
       ['Bestial', 'Os povos de forma animal: raposas, texugos, lontras, lebres, e também os anões.'],
       ['Eterno', 'Não quem vive para sempre: quem é lembrado para sempre.'],
-      ['Imperador da Magia', 'O título que o mundo deu a Arum. Ele detesta: "Imperador é quem governa. Eu mal consigo governar a minha barba."'],
+      ['Imperador da Magia', 'O título que o mundo deu a Arum. Ele detesta: "Imperador é quem governa. Eu mal consigo governar a minha cauda."'],
       ['Luz Branca', 'O nome pelo qual o povo de FoxTree chama Arum.'],
       ['Mecânica', 'Entre os humanos: moinhos e roldanas. No Continente da Magia: engrenagens que respiram.'],
       ['Urso-rocha', 'Fera que dorme por décadas no fundo das cavernas enquanto a pedra cresce sobre ela.'],

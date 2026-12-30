@@ -78,7 +78,7 @@ export default {
     fichas: 'Fiches',
     figs: [
       ['Fiches de personnage d’Arum, Naru, Lioran et de l’Ours de Roche', 'Arum, Naru, Lioran et l’Ours de Roche. Chaque nouveau personnage naît d’une silhouette simple.'],
-      ['Arum de près, avec sa capuche et sa tresse', 'Arum : la capuche toujours relevée, une seule tresse au menton.'],
+      ['Arum de près, avec sa capuche', 'Arum, la capuche relevée contre le froid.'],
     ],
   },
   vid: {
@@ -134,7 +134,7 @@ export default {
       ['Mana', 'La force qui entoure toute chose. Plus dense sur certaines terres, rare sur d’autres. Sur le Continent de la Magie, elle a un goût de métal et de pluie.'],
       ['Peuples-bêtes', 'Les peuples à forme animale : renards, blaireaux, loutres, lièvres, et aussi les nains.'],
       ['Éternel', 'Non pas celui qui vit pour toujours : celui dont on se souvient pour toujours.'],
-      ['Empereur de la Magie', 'Le titre que le monde a donné à Arum. Il le déteste : « Un empereur, ça gouverne. Moi, c’est à peine si je gouverne ma barbe. »'],
+      ['Empereur de la Magie', 'Le titre que le monde a donné à Arum. Il le déteste : « Un empereur, ça gouverne. Moi, c’est à peine si je gouverne ma queue. »'],
       ['Lumière Blanche', 'Le nom que le peuple de FoxTree donne à Arum.'],
       ['Mécanique', 'Chez les humains : moulins et poulies. Sur le Continent de la Magie : des engrenages qui respirent.'],
       ['Ours de roche', 'Bête qui dort pendant des décennies au fond des cavernes tandis que la pierre pousse sur elle.'],

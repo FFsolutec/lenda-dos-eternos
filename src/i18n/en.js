@@ -70,7 +70,7 @@ export default {
     fichas: 'Character sheets',
     figs: [
       ['Character sheets of Arum, Naru, Lioran and the Rock Bear', 'Arum, Naru, Lioran and the Rock Bear. Every new character is born from a simple silhouette.'],
-      ['Arum up close, with his hood and braid', 'Arum: the hood always up, a single braid on his chin.'],
+      ['Arum up close, with his hood', 'Arum, hood up against the cold.'],
     ],
   },
   vid: {
@@ -126,7 +126,7 @@ export default {
       ['Mana', 'The force around everything. Thicker in some lands, thin in others. On the Continent of Magic, it tastes of metal and rain.'],
       ['Beastfolk', 'The peoples of animal shape: foxes, badgers, otters, hares, and the dwarves as well.'],
       ['Eternal', 'Not one who lives forever: one who is remembered forever.'],
-      ['Emperor of Magic', 'The title the world gave Arum. He hates it: “An emperor is someone who governs. I can barely govern my own beard.”'],
+      ['Emperor of Magic', 'The title the world gave Arum. He hates it: “An emperor is someone who governs. I can barely govern my own tail.”'],
       ['White Light', 'The name by which the people of FoxTree call Arum.'],
       ['Mechanics', 'Among humans: mills and pulleys. On the Continent of Magic: gears that breathe.'],
       ['Rock bear', 'A beast that sleeps for decades deep in the caves while the stone grows over it.'],

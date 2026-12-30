@@ -103,12 +103,12 @@ export default {
     dt: ['Terre', 'Mana', 'Points forts'],
     povos: [
       ['Peuples-bêtes', 'Ceux au sang chaud', 'Terres de forte mana, comme Orvalin', 'Forte. Ils sentent le sol comme les autres sentent le vent.', 'Métal, mines, ouvrages qui traversent les siècles', 'Chaque peuple garde la forme de l’animal qui survivrait le mieux là où il vit : le renard dans la vallée froide, le blaireau dans la terre dure, la loutre dans la rivière. Les métiers passent du maître à l’apprenti comme un héritage du sang. Arum en fait partie : il est du clan des renards de FoxTree.'],
-      ['Nains', 'Une branche des peuples-bêtes', 'Parmi les peuples-bêtes', 'Comme celle des peuples-bêtes', 'Pierre et métal', 'La branche la plus petite et la plus têtue des peuples-bêtes. On dit qu’ils parlent à la pierre avant de la tailler. À FoxTree, maître Orrin est un nain, et il jure que le problème du moulin vient du bois.'],
+      ['Nains', 'Une branche des peuples-bêtes', 'Parmi les peuples-bêtes', 'Comme celle des peuples-bêtes', 'Pierre et métal', 'La branche la plus petite et la plus têtue des peuples-bêtes. On dit qu’ils parlent à la pierre avant de la tailler, et qu’ils ne taillent que si elle le permet. À FoxTree, maître Orrin est un nain, et il jure que le problème du moulin vient du bois.'],
       ['Humains', 'Ceux à la vie courte', 'Les grandes plaines de l’Est', 'Presque aucune. Il est rare qu’un humain naisse mage.', 'Armes, outils, ingénierie, construction', 'Sans mana, ils ont appris à se contenter de peu : l’outil à la place de la force. Ils vivent soixante-dix, quatre-vingts ans, et c’est peut-être pour cela qu’ils font tout en courant. Leurs villes sont de brique et de fer, avec des cheminées qui fument toute la journée.'],
       ['Elfes du Nord', 'Ceux à la longue vie', 'Les terres à la plus forte mana connue', 'Très forte. Personne ne la maîtrise avec autant de précision.', 'Magie complexe, étude, patience', 'Calmes, patients et réservés. Ils préfèrent comprendre plutôt qu’agir. Ils mettent cent ans à allumer une flamme, et ils allument la plus parfaite qu’on ait jamais vue. Le roi Mozian est du Nord. Lioran, son fils, a la mana des elfes du Nord. Ils vivent si longtemps qu’ils finissent par apprendre la langue de tous leurs voisins.'],
       ['Elfes du Sud', 'Les cousins des terres pauvres', 'Terres de faible mana', 'Faible. Ils sont plus petits et la sentent à peine.', 'Armes et combat', 'Ils ont fait de leur corps une arme. Fiers, prompts à s’emporter et fidèles aux leurs jusqu’au bout. Peu de paroles, beaucoup d’actes. Mirel, la mère de Lioran, est du Sud, et à la cour du Nord on rit d’elle tout bas, parce qu’on y est très poli.'],
     ],
-    alem: ['Inconnu', 'Ceux d’au-delà de la mer', '« De ceux qui vivent au-delà de la mer, je ne puis rien affirmer. Les rares qui en sont revenus ne s’accordent pas entre eux. »', '— Atlam', 'Lire le Livre de l’Ethnologie en entier →'],
+    alem: ['Inconnu', 'Ceux d’au-delà de la mer', '« De ceux qui vivent au-delà de la mer, je ne puis rien affirmer. Les rares qui en sont revenus ne s’accordent pas entre eux. Sauf sur un point : là-bas, la mana déborde. »', '— Atlam', 'Lire le Livre de l’Ethnologie en entier →'],
     lugaresIntro: 'De la vallée de FoxTree au continent qui ne figure sur aucune carte.',
     lugares: [
       ['Orvalin', 'Terre natale d’Arum', 'Une plaine de hautes herbes qui passe du vert à l’argent quand le vent souffle, comme une bête immense que l’on caresse. Neuf jours de marche séparent la mer des montagnes.'],
@@ -122,7 +122,7 @@ export default {
     ],
     magiaIntro: 'Ce qu’Arum a enseigné, ou laissé échapper, jusqu’ici.',
     regras: [
-      ['La magie vient de la mana et prend forme par l’imagination.', 'Quand quelqu’un imagine une chose avec assez de volonté, la mana écoute.'],
+      ['La magie vient de la mana et prend forme par l’imagination.', 'Quand quelqu’un imagine une chose avec assez de volonté, la mana écoute. Elle court sous le sol comme l’eau : elle monte ici, disparaît là, et partout où elle passe, la terre s’éveille.'],
       ['On naît mage, on ne le devient pas.', 'La mana tombe sur tout le monde, comme la pluie, mais seuls certains naissent avec un pot à l’intérieur. Méditer aide à le remplir ; cela ne crée pas le pot.'],
       ['Les esprits sont de la mana vivante.', 'Les « esprits du vent » qui jouent avec un enfant sont peut-être l’enfant lui-même, qui appelle la mana sans le savoir.'],
       ['La mana écoute ce que tu ressens.', 'Bien plus que ce que tu dis. C’est pourquoi qui ne gouverne pas sa propre colère ne devrait pas allumer ne serait-ce qu’une bougie.'],

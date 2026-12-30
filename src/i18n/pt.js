@@ -97,12 +97,12 @@ export default {
     // [nome, etiqueta, terra, mana, fortes em, texto]
     povos: [
       ['Bestiais', 'Os de sangue quente', 'Terras de mana alta, como Orvalin', 'Alta. Sentem o chão como os outros sentem o vento.', 'Metal, mineração, estruturas que atravessam séculos', 'Cada povo guarda a forma do animal que melhor sobreviveria ao seu lugar: a raposa no vale frio, o texugo na terra dura, a lontra no rio. Os ofícios passam de mestre para aprendiz como herança de sangue. Arum é bestial, do clã das raposas de FoxTree.'],
-      ['Anões', 'Um ramo dos bestiais', 'Entre os bestiais', 'Como a dos bestiais', 'Pedra e metal', 'O ramo mais baixo e mais teimoso dos bestiais. Diz-se que conversam com a pedra antes de cortá-la. Em FoxTree, o mestre Orrin é anão, e jura que o problema do moinho é a madeira.'],
+      ['Anões', 'Um ramo dos bestiais', 'Entre os bestiais', 'Como a dos bestiais', 'Pedra e metal', 'O ramo mais baixo e mais teimoso dos bestiais. Diz-se que conversam com a pedra antes de cortá-la, e só cortam se ela deixar. Em FoxTree, o mestre Orrin é anão, e jura que o problema do moinho é a madeira.'],
       ['Humanos', 'Os de vida curta', 'As grandes planícies do Leste', 'Quase nenhuma. Raramente um humano nasce mago.', 'Armas, ferramentas, engenharia, construção', 'Sem mana, aprenderam a fazer do pouco o bastante: a ferramenta no lugar da força. Vivem setenta, oitenta anos, e talvez por isso façam tudo correndo. Suas cidades são de tijolo e ferro, com chaminés que fumam o dia inteiro.'],
       ['Elfos do Norte', 'Os de vida longa', 'As terras de mana mais alta que se conhece', 'Altíssima. Ninguém a controla com tanta precisão.', 'Magia complexa, estudo, paciência', 'Calmos, pacientes e reservados. Preferem entender a agir. Levam cem anos para acender uma chama, e acendem a mais perfeita que alguém já viu. O rei Mozian é do Norte. Lioran, seu filho, tem a mana dos elfos do Norte. Vivem tanto que acabam aprendendo a língua de todos os vizinhos.'],
       ['Elfos do Sul', 'Os primos das terras pobres', 'Terras de pouca mana', 'Baixa. São menores e quase não a sentem.', 'Armas e combate', 'Fizeram do corpo uma arma. Orgulhosos, de pavio curto e fiéis aos seus até o fim. São de poucas palavras e muitas ações. Mirel, a mãe de Lioran, é do Sul, e na corte do Norte riem dela baixinho, porque são muito educados.'],
     ],
-    alem: ['Desconhecido', 'Os de além do mar', '“Dos que vivem além do mar, nada posso afirmar. Os poucos que voltaram de lá não concordam entre si.”', '— Atlam', 'Ler o Livro da Etnologia completo →'],
+    alem: ['Desconhecido', 'Os de além do mar', '“Dos que vivem além do mar, nada posso afirmar. Os poucos que voltaram de lá não concordam entre si. Só numa coisa: lá, a mana transborda.”', '— Atlam', 'Ler o Livro da Etnologia completo →'],
     lugaresIntro: 'Do vale de FoxTree ao continente que não aparece nos mapas.',
     lugares: [
       ['Orvalin', 'Terra natal de Arum', 'Uma planície de capim alto que muda do verde para o prata quando o vento passa, como um bicho enorme sendo acariciado. Nove dias de caminhada separam o mar das montanhas.'],
@@ -116,7 +116,7 @@ export default {
     ],
     magiaIntro: 'O que Arum ensinou, ou deixou escapar, até aqui.',
     regras: [
-      ['A magia vem da mana e toma forma pela imaginação.', 'Quando alguém imagina uma coisa com vontade suficiente, a mana escuta.'],
+      ['A magia vem da mana e toma forma pela imaginação.', 'Quando alguém imagina uma coisa com vontade suficiente, a mana escuta. Ela corre debaixo do chão como a água: sobe em alguns lugares, some em outros, e por onde passa a terra acorda.'],
       ['Mago nasce, não se faz.', 'A mana cai em todo mundo, como a chuva, mas só alguns nascem com um pote dentro. Meditar ajuda a enchê-lo; não cria o pote.'],
       ['Espíritos são mana viva.', 'Os "espíritos do vento" que brincam com uma criança podem ser ela mesma, chamando a mana sem saber.'],
       ['A mana escuta o que você sente.', 'Muito mais do que o que você diz. Por isso quem não governa a própria raiva não devia acender nem uma vela.'],

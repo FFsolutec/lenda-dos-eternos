@@ -103,12 +103,12 @@ export default {
     dt: ['Land', 'Mana', 'Stärken'],
     povos: [
       ['Tiervölker', 'Die mit dem warmen Blut', 'Länder mit viel Mana, wie Orvalin', 'Hoch. Sie spüren den Boden, wie andere den Wind spüren.', 'Metall, Bergbau, Bauwerke, die Jahrhunderte überdauern', 'Jedes Volk trägt die Gestalt des Tieres, das an seinem Ort am besten überleben würde: der Fuchs im kalten Tal, der Dachs in der harten Erde, der Otter im Fluss. Das Handwerk geht vom Meister auf den Lehrling über wie ein Erbe des Blutes. Arum gehört zu den Tiervölkern, zum Fuchsclan von FoxTree.'],
-      ['Zwerge', 'Ein Zweig der Tiervölker', 'Unter den Tiervölkern', 'Wie bei den Tiervölkern', 'Stein und Metall', 'Der kleinste und sturste Zweig der Tiervölker. Man sagt, sie sprechen mit dem Stein, bevor sie ihn schneiden. In FoxTree ist Meister Orrin ein Zwerg, und er schwört, das Problem der Mühle sei das Holz.'],
+      ['Zwerge', 'Ein Zweig der Tiervölker', 'Unter den Tiervölkern', 'Wie bei den Tiervölkern', 'Stein und Metall', 'Der kleinste und sturste Zweig der Tiervölker. Man sagt, sie sprechen mit dem Stein, bevor sie ihn schneiden, und sie schneiden nur, wenn er es erlaubt. In FoxTree ist Meister Orrin ein Zwerg, und er schwört, das Problem der Mühle sei das Holz.'],
       ['Menschen', 'Die mit dem kurzen Leben', 'Die großen Ebenen des Ostens', 'Fast keines. Selten wird ein Mensch als Magier geboren.', 'Waffen, Werkzeuge, Ingenieurskunst, Bau', 'Ohne Mana lernten sie, aus wenig genug zu machen: das Werkzeug anstelle der Kraft. Sie leben siebzig, achtzig Jahre, und vielleicht tun sie deshalb alles in Eile. Ihre Städte sind aus Ziegel und Eisen, mit Schornsteinen, die den ganzen Tag rauchen.'],
       ['Elfen des Nordens', 'Die mit dem langen Leben', 'Die Länder mit dem höchsten bekannten Mana', 'Äußerst hoch. Niemand beherrscht es mit solcher Präzision.', 'Komplexe Magie, Studium, Geduld', 'Ruhig, geduldig und zurückhaltend. Sie verstehen lieber, als zu handeln. Sie brauchen hundert Jahre, um eine Flamme zu entzünden, und entzünden dann die vollkommenste, die je jemand gesehen hat. König Mozian stammt aus dem Norden. Lioran, sein Sohn, hat das Mana der Elfen des Nordens. Sie leben so lange, dass sie irgendwann die Sprache all ihrer Nachbarn lernen.'],
       ['Elfen des Südens', 'Die Verwandten aus den armen Ländern', 'Länder mit wenig Mana', 'Niedrig. Sie sind kleiner und spüren es kaum.', 'Waffen und Kampf', 'Sie machten den Körper zur Waffe. Stolz, leicht aufbrausend und den Ihren treu bis zum Ende. Wenige Worte, viele Taten. Mirel, Liorans Mutter, stammt aus dem Süden, und am Hof des Nordens lacht man leise über sie, denn man ist dort sehr höflich.'],
     ],
-    alem: ['Unbekannt', 'Die von jenseits des Meeres', '„Über jene, die jenseits des Meeres leben, kann ich nichts behaupten. Die wenigen, die von dort zurückkehrten, sind sich nicht einig.“', '— Atlam', 'Das ganze Buch der Völkerkunde lesen →'],
+    alem: ['Unbekannt', 'Die von jenseits des Meeres', '„Über jene, die jenseits des Meeres leben, kann ich nichts behaupten. Die wenigen, die von dort zurückkehrten, sind sich nicht einig. Nur in einem Punkt: Dort fließt das Mana über.“', '— Atlam', 'Das ganze Buch der Völkerkunde lesen →'],
     lugaresIntro: 'Vom Tal von FoxTree bis zu dem Kontinent, der auf keiner Karte steht.',
     lugares: [
       ['Orvalin', 'Arums Heimat', 'Eine Ebene aus hohem Gras, die von Grün zu Silber wechselt, wenn der Wind darüberstreicht, wie ein riesiges Tier, das gestreichelt wird. Neun Tage zu Fuß liegen zwischen dem Meer und den Bergen.'],
@@ -122,7 +122,7 @@ export default {
     ],
     magiaIntro: 'Was Arum bisher gelehrt hat, oder was ihm herausgerutscht ist.',
     regras: [
-      ['Magie kommt aus dem Mana und nimmt durch die Vorstellung Gestalt an.', 'Wenn sich jemand etwas mit genug Willen vorstellt, hört das Mana zu.'],
+      ['Magie kommt aus dem Mana und nimmt durch die Vorstellung Gestalt an.', 'Wenn sich jemand etwas mit genug Willen vorstellt, hört das Mana zu. Es fließt unter der Erde wie Wasser: An manchen Orten steigt es auf, an anderen verschwindet es, und wo es vorüberzieht, erwacht das Land.'],
       ['Zum Magier wird man geboren, nicht gemacht.', 'Mana fällt auf alle, wie Regen, aber nur manche werden mit einem Krug im Inneren geboren. Meditieren hilft, ihn zu füllen; es erschafft den Krug nicht.'],
       ['Geister sind lebendiges Mana.', 'Die „Windgeister“, die mit einem Kind spielen, sind vielleicht das Kind selbst, das Mana ruft, ohne es zu wissen.'],
       ['Mana hört auf das, was du fühlst.', 'Viel mehr als auf das, was du sagst. Darum sollte, wer seinen eigenen Zorn nicht beherrscht, nicht einmal eine Kerze anzünden.'],

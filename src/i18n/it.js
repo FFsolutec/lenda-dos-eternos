@@ -103,12 +103,12 @@ export default {
     dt: ['Terra', 'Mana', 'Forti in'],
     povos: [
       ['Bestiali', 'Quelli dal sangue caldo', 'Terre di mana alto, come Orvalin', 'Alto. Sentono il suolo come gli altri sentono il vento.', 'Metallo, miniere, strutture che attraversano i secoli', 'Ogni popolo conserva la forma dell’animale che meglio sopravvivrebbe nel suo luogo: la volpe nella valle fredda, il tasso nella terra dura, la lontra nel fiume. I mestieri passano da maestro ad apprendista come un’eredità di sangue. Arum è un bestiale, del clan delle volpi di FoxTree.'],
-      ['Nani', 'Un ramo dei bestiali', 'Tra i bestiali', 'Come quello dei bestiali', 'Pietra e metallo', 'Il ramo più basso e più testardo dei bestiali. Si dice che parlino con la pietra prima di tagliarla. A FoxTree, mastro Orrin è un nano, e giura che il problema del mulino è il legno.'],
+      ['Nani', 'Un ramo dei bestiali', 'Tra i bestiali', 'Come quello dei bestiali', 'Pietra e metallo', 'Il ramo più basso e più testardo dei bestiali. Si dice che parlino con la pietra prima di tagliarla, e che la taglino solo se lei lo permette. A FoxTree, mastro Orrin è un nano, e giura che il problema del mulino è il legno.'],
       ['Umani', 'Quelli dalla vita breve', 'Le grandi pianure dell’Est', 'Quasi nessuno. Di rado un umano nasce mago.', 'Armi, attrezzi, ingegneria, costruzioni', 'Senza mana, hanno imparato a farsi bastare il poco: l’attrezzo al posto della forza. Vivono settanta, ottant’anni, e forse per questo fanno tutto di corsa. Le loro città sono di mattoni e ferro, con ciminiere che fumano tutto il giorno.'],
       ['Elfi del Nord', 'Quelli dalla vita lunga', 'Le terre dal mana più alto che si conosca', 'Altissimo. Nessuno lo controlla con tanta precisione.', 'Magia complessa, studio, pazienza', 'Calmi, pazienti e riservati. Preferiscono capire che agire. Impiegano cento anni ad accendere una fiamma, e accendono la più perfetta che si sia mai vista. Re Mozian è del Nord. Lioran, suo figlio, ha il mana degli elfi del Nord. Vivono così a lungo che finiscono per imparare la lingua di tutti i vicini.'],
       ['Elfi del Sud', 'I cugini delle terre povere', 'Terre di poco mana', 'Basso. Sono più piccoli e quasi non lo sentono.', 'Armi e combattimento', 'Hanno fatto del corpo un’arma. Orgogliosi, dalla miccia corta e fedeli ai loro fino in fondo. Di poche parole e molte azioni. Mirel, la madre di Lioran, è del Sud, e alla corte del Nord ridono di lei a bassa voce, perché sono molto educati.'],
     ],
-    alem: ['Sconosciuto', 'Quelli al di là del mare', '«Di coloro che vivono al di là del mare, nulla posso affermare. I pochi che ne sono tornati non concordano tra loro.»', '— Atlam', 'Leggi il Libro dell’Etnologia completo →'],
+    alem: ['Sconosciuto', 'Quelli al di là del mare', '«Di coloro che vivono al di là del mare, nulla posso affermare. I pochi che ne sono tornati non concordano tra loro. Tranne che su una cosa: là, il mana trabocca.»', '— Atlam', 'Leggi il Libro dell’Etnologia completo →'],
     lugaresIntro: 'Dalla valle di FoxTree al continente che non compare sulle mappe.',
     lugares: [
       ['Orvalin', 'Terra natale di Arum', 'Una pianura di erba alta che passa dal verde all’argento quando soffia il vento, come un animale enorme che viene accarezzato. Nove giorni di cammino separano il mare dalle montagne.'],
@@ -122,7 +122,7 @@ export default {
     ],
     magiaIntro: 'Quello che Arum ha insegnato, o si è lasciato sfuggire, fin qui.',
     regras: [
-      ['La magia viene dal mana e prende forma con l’immaginazione.', 'Quando qualcuno immagina una cosa con abbastanza volontà, il mana ascolta.'],
+      ['La magia viene dal mana e prende forma con l’immaginazione.', 'Quando qualcuno immagina una cosa con abbastanza volontà, il mana ascolta. Scorre sotto terra come l’acqua: sale in alcuni luoghi, svanisce in altri, e dove passa la terra si sveglia.'],
       ['Maghi si nasce, non si diventa.', 'Il mana cade su tutti, come la pioggia, ma solo alcuni nascono con un vaso dentro. Meditare aiuta a riempirlo; non crea il vaso.'],
       ['Gli spiriti sono mana vivo.', 'Gli «spiriti del vento» che giocano con un bambino possono essere il bambino stesso, che chiama il mana senza saperlo.'],
       ['Il mana ascolta quello che senti.', 'Molto più di quello che dici. Per questo chi non governa la propria rabbia non dovrebbe accendere nemmeno una candela.'],

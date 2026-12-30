@@ -95,12 +95,12 @@ export default {
     dt: ['Tierra', 'Maná', 'Fuertes en'],
     povos: [
       ['Bestiales', 'Los de sangre caliente', 'Tierras de maná alto, como Orvalin', 'Alto. Sienten el suelo como los demás sienten el viento.', 'Metal, minería, estructuras que atraviesan siglos', 'Cada pueblo guarda la forma del animal que mejor sobreviviría en su lugar: el zorro en el valle frío, el tejón en la tierra dura, la nutria en el río. Los oficios pasan de maestro a aprendiz como herencia de sangre. Arum es bestial, del clan de los zorros de FoxTree.'],
-      ['Enanos', 'Una rama de los bestiales', 'Entre los bestiales', 'Como el de los bestiales', 'Piedra y metal', 'La rama más baja y más terca de los bestiales. Se dice que conversan con la piedra antes de cortarla. En FoxTree, el maestro Orrin es enano, y jura que el problema del molino es la madera.'],
+      ['Enanos', 'Una rama de los bestiales', 'Entre los bestiales', 'Como el de los bestiales', 'Piedra y metal', 'La rama más baja y más terca de los bestiales. Se dice que conversan con la piedra antes de cortarla, y solo la cortan si ella los deja. En FoxTree, el maestro Orrin es enano, y jura que el problema del molino es la madera.'],
       ['Humanos', 'Los de vida corta', 'Las grandes llanuras del Este', 'Casi ninguno. Rara vez un humano nace mago.', 'Armas, herramientas, ingeniería, construcción', 'Sin maná, aprendieron a hacer que lo poco bastara: la herramienta en lugar de la fuerza. Viven setenta, ochenta años, y quizá por eso lo hacen todo corriendo. Sus ciudades son de ladrillo y hierro, con chimeneas que humean todo el día.'],
       ['Elfos del Norte', 'Los de vida larga', 'Las tierras de maná más alto que se conocen', 'Altísimo. Nadie lo controla con tanta precisión.', 'Magia compleja, estudio, paciencia', 'Tranquilos, pacientes y reservados. Prefieren entender a actuar. Tardan cien años en encender una llama, y encienden la más perfecta que nadie haya visto. El rey Mozian es del Norte. Lioran, su hijo, tiene el maná de los elfos del Norte. Viven tanto que acaban aprendiendo la lengua de todos sus vecinos.'],
       ['Elfos del Sur', 'Los primos de las tierras pobres', 'Tierras de poco maná', 'Bajo. Son más pequeños y casi no lo sienten.', 'Armas y combate', 'Hicieron del cuerpo un arma. Orgullosos, de mecha corta y fieles a los suyos hasta el final. Son de pocas palabras y muchas acciones. Mirel, la madre de Lioran, es del Sur, y en la corte del Norte se ríen de ella bajito, porque son muy educados.'],
     ],
-    alem: ['Desconocido', 'Los de más allá del mar', '«De los que viven más allá del mar, nada puedo afirmar. Los pocos que volvieron de allí no se ponen de acuerdo».', '— Atlam', 'Leer el Libro de la Etnología completo →'],
+    alem: ['Desconocido', 'Los de más allá del mar', '«De los que viven más allá del mar, nada puedo afirmar. Los pocos que volvieron de allí no se ponen de acuerdo. Salvo en una cosa: allí, el maná se desborda».', '— Atlam', 'Leer el Libro de la Etnología completo →'],
     lugaresIntro: 'Del valle de FoxTree al continente que no aparece en los mapas.',
     lugares: [
       ['Orvalin', 'Tierra natal de Arum', 'Una llanura de hierba alta que cambia del verde al plata cuando pasa el viento, como un animal enorme al que acarician. Nueve días a pie separan el mar de las montañas.'],
@@ -114,7 +114,7 @@ export default {
     ],
     magiaIntro: 'Lo que Arum ha enseñado, o se le ha escapado, hasta aquí.',
     regras: [
-      ['La magia viene del maná y toma forma por la imaginación.', 'Cuando alguien imagina una cosa con voluntad suficiente, el maná escucha.'],
+      ['La magia viene del maná y toma forma por la imaginación.', 'Cuando alguien imagina una cosa con voluntad suficiente, el maná escucha. Corre bajo el suelo como el agua: sube en algunos lugares, desaparece en otros, y por donde pasa la tierra despierta.'],
       ['El mago nace, no se hace.', 'El maná cae sobre todos, como la lluvia, pero solo algunos nacen con una vasija dentro. Meditar ayuda a llenarla; no crea la vasija.'],
       ['Los espíritus son maná vivo.', 'Los «espíritus del viento» que juegan con un niño pueden ser él mismo, llamando al maná sin saberlo.'],
       ['El maná escucha lo que sientes.', 'Mucho más que lo que dices. Por eso, quien no gobierna su propia rabia no debería encender ni una vela.'],

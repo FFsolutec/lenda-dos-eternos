@@ -95,12 +95,12 @@ export default {
     dt: ['Land', 'Mana', 'Strong in'],
     povos: [
       ['Beastfolk', 'Those of warm blood', 'Lands of high mana, such as Orvalin', 'High. They feel the ground the way others feel the wind.', 'Metal, mining, structures that outlast centuries', 'Each people keeps the shape of the animal that would best survive in its place: the fox in the cold valley, the badger in the hard earth, the otter in the river. Trades pass from master to apprentice like an inheritance of blood. Arum is beastfolk, of the fox clan of FoxTree.'],
-      ['Dwarves', 'A branch of the beastfolk', 'Among the beastfolk', 'Like that of the beastfolk', 'Stone and metal', 'The shortest and most stubborn branch of the beastfolk. It is said that they talk to the stone before cutting it. In FoxTree, Master Orrin is a dwarf, and swears that the trouble with the mill is the wood.'],
+      ['Dwarves', 'A branch of the beastfolk', 'Among the beastfolk', 'Like that of the beastfolk', 'Stone and metal', 'The shortest and most stubborn branch of the beastfolk. It is said that they talk to the stone before cutting it, and cut only if it lets them. In FoxTree, Master Orrin is a dwarf, and swears that the trouble with the mill is the wood.'],
       ['Humans', 'Those of short life', 'The great plains of the East', 'Almost none. Rarely is a human born a mage.', 'Weapons, tools, engineering, building', 'Without mana, they learned to make a little be enough: the tool in place of strength. They live seventy, eighty years, and perhaps that is why they do everything in a hurry. Their cities are brick and iron, with chimneys that smoke all day long.'],
       ['Elves of the North', 'Those of long life', 'The lands of the highest mana known', 'Extremely high. No one controls it with such precision.', 'Complex magic, study, patience', 'Calm, patient and reserved. They would rather understand than act. They take a hundred years to light a flame, and they light the most perfect one anyone has ever seen. King Mozian is of the North. Lioran, his son, has the mana of the elves of the North. They live so long that they end up learning the language of all their neighbors.'],
       ['Elves of the South', 'The cousins from the poor lands', 'Lands of little mana', 'Low. They are smaller and barely feel it.', 'Weapons and combat', 'They made a weapon of the body. Proud, short-tempered and loyal to their own to the end. A people of few words and many deeds. Mirel, Lioran’s mother, is of the South, and at the court of the North they laugh at her quietly, because they are very polite.'],
     ],
-    alem: ['Unknown', 'Those from beyond the sea', '“Of those who live beyond the sea, I can affirm nothing. The few who came back from there do not agree with one another.”', '— Atlam', 'Read the full Book of Ethnology →'],
+    alem: ['Unknown', 'Those from beyond the sea', '“Of those who live beyond the sea, I can affirm nothing. The few who came back from there do not agree with one another. Except on one thing: there, the mana overflows.”', '— Atlam', 'Read the full Book of Ethnology →'],
     lugaresIntro: 'From the valley of FoxTree to the continent that appears on no map.',
     lugares: [
       ['Orvalin', 'Arum’s homeland', 'A plain of tall grass that turns from green to silver when the wind goes by, like a huge animal being stroked. Nine days on foot separate the sea from the mountains.'],
@@ -114,7 +114,7 @@ export default {
     ],
     magiaIntro: 'What Arum has taught, or let slip, so far.',
     regras: [
-      ['Magic comes from mana and takes shape through imagination.', 'When someone imagines a thing with enough will, mana listens.'],
+      ['Magic comes from mana and takes shape through imagination.', 'When someone imagines a thing with enough will, mana listens. It runs beneath the ground like water: rising in some places, vanishing in others, and wherever it passes the land wakes.'],
       ['A mage is born, not made.', 'Mana falls on everyone, like rain, but only some are born with a pot inside. Meditating helps to fill it; it does not create the pot.'],
       ['Spirits are living mana.', 'The “wind spirits” that play with a child may be the child, calling mana without knowing it.'],
       ['Mana listens to what you feel.', 'Far more than to what you say. That is why whoever cannot rule his own anger should not light so much as a candle.'],

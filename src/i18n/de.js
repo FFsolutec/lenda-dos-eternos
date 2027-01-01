@@ -85,7 +85,7 @@ export default {
     desc: 'Die Animationsserie zu Die Legende der Ewigen.', rot: 'Animationsserie', alt: 'Arum geht auf den Felsenbären zu',
     p: [
       'Die Legende der Ewigen wird zur Animation, im selben Stil aus Gouache und Holzschnitt, mit Erzähler und einer Stimme für jede Figur.',
-      'Das erste Video ist da: die Eröffnung, in der Atlam die Welt, ihre Völker und das Mana vorstellt. Auf Portugiesisch erzählt, mit englischen Untertiteln.',
+      'Das erste Video ist da: die Eröffnung, in der Atlam die Welt, ihre Völker und das Mana vorstellt. Auf Englisch erzählt, mit Untertiteln.',
     ],
     fim: 'Neue Folgen bald.', tit: 'Video: die Eröffnung',
   },

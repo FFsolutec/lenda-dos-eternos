@@ -77,7 +77,7 @@ export default {
     desc: 'La serie animada de La leyenda de los Eternos.', rot: 'Serie animada', alt: 'Arum camina hacia el Oso de Roca',
     p: [
       'La leyenda de los Eternos se está convirtiendo en animación, con el mismo estilo de gouache y xilografía, con narración y voces para cada personaje.',
-      'El primer video ya está disponible: la apertura, donde Atlam presenta el mundo, sus pueblos y el maná. Narrado en portugués, con subtítulos en inglés.',
+      'El primer video ya está disponible: la apertura, donde Atlam presenta el mundo, sus pueblos y el maná. Narrado en inglés, con subtítulos.',
     ],
     fim: 'Nuevos episodios pronto.', tit: 'Video: la apertura',
   },

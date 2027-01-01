@@ -85,7 +85,7 @@ export default {
     desc: 'La serie animata di La leggenda degli Eterni.', rot: 'Serie animata', alt: 'Arum cammina verso l’Orso di Roccia',
     p: [
       'La leggenda degli Eterni sta diventando un’animazione, nello stesso stile di gouache e xilografia, con narrazione e una voce per ogni personaggio.',
-      'Il primo video è online: l’apertura, in cui Atlam presenta il mondo, i suoi popoli e il mana. Narrato in portoghese, con sottotitoli in inglese.',
+      'Il primo video è online: l’apertura, in cui Atlam presenta il mondo, i suoi popoli e il mana. Narrato in inglese, con sottotitoli.',
     ],
     fim: 'Nuovi episodi presto.', tit: 'Video: l’apertura',
   },

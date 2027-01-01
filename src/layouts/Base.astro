@@ -54,6 +54,8 @@ const erro = caminho === '/404';
       // aplica o tema antes de desenhar, para não piscar
       try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
     </script>
+    <!-- contador de visitas da Vercel: não usa cookie -->
+    {import.meta.env.PROD && <script is:inline defer src="/_vercel/insights/script.js"></script>}
   </head>
   <body>
     <a class="pular" href="#conteudo">{t.pular}</a>
